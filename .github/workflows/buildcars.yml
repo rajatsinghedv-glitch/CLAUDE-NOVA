@@ -1,0 +1,50 @@
+name: Build Nova car pack
+
+on:
+  workflow_dispatch:
+    inputs:
+      src_tag:
+        default: private-studio-src
+      out_tag:
+        default: nova-cars-pack
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get archive from private release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "${{ inputs.src_tag }}" -R "$GITHUB_REPOSITORY" -p 'archive.zip.part*'
+          cat archive.zip.part* > archive.zip && rm archive.zip.part*
+          sudo apt-get install -y -qq p7zip-full fonts-dejavu-core >/dev/null 2>&1 || true
+          for p in "REVCRUSORIG/cache/files/texdb/CARS.img" "REVCRUSORIG/cache/files/texdb/GTA3.img" "REVCRUSORIG/cache/files/texdb/cars/*" "REVCRUSORIG/cache/files/texdb/vinils_cars/*" "REVCRUSORIG/cache/files/texdb/gta_stock/*" "REVCRUSORIG/cache/files/texdb/other/*" "REVCRUSORIG/cache/files/texdb/txd/*" "REVCRUSORIG/cache/files/DATA/vehicles.ide"; do 7z x -y -osrc archive.zip "$p" >/dev/null; done
+          rm archive.zip; du -sh src
+      - name: Convert
+        run: |
+          pip install -q pillow numpy texture2ddecoder etcpak opencv-python-headless
+          python3 convert.py src/REVCRUSORIG
+      - name: Preview renders
+        run: python3 preview.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preview
+          path: |
+            out/sheets
+            out/meta.json
+          retention-days: 5
+      - name: Pack and publish (private release)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd out
+          printf 'NOVA CARS PACK (215 cars from PRIVATE studio, IDs 15083+)\n\nSaari cache/files/... files Android/data/com.nova.mobile/files/ mein same jagah daalo.\nNaye: texdb/cars.img + texdb/cars/ folder. Badle: data/vehicles.ide, SAMP/vehicles.ide, data/carcols.dat.\nServer: Nova_Server_latest.zip ka fmrp.amx bhi zaroori.\n' > KAISE_DALE.txt
+          zip -q -r ../Nova_Cars_Pack.zip cache KAISE_DALE.txt
+          cd .. && ls -l Nova_Cars_Pack.zip
+          gh release create "${{ inputs.out_tag }}" -R "$GITHUB_REPOSITORY" -t "Nova cars pack" -n "215 cars, IDs 15083+ (private)" || true
+          gh release upload "${{ inputs.out_tag }}" -R "$GITHUB_REPOSITORY" Nova_Cars_Pack.zip out/meta.json --clobber
