@@ -4,9 +4,10 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 import render as R
 R.W, R.H = 300, 180
-meta = json.load(open('out/meta.json'))['cars']
+OUT = os.environ.get('OUT', 'out')
+meta = json.load(open(f'{OUT}/meta.json'))['cars']
 F = lambda s: ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', s)
-f = open('out/cache/files/texdb/cars.img', 'rb'); f.read(4); n = struct.unpack('<I', f.read(4))[0]
+f = open(f'{OUT}/cache/files/texdb/cars.img', 'rb'); f.read(4); n = struct.unpack('<I', f.read(4))[0]
 ents = {}
 for i in range(n):
     o, s1, s2, nm = struct.unpack('<IHH24s', f.read(32)); ents[nm.split(b'\0')[0].decode()] = (o, s1 or s2)
@@ -25,11 +26,11 @@ W, H, C, per = 300, 180, 6, 48
 for si in range(0, len(meta), per):
     part = meta[si:si + per]; rows = (len(part) + C - 1) // C
     sh = Image.new('RGB', (W * C, 60 + rows * (H + 42)), (18, 16, 26)); d = ImageDraw.Draw(sh)
-    d.text((16, 14), f"NOVA new cars (in-game models) {si // per + 1}   IDs {part[0]['id']}-{part[-1]['id']}", fill=(170, 120, 255), font=F(26))
+    d.text((16, 14), os.environ.get("TITLE", "NOVA new cars (in-game models)") + f" {si // per + 1}   IDs {part[0]['id']}-{part[-1]['id']}", fill=(170, 120, 255), font=F(26))
     for k, m in enumerate(part):
         x = (k % C) * W; y = 60 + (k // C) * (H + 42)
         sh.paste(tiles[si + k], (x, y))
         d.text((x + 6, y + H + 2), f"{m['id']} {m['name']}", fill=(255, 255, 255), font=F(16))
-        d.text((x + 6, y + H + 21), f"${m['price']:,}  {m['type']}" + (f"  (!{m['missing_tex']} tex)" if m['missing_tex'] else ''), fill=(255, 205, 0), font=F(14))
-    sh.save(f'out/sheets/nova_cars_{si // per + 1}.jpg', quality=80)
+        d.text((x + 6, y + H + 21), (f"${m['price']:,}  " if m['price'] else '') + m['type'] + f"  base {m['base']}" + (f"  (!{m['missing_tex']} tex)" if m['missing_tex'] else ''), fill=(255, 205, 0), font=F(14))
+    sh.save(f'{OUT}/sheets/nova_cars_{si // per + 1}.jpg', quality=80)
 print('sheets done')

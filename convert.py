@@ -14,8 +14,12 @@ import rwren
 import texture2ddecoder as t2d
 
 SRC = sys.argv[1]                         # extracted REVCRUSORIG folder
-OUT = 'out'
-FIRST_ID = 15083
+OUT = os.environ.get('OUT', 'out')
+FIRST_ID = int(os.environ.get('FIRST_ID', '15083'))
+PLAN = os.environ.get('PLAN', 'cars_plan.tsv')
+DPFX = os.environ.get('DPFX', 'pc')
+TPFX = os.environ.get('TPFX', 'p')
+SKIP_IDE = os.environ.get('SKIP_IDE') == '1'
 FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 os.makedirs(f'{OUT}/cache/files/texdb/cars', exist_ok=True)
 os.makedirs(f'{OUT}/cache/files/data', exist_ok=True)
@@ -102,7 +106,7 @@ def badge_replace(px):
     bg.alpha_composite(r, ((w - r.width) // 2, (h - r.height) // 2)); return np.asarray(bg)
 
 # ------------------------------------------------------------------ inputs
-plan = [l.rstrip('\n').split('\t') for l in open('cars_plan.tsv') if l.strip()]   # orig_id, image, nova name, speed
+plan = [l.rstrip('\n').split('\t') for l in open(PLAN) if l.strip()]   # orig_id, image, nova name, speed
 their = {}
 for l in open(f'{SRC}/cache/files/DATA/vehicles.ide', encoding='latin-1'):
     p = [x.strip() for x in l.split('#')[0].split(',')]
@@ -141,10 +145,10 @@ for i, (oid, image, nname, spd) in enumerate(plan):
     p = their.get(oid)
     if not p: skipped.append((oid, nname, 'no ide')); continue
     typ = p[3].lower()
-    if typ not in ('car', 'bike', 'quad', 'mtruck'): skipped.append((oid, nname, typ)); continue
+    if typ not in ('car', 'bike', 'quad', 'mtruck', 'heli'): skipped.append((oid, nname, typ)); continue
     data = read_dff(p[1])
     if data is None: skipped.append((oid, nname, 'no dff ' + p[1])); continue
-    k = len(meta); dname = 'pc%03d' % k; pre = 'p%03d_' % k
+    k = len(meta); dname = DPFX + '%03d' % k; pre = TPFX + '%03d_' % k
     used = set()
     def mp(n):
         l = n.lower()
@@ -179,11 +183,11 @@ for i, (oid, image, nname, spd) in enumerate(plan):
     img_entries.append((dname + '.dff', out))
     nid = FIRST_ID + k
     base = pick_base(typ, p[4], spd); bl = stock.get([kk for kk, v in stock.items() if v[0] == base][0])[1]
-    q = list(p); q[0] = str(nid); q[1] = dname; q[2] = dname; q[3] = 'bike' if typ == 'bike' else ('quad' if typ == 'quad' else 'car')
+    q = list(p); q[0] = str(nid); q[1] = dname; q[2] = dname; q[3] = typ if typ in ('bike', 'quad', 'heli') else 'car'
     q[4] = bl[4]; q[5] = bl[5]
     ide_add.append(', '.join(q))
     col_add.append(f'{dname}, 1,1, 0,0, 3,3, 79,79, 86,86, 6,6, 2,2, 125,125')
-    pr = price_of(spd, typ)
+    pr = 0 if os.environ.get('NOPRICE') else price_of(spd, typ)
     meta.append(dict(id=nid, dff=dname, name=nname, base=base, price=pr, type=typ, speed=spd, orig=oid, missing_tex=missing))
     print(k, nid, nname, typ, 'base', base, 'tex', len(used), 'missing', missing, flush=True)
 
@@ -200,19 +204,22 @@ open(B + '.dxt.dat', 'wb').write(dat); open(B + '.dxt.tmb', 'wb').write(tmb)
 open(B + '.txt', 'w', encoding='latin-1', newline='\n').write('cat=0 name=Default onfoot=5 slow=5 fast=5 defaultformat=2 defaultstream=0\n' + '\n'.join(txt) + '\n')
 
 # ------------------------------------------------------------------ ide / carcols
-for src, dst in (('nova_base/vehicles.ide', 'data/vehicles.ide'), ('nova_base/vehicles_samp.ide', 'SAMP/vehicles.ide')):
+for src in ([] if SKIP_IDE else [1]): pass
+for src, dst in (() if SKIP_IDE else (('nova_base/vehicles.ide', 'data/vehicles.ide'), ('nova_base/vehicles_samp.ide', 'SAMP/vehicles.ide'))):
     L = open(src, encoding='latin-1').read().split('\n'); o = []; done = False
     for l in L:
         o.append(l)
         if not done and l.startswith('15082,'): o += ide_add; done = True
     assert done, 'anchor 15082 missing in ' + src
     open(f'{OUT}/cache/files/{dst}', 'w', encoding='latin-1').write('\n'.join(o))
-L = open('nova_base/carcols.dat', encoding='latin-1').read().split('\n'); o = []; done = False
-for l in L:
-    o.append(l)
-    if not done and l.startswith('nvm12,'): o += col_add; done = True
-assert done
-open(f'{OUT}/cache/files/data/carcols.dat', 'w', encoding='latin-1').write('\n'.join(o))
+if not SKIP_IDE:
+    L = open('nova_base/carcols.dat', encoding='latin-1').read().split('\n'); o = []; done = False
+    for l in L:
+        o.append(l)
+        if not done and l.startswith('nvm12,'): o += col_add; done = True
+    assert done
+    open(f'{OUT}/cache/files/data/carcols.dat', 'w', encoding='latin-1').write('\n'.join(o))
+open(f'{OUT}/ide_add.txt', 'w').write('\n'.join(ide_add) + '\n'); open(f'{OUT}/carcols_add.txt', 'w').write('\n'.join(col_add) + '\n')
 json.dump(dict(cars=meta, skipped=skipped), open(f'{OUT}/meta.json', 'w'), indent=1)
 print('cars', len(meta), 'skipped', len(skipped), skipped[:20])
 print('img MB', os.path.getsize(f'{OUT}/cache/files/texdb/cars.img') / 1e6, 'tex MB', len(dat) / 1e6, 'textures', len(txt))

@@ -1,0 +1,35 @@
+name: Faction cars preview
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get archive from private release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download private-studio-src -R "$GITHUB_REPOSITORY" -p 'archive.zip.part*'
+          cat archive.zip.part* > archive.zip && rm archive.zip.part*
+          sudo apt-get install -y -qq p7zip-full fonts-dejavu-core >/dev/null 2>&1 || true
+          for p in "REVCRUSORIG/cache/files/texdb/CARS.img" "REVCRUSORIG/cache/files/texdb/GTA3.img" "REVCRUSORIG/cache/files/texdb/cars/*" "REVCRUSORIG/cache/files/texdb/vinils_cars/*" "REVCRUSORIG/cache/files/texdb/gta_stock/*" "REVCRUSORIG/cache/files/texdb/other/*" "REVCRUSORIG/cache/files/texdb/txd/*" "REVCRUSORIG/cache/files/DATA/vehicles.ide"; do 7z x -y -osrc archive.zip "$p" >/dev/null; done
+          rm archive.zip
+      - name: Convert faction cars
+        env: { OUT: outf, FIRST_ID: "15298", PLAN: faction_plan.tsv, DPFX: pf, TPFX: f, SKIP_IDE: "1", NOPRICE: "1" }
+        run: |
+          pip install -q pillow numpy texture2ddecoder etcpak opencv-python-headless
+          python3 convert.py src/REVCRUSORIG
+      - name: Preview
+        env: { OUT: outf, TITLE: "NOVA faction cars (in-game models)" }
+        run: python3 preview.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: faction
+          path: outf
+          retention-days: 5
