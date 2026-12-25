@@ -23,12 +23,13 @@ jobs:
           gh release download "${{ inputs.src_tag }}" -R "$GITHUB_REPOSITORY" -p 'archive.zip.part*'
           cat archive.zip.part* > archive.zip && rm archive.zip.part*
           sudo apt-get install -y -qq p7zip-full fonts-dejavu-core >/dev/null 2>&1 || true
-          for p in "REVCRUSORIG/cache/files/texdb/CARS.img" "REVCRUSORIG/cache/files/texdb/GTA3.img" "REVCRUSORIG/cache/files/texdb/cars/*" "REVCRUSORIG/cache/files/texdb/vinils_cars/*" "REVCRUSORIG/cache/files/texdb/gta_stock/*" "REVCRUSORIG/cache/files/texdb/other/*" "REVCRUSORIG/cache/files/texdb/txd/*" "REVCRUSORIG/cache/files/DATA/vehicles.ide"; do 7z x -y -osrc archive.zip "$p" >/dev/null; done
+          for p in "REVCRUSORIG/cache/files/texdb/CARS.img" "REVCRUSORIG/cache/files/texdb/GTA3.img" "REVCRUSORIG/cache/files/texdb/cars/*" "REVCRUSORIG/cache/files/texdb/vinils_cars/*" "REVCRUSORIG/cache/files/texdb/gta_stock/*" "REVCRUSORIG/cache/files/texdb/other/*" "REVCRUSORIG/cache/files/texdb/txd/*" "REVCRUSORIG/cache/files/DATA/vehicles.ide" "REVCRUSORIG/cache/files/DATA/handling.cfg"; do 7z x -y -osrc archive.zip "$p" >/dev/null; done
           rm archive.zip; du -sh src
       - name: Convert
         run: |
           pip install -q pillow numpy texture2ddecoder etcpak opencv-python-headless
-          PLAN=combined_plan.tsv python3 convert.py src/REVCRUSORIG
+          python3 makeplan_extra.py src/REVCRUSORIG
+          PLAN=full_plan.tsv python3 convert.py src/REVCRUSORIG
       - name: Preview renders
         run: python3 preview.py
       - uses: actions/upload-artifact@v4
@@ -43,8 +44,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cd out
-          printf 'NOVA CARS PACK (239 cars from PRIVATE studio incl. 24 faction cars, IDs 15083-15321)\n\nSaari cache/files/... files Android/data/com.nova.mobile/files/ mein same jagah daalo.\nNaye: texdb/cars.img + texdb/cars/ folder. Badle: data/vehicles.ide, SAMP/vehicles.ide, data/carcols.dat.\nServer: Nova_Server_latest.zip ka fmrp.amx bhi zaroori.\n' > KAISE_DALE.txt
+          printf 'NOVA CARS PACK (all PRIVATE studio cars incl. 24 faction cars, IDs 15083+)\n\nSaari cache/files/... files Android/data/com.nova.mobile/files/ mein same jagah daalo.\nNaye: texdb/cars.img + texdb/cars/ folder. Badle: data/vehicles.ide, SAMP/vehicles.ide, data/carcols.dat.\nServer: Nova_Server_latest.zip ka fmrp.amx bhi zaroori.\n' > KAISE_DALE.txt
           zip -q -r ../Nova_Cars_Pack.zip cache KAISE_DALE.txt
           cd .. && ls -l Nova_Cars_Pack.zip
-          gh release create "${{ inputs.out_tag }}" -R "$GITHUB_REPOSITORY" -t "Nova cars pack" -n "239 cars incl. faction, IDs 15083-15321 (private)" || true
+          gh release create "${{ inputs.out_tag }}" -R "$GITHUB_REPOSITORY" -t "Nova cars pack" -n "all cars incl. faction, IDs 15083+ (private)" || true
           gh release upload "${{ inputs.out_tag }}" -R "$GITHUB_REPOSITORY" Nova_Cars_Pack.zip out/meta.json --clobber
