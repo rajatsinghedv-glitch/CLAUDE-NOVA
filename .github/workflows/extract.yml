@@ -1,0 +1,47 @@
+name: Extract from archive
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Direct download URL of the archive"
+        required: true
+      extract:
+        description: "Space separated wildcards of files to pull out (kept private as an artifact)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download (resumable)
+        env:
+          FILE_URL: ${{ inputs.url }}
+        run: |
+          ok=0
+          for try in $(seq 1 15); do
+            if curl -L --fail --http1.1 -C - --retry 3 --retry-delay 5 -A "Mozilla/5.0" -o archive.bin "$FILE_URL"; then ok=1; break; fi
+            echo "interrupted (try $try) at $(stat -c %s archive.bin 2>/dev/null || echo 0) bytes"; sleep 5
+          done
+          [ "$ok" = 1 ] || { echo "::error::Download failed - the link may have expired."; exit 1; }
+          file archive.bin; ls -l archive.bin
+          if file archive.bin | grep -qi html; then echo "::error::Got an HTML page, the link expired."; exit 1; fi
+
+      - name: Extract selected files
+        env:
+          PATTERNS: ${{ inputs.extract }}
+        run: |
+          sudo apt-get install -y -qq p7zip-full >/dev/null 2>&1 || true
+          mkdir -p out
+          set -f; for p in $PATTERNS; do 7z x -y -oout archive.bin -r "$p" >/dev/null || true; done; set +f
+          du -sh out; find out -type f -printf "%10s  %p\n" | sort -k2 | head -200
+
+      - name: Save (private artifact)
+        uses: actions/upload-artifact@v4
+        with:
+          name: extracted
+          path: out
+          retention-days: 3
