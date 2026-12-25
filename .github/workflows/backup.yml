@@ -1,0 +1,37 @@
+name: Backup archive to private release
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        required: true
+      tag:
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download (resumable)
+        env:
+          FILE_URL: ${{ inputs.url }}
+        run: |
+          ok=0
+          for try in $(seq 1 15); do
+            if curl -L --fail --http1.1 -C - --retry 3 --retry-delay 5 -A "Mozilla/5.0" -o archive.zip "$FILE_URL"; then ok=1; break; fi
+            sleep 5
+          done
+          [ "$ok" = 1 ] || exit 1
+          unzip -tq archive.zip | tail -1
+          split -b 1900m -d archive.zip archive.zip.part
+          ls -l archive.zip.part*
+          sha256sum archive.zip > archive.zip.sha256
+      - name: Upload to private release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${{ inputs.tag }}" -R "$GITHUB_REPOSITORY" -t "${{ inputs.tag }}" -n "Private backup (split, join with: cat archive.zip.part* > archive.zip)" || true
+          gh release upload "${{ inputs.tag }}" -R "$GITHUB_REPOSITORY" archive.zip.part* archive.zip.sha256 --clobber
