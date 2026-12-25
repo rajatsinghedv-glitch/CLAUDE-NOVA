@@ -28,7 +28,7 @@ jobs:
       - name: Convert
         run: |
           pip install -q pillow numpy texture2ddecoder etcpak opencv-python-headless
-          python3 convert.py src/REVCRUSORIG
+          PLAN=combined_plan.tsv python3 convert.py src/REVCRUSORIG
       - name: Preview renders
         run: python3 preview.py
       - uses: actions/upload-artifact@v4
@@ -43,8 +43,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cd out
-          printf 'NOVA CARS PACK (215 cars from PRIVATE studio, IDs 15083+)\n\nSaari cache/files/... files Android/data/com.nova.mobile/files/ mein same jagah daalo.\nNaye: texdb/cars.img + texdb/cars/ folder. Badle: data/vehicles.ide, SAMP/vehicles.ide, data/carcols.dat.\nServer: Nova_Server_latest.zip ka fmrp.amx bhi zaroori.\n' > KAISE_DALE.txt
+          printf 'NOVA CARS PACK (239 cars from PRIVATE studio incl. 24 faction cars, IDs 15083-15321)\n\nSaari cache/files/... files Android/data/com.nova.mobile/files/ mein same jagah daalo.\nNaye: texdb/cars.img + texdb/cars/ folder. Badle: data/vehicles.ide, SAMP/vehicles.ide, data/carcols.dat.\nServer: Nova_Server_latest.zip ka fmrp.amx bhi zaroori.\n' > KAISE_DALE.txt
           zip -q -r ../Nova_Cars_Pack.zip cache KAISE_DALE.txt
           cd .. && ls -l Nova_Cars_Pack.zip
-          gh release create "${{ inputs.out_tag }}" -R "$GITHUB_REPOSITORY" -t "Nova cars pack" -n "215 cars, IDs 15083+ (private)" || true
+          gh release create "${{ inputs.out_tag }}" -R "$GITHUB_REPOSITORY" -t "Nova cars pack" -n "239 cars incl. faction, IDs 15083-15321 (private)" || true
           gh release upload "${{ inputs.out_tag }}" -R "$GITHUB_REPOSITORY" Nova_Cars_Pack.zip out/meta.json --clobber

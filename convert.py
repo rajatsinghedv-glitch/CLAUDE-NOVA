@@ -143,8 +143,10 @@ def price_of(speed, typ):
 # ------------------------------------------------------------------ build
 img_entries = []; dat = bytearray(); tmb = bytearray(); txt = []; meta = []; ide_add = []; col_add = []
 written = set(); skipped = []
-for i, (oid, image, nname, spd) in enumerate(plan):
-    oid = int(oid); spd = int(spd or 0)
+for i, row in enumerate(plan):
+    oid, image, nname, spd = row[:4]; oid = int(oid); spd = int(spd or 0)
+    base_ov = int(row[4]) if len(row) > 4 and row[4].strip() else 0
+    no_price = len(row) > 5 and row[5].strip() == '0'
     p = their.get(oid)
     if not p: skipped.append((oid, nname, 'no ide')); continue
     typ = p[3].lower()
@@ -185,12 +187,12 @@ for i, (oid, image, nname, spd) in enumerate(plan):
         Image.fromarray(a).resize((max(1, w // 4), max(1, h // 4))).save(f'prev_{new}.png')   # small copy for the preview render
     img_entries.append((dname + '.dff', out))
     nid = FIRST_ID + k
-    base = pick_base(typ, p[4], spd); bl = stock.get([kk for kk, v in stock.items() if v[0] == base][0])[1]
+    base = base_ov or pick_base(typ, p[4], spd); bl = stock.get([kk for kk, v in stock.items() if v[0] == base][0])[1]
     q = list(p); q[0] = str(nid); q[1] = dname; q[2] = dname; q[3] = typ if typ in ('bike', 'quad', 'heli') else 'car'
     q[4] = bl[4]; q[5] = bl[5]
     ide_add.append(', '.join(q))
     col_add.append(f'{dname}, 1,1, 0,0, 3,3, 79,79, 86,86, 6,6, 2,2, 125,125')
-    pr = 0 if os.environ.get('NOPRICE') else price_of(spd, typ)
+    pr = 0 if (no_price or os.environ.get('NOPRICE')) else price_of(spd, typ)
     meta.append(dict(id=nid, dff=dname, name=nname, base=base, price=pr, type=typ, speed=spd, orig=oid, missing_tex=missing))
     print(k, nid, nname, typ, 'base', base, 'tex', len(used), 'missing', missing, flush=True)
 
