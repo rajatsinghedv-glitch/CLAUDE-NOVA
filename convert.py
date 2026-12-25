@@ -115,10 +115,11 @@ for l in open(f'{SRC}/cache/files/DATA/vehicles.ide', encoding='latin-1'):
     p = [x.strip() for x in l.split('#')[0].split(',')]
     if len(p) >= 11 and p[0].isdigit(): their[int(p[0])] = p
 nova_lines = open('nova_base/vehicles.ide', encoding='latin-1').read().split('\n')
-stock = {}
+stock = {}; stock_id = {}
 for l in nova_lines:
     p = [x.strip() for x in l.split(',')]
-    if len(p) >= 6 and p[0].isdigit() and 400 <= int(p[0]) <= 611: stock[p[4].upper()] = (int(p[0]), p)
+    if len(p) >= 6 and p[0].isdigit() and 400 <= int(p[0]) <= 611:
+        stock.setdefault(p[4].upper(), (int(p[0]), p)); stock_id[int(p[0])] = p
 IMGS = [Img(f'{SRC}/cache/files/texdb/{n}') for n in ('CARS.img', 'GTA3.img') if os.path.exists(f'{SRC}/cache/files/texdb/{n}')]
 def read_dff(name):
     for I in IMGS:
@@ -187,7 +188,7 @@ for i, row in enumerate(plan):
         Image.fromarray(a).resize((max(1, w // 4), max(1, h // 4))).save(f'prev_{new}.png')   # small copy for the preview render
     img_entries.append((dname + '.dff', out))
     nid = FIRST_ID + k
-    base = base_ov or pick_base(typ, p[4], spd); bl = stock.get([kk for kk, v in stock.items() if v[0] == base][0])[1]
+    base = base_ov or pick_base(typ, p[4], spd); bl = stock_id.get(base) or stock_id[401]
     q = list(p); q[0] = str(nid); q[1] = dname; q[2] = dname; q[3] = typ if typ in ('bike', 'quad', 'heli') else 'car'
     q[4] = bl[4]; q[5] = bl[5]
     ide_add.append(', '.join(q))
