@@ -65,7 +65,10 @@ def load_tex(name):
     e = DBI.get(name.lower())
     if not e: return None
     f = _fh.setdefault(e[0], open(e[0], 'rb')); f.seek(e[1])
-    a, gl, w, h, sz = struct.unpack('<HHHHI', f.read(12)); h &= 0x7fff; d = f.read(sz)
+    hdr = f.read(12)
+    if len(hdr) < 12: return None
+    a, gl, w, h, sz = struct.unpack('<HHHHI', hdr); h &= 0x7fff; d = f.read(sz)
+    if w == 0 or h == 0 or len(d) < sz: return None
     try:
         if gl in (0x8D64, 0x9274, 0x83f0, 0x83f1):
             unit = 8
