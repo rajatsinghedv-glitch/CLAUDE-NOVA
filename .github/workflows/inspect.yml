@@ -1,0 +1,45 @@
+name: Inspect backed-up archive
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        required: true
+      extract:
+        description: "space separated wildcards to pull out (private artifact)"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "${{ inputs.tag }}" -R "$GITHUB_REPOSITORY" -p 'archive.zip.part*'
+          cat archive.zip.part* > archive.zip && rm archive.zip.part*
+          sudo apt-get install -y -qq p7zip-full >/dev/null 2>&1 || true
+          7z l -ba -slt archive.zip | awk -F' = ' '/^Path = /{p=$2} /^Size = /{print $2"\t"p}' > listing.tsv
+          echo "Entries: $(wc -l < listing.tsv)"
+          echo "----- folders (depth 4) -----"
+          awk -F'\t' '{n=split($2,a,"/"); k=a[1]; for(i=2;i<=4&&i<n;i++) k=k"/"a[i]; c[k]++; s[k]+=$1} END{for(k in c) printf "%8.1f MB %6d  %s\n", s[k]/1048576, c[k], k}' listing.tsv | sort -k4 | head -300
+          echo "----- largest -----"
+          sort -t$'\t' -k1,1nr listing.tsv | head -50 | awk -F'\t' '{printf "%8.1f MB  %s\n", $1/1048576, $2}'
+      - name: Extract
+        if: ${{ inputs.extract != '' }}
+        env:
+          PATTERNS: ${{ inputs.extract }}
+        run: |
+          mkdir -p out; set -f; for p in $PATTERNS; do 7z x -y -oout archive.zip -r "$p" >/dev/null || true; done; set +f
+          find out -type f -size +40M -delete; du -sh out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: inspect
+          path: |
+            listing.tsv
+            out
+          retention-days: 5
