@@ -28,8 +28,7 @@ jobs:
       - name: Convert
         run: |
           pip install -q pillow numpy texture2ddecoder etcpak opencv-python-headless
-          python3 makeplan_extra.py src/REVCRUSORIG
-          PLAN=full_plan.tsv python3 convert.py src/REVCRUSORIG
+          PLAN=full_plan_v4.tsv python3 convert.py src/REVCRUSORIG
       - name: Preview renders
         run: python3 preview.py
       - uses: actions/upload-artifact@v4
