@@ -4,6 +4,10 @@ Owner: Daksh (Hinglish mein jawab do, chhota aur seedha). Game: Nova Mobile, SA-
 
 ## Kaam kaise milta hai
 - Owner files `inbox/` folder mein daalta hai (ya release asset) aur issue/comment mein `@claude` likh ke batata hai kya karna hai.
+- Owner DOWNLOAD LINK bhi de sakta hai: `curl -L --fail --retry 3 -A "Mozilla/5.0" -o file "<link>"` se khud download karo (resume ke liye `-C -`).
+  Google Drive: `https://drive.google.com/uc?export=download&id=<ID>` (bade file pe `&confirm=t`), Dropbox: link ke end mein `dl=1`, MediaFire: page se direct link nikaalo.
+  Download ke baad `file` se check karo ki HTML page to nahi aaya (link expire/galat). Zip/rar/7z ko `7z x` se kholo. Downloaded files ko commit mat karo, `work/` mein rakho.
+  Kisi aur ke game ki file ho to owner se poochho ki use karne ki permission hai.
 - Kaam khatam hone pe: output zip ko GitHub release mein daalo (`gh release create auto-<issue>-<n> dist/* --notes ...`), aur issue pe chhota comment: kya bana, kaise daalna hai, kya test karna hai.
 - Kuch naya game mein daalne se pehle PREVIEW image banao (jpg) aur release mein daalo. Owner "ok/add kr" bole tab final.
 
