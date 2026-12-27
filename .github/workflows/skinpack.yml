@@ -2,7 +2,7 @@ name: Skin pack
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -20,6 +20,9 @@ jobs:
           rm -f archive.zip; du -sh src/REVCRUSORIG/cache/files/texdb/*
           python3 skinpack.py src/REVCRUSORIG
           cd skout && zip -q -9 ../nova_skins.zip * && cd .. && ls -la nova_skins.zip
+          python3 tools/make_skins_img.py && (cd dist && zip -qr -6 ../Nova_Skins_184.zip files)
+          gh release delete nova-skins-184 -y --cleanup-tag 2>/dev/null || true
+          gh release create nova-skins-184 Nova_Skins_184.zip --title "Nova skins 184 (skins.img + peds.ide)" --notes "Base for adding more skins. Add new skins INTO this skins.img, never replace."
       - uses: actions/upload-artifact@v4
         with:
           name: skinpack
