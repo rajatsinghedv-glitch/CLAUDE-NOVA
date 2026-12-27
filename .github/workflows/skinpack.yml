@@ -1,0 +1,27 @@
+name: Skin pack
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download private-studio-src -R "$GITHUB_REPOSITORY" -p 'archive.zip.part*'
+          cat archive.zip.part* > archive.zip && rm archive.zip.part*
+          sudo apt-get install -y -qq p7zip-full >/dev/null 2>&1 || true
+          pip install -q numpy pillow texture2ddecoder
+          7z x -y -osrc archive.zip "REVCRUSORIG/cache/files/DATA/peds.ide" "REVCRUSORIG/cache/files/texdb/*" -x!REVCRUSORIG/cache/files/texdb/CARS.img -x!REVCRUSORIG/cache/files/texdb/cars -x!REVCRUSORIG/cache/files/texdb/vinils_cars >/dev/null
+          rm -f archive.zip; du -sh src/REVCRUSORIG/cache/files/texdb/*
+          python3 skinpack.py src/REVCRUSORIG
+          cd skout && zip -q -9 ../nova_skins.zip * && cd .. && ls -la nova_skins.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: skinpack
+          path: nova_skins.zip
+          retention-days: 3
