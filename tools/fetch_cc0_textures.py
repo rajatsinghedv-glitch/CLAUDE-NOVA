@@ -3,7 +3,10 @@ import json, urllib.request, os
 from PIL import Image, ImageDraw
 UA={'User-Agent':'NovaMobile-texture-fetch/1.0'}
 def get(u): return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60).read()
+import sys
 want={'asphalt':['asphalt','road'],'grass':['grass'],'paving':['paving','pavement','tiles','brick'],'concrete':['concrete'],'ground':['ground','dirt','gravel']}
+if len(sys.argv)>1 and sys.argv[1]=='interior':
+    want={'woodfloor':['wood_floor','parquet','floor_wood','wood_planks','laminate'],'carpet':['carpet'],'fabric':['fabric','leather','velvet'],'plaster':['plaster','painted'],'tile':['floor_tiles','tiles','marble'],'metal':['metal','steel','aluminium'],'wood':['wood_table','veneer','wood']}
 os.makedirs('ptex',exist_ok=True)
 allt=json.loads(get('https://api.polyhaven.com/assets?t=textures'))
 picked=[]
