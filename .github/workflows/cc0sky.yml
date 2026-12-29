@@ -1,0 +1,19 @@
+name: CC0 sky fetch
+on:
+  push:
+    branches: [main]
+    paths: ['tools/fetch_cc0_sky.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q numpy opencv-python-headless && python3 tools/fetch_cc0_sky.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: psky
+          path: psky
+          retention-days: 3
