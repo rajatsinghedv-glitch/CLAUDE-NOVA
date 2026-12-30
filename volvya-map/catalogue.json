@@ -1,0 +1,5040 @@
+{
+ "stats": {
+  "first_id": 21000,
+  "last_id": 22617,
+  "assets": 172,
+  "models": 1618,
+  "placements": 29225,
+  "regions": {
+   "terrain": 1195,
+   "roads": 461,
+   "volvya": 10346,
+   "nordgrad": 5570,
+   "polarsk": 4389,
+   "rail": 6,
+   "airport": 48,
+   "villages": 625,
+   "world": 2,
+   "nature": 6575,
+   "interiors": 8
+  },
+  "game_tris": 438689,
+  "high_tris": 1391893,
+  "unplaced": [],
+  "skipped": []
+ },
+ "assets": {
+  "res_k5a": {
+   "id": 21000,
+   "model": "vlv_res_k5a",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 6100,
+   "verts": 11261,
+   "size": [
+    51.4,
+    15.5,
+    18.5
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "corrug",
+    "glass",
+    "glass_c",
+    "metal",
+    "panel",
+    "planks",
+    "seam",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21001,
+   "high_tris": 16586,
+   "lod_tris": 38,
+   "name": "Five-storey Khrushchyovka, cream panel",
+   "category": "RESIDENTIAL",
+   "keywords": "Soviet residential blocks; Russian residential architecture; khrushchyovka facade",
+   "placed": 38
+  },
+  "res_k5b": {
+   "id": 21002,
+   "model": "vlv_res_k5b",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 4258,
+   "verts": 8026,
+   "size": [
+    42.6,
+    15.5,
+    19.2
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "corrug",
+    "glass",
+    "glass_c",
+    "metal",
+    "seam",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21003,
+   "high_tris": 12848,
+   "lod_tris": 14,
+   "name": "Five-storey Khrushchyovka, silicate brick",
+   "category": "RESIDENTIAL",
+   "keywords": "Soviet residential blocks; Russian residential architecture; brick khrushchyovka",
+   "placed": 39
+  },
+  "res_k5c": {
+   "id": 21004,
+   "model": "vlv_res_k5c",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 5002,
+   "verts": 8989,
+   "size": [
+    39.0,
+    16.5,
+    18.5
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "planks",
+    "plaster",
+    "seam",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21005,
+   "high_tris": 17206,
+   "lod_tris": 28,
+   "name": "Five-storey Khrushchyovka, renovated two-tone",
+   "category": "RESIDENTIAL",
+   "keywords": "Soviet residential blocks; Russian residential architecture; renovated five-storey",
+   "placed": 45
+  },
+  "res_p9a": {
+   "id": 21006,
+   "model": "vlv_res_p9a",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 9602,
+   "verts": 17384,
+   "size": [
+    58.1,
+    16.2,
+    30.1
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "panel",
+    "planks",
+    "seam",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21007,
+   "high_tris": 32122,
+   "lod_tris": 38,
+   "name": "Nine-storey panel slab, blue seams",
+   "category": "RESIDENTIAL",
+   "keywords": "Soviet residential blocks; Russian residential architecture; nine-storey panel apartment",
+   "placed": 29
+  },
+  "res_p9b": {
+   "id": 21008,
+   "model": "vlv_res_p9b",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 6840,
+   "verts": 12375,
+   "size": [
+    38.9,
+    16.2,
+    30.1
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "panel",
+    "planks",
+    "seam",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21009,
+   "high_tris": 22122,
+   "lod_tris": 28,
+   "name": "Nine-storey panel slab, ochre end walls",
+   "category": "RESIDENTIAL",
+   "keywords": "Soviet residential blocks; Russian residential architecture; panel housing series",
+   "placed": 40
+  },
+  "res_p9c": {
+   "id": 21010,
+   "model": "vlv_res_p9c",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 7580,
+   "verts": 14111,
+   "size": [
+    45.4,
+    17.4,
+    30.1
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "panel",
+    "planks",
+    "seam",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21011,
+   "high_tris": 25546,
+   "lod_tris": 28,
+   "name": "Nine-storey brick block with loggia columns",
+   "category": "RESIDENTIAL",
+   "keywords": "Soviet residential blocks; Russian residential architecture; brick nine-storey",
+   "placed": 27
+  },
+  "res_p12a": {
+   "id": 21012,
+   "model": "vlv_res_p12a",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 8608,
+   "verts": 15461,
+   "size": [
+    38.6,
+    17.4,
+    38.8
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "panel",
+    "planks",
+    "seam",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21013,
+   "high_tris": 29546,
+   "lod_tris": 28,
+   "name": "Twelve-storey panel block, green balconies",
+   "category": "RESIDENTIAL",
+   "keywords": "Soviet residential blocks; Russian residential architecture; twelve-storey panel",
+   "placed": 63
+  },
+  "res_p12b": {
+   "id": 21014,
+   "model": "vlv_res_p12b",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 7732,
+   "verts": 13834,
+   "size": [
+    26.4,
+    22.6,
+    38.8
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "panel",
+    "planks",
+    "seam",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21015,
+   "high_tris": 30286,
+   "lod_tris": 28,
+   "name": "Twelve-storey single-section tower, terracotta",
+   "category": "RESIDENTIAL",
+   "keywords": "Soviet residential blocks; Russian residential architecture; point tower",
+   "placed": 15
+  },
+  "res_p16a": {
+   "id": 21016,
+   "model": "vlv_res_p16a",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 16228,
+   "verts": 28963,
+   "size": [
+    32.8,
+    25.6,
+    50.4
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "panel",
+    "planks",
+    "seam",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21017,
+   "high_tris": 60788,
+   "lod_tris": 56,
+   "name": "Sixteen-storey stepped tower, white and rust",
+   "category": "RESIDENTIAL",
+   "keywords": "Soviet residential blocks; Russian residential architecture; sixteen-storey residential tower",
+   "placed": 13
+  },
+  "res_p16b": {
+   "id": 21018,
+   "model": "vlv_res_p16b",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 16054,
+   "verts": 28615,
+   "size": [
+    32.8,
+    25.6,
+    50.4
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "panel",
+    "seam",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21019,
+   "high_tris": 60182,
+   "lod_tris": 56,
+   "name": "Sixteen-storey stepped tower, grey and teal",
+   "category": "RESIDENTIAL",
+   "keywords": "Soviet residential blocks; Russian residential architecture; sixteen-storey residential tower",
+   "placed": 15
+  },
+  "res_brut1": {
+   "id": 21020,
+   "model": "vlv_res_brut1",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 10464,
+   "verts": 19101,
+   "size": [
+    62.0,
+    17.0,
+    35.9
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "planks",
+    "seam",
+    "white"
+   ],
+   "boxes": 19,
+   "lod": 21021,
+   "high_tris": 28018,
+   "lod_tris": 194,
+   "name": "Brutalist complex on pilotis",
+   "category": "RESIDENTIAL",
+   "keywords": "Soviet brutalist architecture",
+   "placed": 10
+  },
+  "res_brut2": {
+   "id": 21022,
+   "model": "vlv_res_brut2",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 12396,
+   "verts": 22730,
+   "size": [
+    33.8,
+    22.8,
+    48.6
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "planks",
+    "seam",
+    "white"
+   ],
+   "boxes": 3,
+   "lod": 21023,
+   "high_tris": 37050,
+   "lod_tris": 48,
+   "name": "Brutalist terraced tower with corner cores",
+   "category": "RESIDENTIAL",
+   "keywords": "Soviet brutalist architecture",
+   "placed": 10
+  },
+  "res_stal1": {
+   "id": 21024,
+   "model": "vlv_res_stal1",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 10676,
+   "verts": 19633,
+   "size": [
+    45.9,
+    41.2,
+    23.1
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "seam",
+    "stone",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21025,
+   "high_tris": 37598,
+   "lod_tris": 26,
+   "name": "Stalinist courtyard block, L plan, yellow stucco",
+   "category": "RESIDENTIAL",
+   "keywords": "Saint Petersburg historical architecture; Soviet courtyard apartment blocks",
+   "placed": 17
+  },
+  "res_stal2": {
+   "id": 21026,
+   "model": "vlv_res_stal2",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 16094,
+   "verts": 29292,
+   "size": [
+    45.9,
+    41.2,
+    26.4
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "seam",
+    "stone",
+    "white"
+   ],
+   "boxes": 3,
+   "lod": 21027,
+   "high_tris": 59240,
+   "lod_tris": 38,
+   "name": "Stalinist courtyard block, U plan, terracotta",
+   "category": "RESIDENTIAL",
+   "keywords": "Saint Petersburg historical architecture; Soviet courtyard apartment blocks",
+   "placed": 20
+  },
+  "res_stal3": {
+   "id": 21028,
+   "model": "vlv_res_stal3",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 8676,
+   "verts": 16029,
+   "size": [
+    45.9,
+    41.2,
+    19.8
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "seam",
+    "stone",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21029,
+   "high_tris": 30756,
+   "lod_tris": 26,
+   "name": "Historic green stucco apartment house",
+   "category": "RESIDENTIAL",
+   "keywords": "Saint Petersburg historical architecture",
+   "placed": 17
+  },
+  "res_glass1": {
+   "id": 21030,
+   "model": "vlv_res_glass1",
+   "txd": "vlv_walls",
+   "dist": 290,
+   "tris": 2748,
+   "verts": 5418,
+   "size": [
+    25.4,
+    28.3,
+    89.2
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21031,
+   "high_tris": 5644,
+   "lod_tris": 128,
+   "name": "Glass residential tower, 24 floors, stepped crown",
+   "category": "RESIDENTIAL",
+   "keywords": "Moscow modern apartment complexes; glass residential towers",
+   "placed": 8
+  },
+  "res_glass2": {
+   "id": 21032,
+   "model": "vlv_res_glass2",
+   "txd": "vlv_walls",
+   "dist": 290,
+   "tris": 2708,
+   "verts": 5376,
+   "size": [
+    39.0,
+    32.7,
+    83.9
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "paving",
+    "plaster",
+    "stone"
+   ],
+   "boxes": 2,
+   "lod": 21033,
+   "high_tris": 5660,
+   "lod_tris": 122,
+   "name": "Bronze glass residential tower, 20 floors",
+   "category": "RESIDENTIAL",
+   "keywords": "Moscow modern apartment complexes",
+   "placed": 5
+  },
+  "res_mod1": {
+   "id": 21034,
+   "model": "vlv_res_mod1",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 13050,
+   "verts": 23600,
+   "size": [
+    43.7,
+    21.8,
+    42.4
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "seam",
+    "stone",
+    "tile",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21035,
+   "high_tris": 44090,
+   "lod_tris": 56,
+   "name": "Contemporary complex, white and graphite",
+   "category": "RESIDENTIAL",
+   "keywords": "Contemporary Russian housing; Moscow modern apartment complexes",
+   "placed": 10
+  },
+  "res_mod2": {
+   "id": 21036,
+   "model": "vlv_res_mod2",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 14472,
+   "verts": 27347,
+   "size": [
+    43.7,
+    21.8,
+    39.3
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "planks",
+    "seam",
+    "stone",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21037,
+   "high_tris": 65858,
+   "lod_tris": 56,
+   "name": "Contemporary complex, brick and timber tone",
+   "category": "RESIDENTIAL",
+   "keywords": "Contemporary Russian housing; brick apartment buildings",
+   "placed": 14
+  },
+  "res_mod3": {
+   "id": 21038,
+   "model": "vlv_res_mod3",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 14194,
+   "verts": 26053,
+   "size": [
+    43.7,
+    21.8,
+    54.8
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "seam",
+    "stone",
+    "tile",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21039,
+   "high_tris": 49314,
+   "lod_tris": 56,
+   "name": "Contemporary complex, mustard and pearl",
+   "category": "RESIDENTIAL",
+   "keywords": "Contemporary Russian housing",
+   "placed": 14
+  },
+  "res_lux1": {
+   "id": 21040,
+   "model": "vlv_res_lux1",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 10172,
+   "verts": 18776,
+   "size": [
+    43.7,
+    21.8,
+    26.9
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "seam",
+    "stone",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21041,
+   "high_tris": 37118,
+   "lod_tris": 56,
+   "name": "Luxury limestone residence with arches of glass",
+   "category": "RESIDENTIAL",
+   "keywords": "Luxury apartment complexes",
+   "placed": 12
+  },
+  "res_brk1": {
+   "id": 21042,
+   "model": "vlv_res_brk1",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 6358,
+   "verts": 11962,
+   "size": [
+    37.0,
+    17.4,
+    25.1
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "rtile",
+    "seam",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21043,
+   "high_tris": 26852,
+   "lod_tris": 14,
+   "name": "Brick apartment building with hipped roof",
+   "category": "RESIDENTIAL",
+   "keywords": "Brick apartment buildings",
+   "placed": 17
+  },
+  "res_brk2": {
+   "id": 21044,
+   "model": "vlv_res_brk2",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 5846,
+   "verts": 11176,
+   "size": [
+    34.4,
+    18.4,
+    27.7
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "seam",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21045,
+   "high_tris": 22114,
+   "lod_tris": 28,
+   "name": "Loft-style brick building, large grid windows",
+   "category": "RESIDENTIAL",
+   "keywords": "Brick apartment buildings",
+   "placed": 13
+  },
+  "res_town1": {
+   "id": 21046,
+   "model": "vlv_res_town1",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 2112,
+   "verts": 4015,
+   "size": [
+    35.3,
+    15.2,
+    11.1
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "rtile",
+    "white"
+   ],
+   "boxes": 10,
+   "lod": 21047,
+   "high_tris": 6802,
+   "lod_tris": 114,
+   "name": "Townhouse terrace, five colours",
+   "category": "RESIDENTIAL",
+   "keywords": "Premium gated communities; multi-building residential compounds",
+   "placed": 35
+  },
+  "res_town2": {
+   "id": 21048,
+   "model": "vlv_res_town2",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 1684,
+   "verts": 3217,
+   "size": [
+    28.3,
+    15.2,
+    11.1
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "rtile",
+    "white"
+   ],
+   "boxes": 8,
+   "lod": 21049,
+   "high_tris": 5436,
+   "lod_tris": 92,
+   "name": "Townhouse terrace, brick and white",
+   "category": "RESIDENTIAL",
+   "keywords": "Premium gated communities",
+   "placed": 26
+  },
+  "res_dorm": {
+   "id": 21050,
+   "model": "vlv_res_dorm",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 3104,
+   "verts": 5592,
+   "size": [
+    32.3,
+    15.7,
+    15.5
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "seam",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21051,
+   "high_tris": 10064,
+   "lod_tris": 28,
+   "name": "Workers' dormitory, four storeys",
+   "category": "RESIDENTIAL",
+   "keywords": "Soviet residential blocks; Russian residential architecture",
+   "placed": 44
+  },
+  "hou_izba1": {
+   "id": 21052,
+   "model": "vlv_hou_izba1",
+   "txd": "vlv_walls",
+   "dist": 180,
+   "tris": 952,
+   "verts": 1864,
+   "size": [
+    11.7,
+    10.0,
+    7.9
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "logs",
+    "metal",
+    "planks",
+    "seam",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21053,
+   "high_tris": 2550,
+   "lod_tris": 86,
+   "name": "Log izba with blue carved frames",
+   "category": "HOUSES",
+   "keywords": "Russian village wooden houses; Russian suburban houses",
+   "placed": 25
+  },
+  "hou_izba2": {
+   "id": 21054,
+   "model": "vlv_hou_izba2",
+   "txd": "vlv_walls",
+   "dist": 180,
+   "tris": 548,
+   "verts": 1052,
+   "size": [
+    12.3,
+    11.0,
+    8.1
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "planks",
+    "seam",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21055,
+   "high_tris": 1808,
+   "lod_tris": 86,
+   "name": "Green plank village house",
+   "category": "HOUSES",
+   "keywords": "Russian village wooden houses; Russian suburban houses",
+   "placed": 30
+  },
+  "hou_izba3": {
+   "id": 21056,
+   "model": "vlv_hou_izba3",
+   "txd": "vlv_walls",
+   "dist": 180,
+   "tris": 952,
+   "verts": 1858,
+   "size": [
+    10.5,
+    9.0,
+    7.5
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "logs",
+    "metal",
+    "planks",
+    "rtile",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21057,
+   "high_tris": 2550,
+   "lod_tris": 86,
+   "name": "Weathered log house",
+   "category": "HOUSES",
+   "keywords": "Russian village wooden houses; Russian suburban houses",
+   "placed": 10
+  },
+  "hou_ruin1": {
+   "id": 21058,
+   "model": "vlv_hou_ruin1",
+   "txd": "vlv_walls",
+   "dist": 180,
+   "tris": 824,
+   "verts": 1606,
+   "size": [
+    8.2,
+    9.4,
+    6.7
+   ],
+   "mats": [
+    "concrete",
+    "logs",
+    "metal",
+    "planks",
+    "seam",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21059,
+   "high_tris": 2290,
+   "lod_tris": 14,
+   "name": "Abandoned rural house, boarded up",
+   "category": "HOUSES",
+   "keywords": "Abandoned rural homes",
+   "placed": 15
+  },
+  "hou_brk1": {
+   "id": 21060,
+   "model": "vlv_hou_brk1",
+   "txd": "vlv_walls",
+   "dist": 180,
+   "tris": 526,
+   "verts": 1025,
+   "size": [
+    15.2,
+    11.4,
+    8.2
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "rtile",
+    "stone",
+    "white"
+   ],
+   "boxes": 3,
+   "lod": 21061,
+   "high_tris": 1342,
+   "lod_tris": 48,
+   "name": "Brick family house with garage",
+   "category": "HOUSES",
+   "keywords": "Russian suburban houses; brick family houses",
+   "placed": 52
+  },
+  "hou_brk2": {
+   "id": 21062,
+   "model": "vlv_hou_brk2",
+   "txd": "vlv_walls",
+   "dist": 180,
+   "tris": 546,
+   "verts": 1054,
+   "size": [
+    13.0,
+    11.4,
+    8.2
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "rtile",
+    "stone",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21063,
+   "high_tris": 1706,
+   "lod_tris": 36,
+   "name": "Yellow brick house with dormers",
+   "category": "HOUSES",
+   "keywords": "Russian suburban houses; brick family houses",
+   "placed": 37
+  },
+  "hou_two1": {
+   "id": 21064,
+   "model": "vlv_hou_two1",
+   "txd": "vlv_walls",
+   "dist": 180,
+   "tris": 878,
+   "verts": 1623,
+   "size": [
+    15.2,
+    12.4,
+    11.5
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "rtile",
+    "stone",
+    "white"
+   ],
+   "boxes": 4,
+   "lod": 21065,
+   "high_tris": 2728,
+   "lod_tris": 60,
+   "name": "Two-storey suburban house, white stucco",
+   "category": "HOUSES",
+   "keywords": "Russian suburban houses; brick family houses",
+   "placed": 50
+  },
+  "hou_two2": {
+   "id": 21066,
+   "model": "vlv_hou_two2",
+   "txd": "vlv_walls",
+   "dist": 180,
+   "tris": 898,
+   "verts": 1672,
+   "size": [
+    13.0,
+    11.4,
+    11.1
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "seam",
+    "stone",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21067,
+   "high_tris": 3112,
+   "lod_tris": 36,
+   "name": "Two-storey suburban house, green roof",
+   "category": "HOUSES",
+   "keywords": "Russian suburban houses; brick family houses",
+   "placed": 51
+  },
+  "hou_two3": {
+   "id": 21068,
+   "model": "vlv_hou_two3",
+   "txd": "vlv_walls",
+   "dist": 180,
+   "tris": 780,
+   "verts": 1480,
+   "size": [
+    15.2,
+    11.4,
+    10.7
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "rtile",
+    "stone",
+    "white"
+   ],
+   "boxes": 3,
+   "lod": 21069,
+   "high_tris": 2442,
+   "lod_tris": 48,
+   "name": "Two-storey brick house, hipped roof",
+   "category": "HOUSES",
+   "keywords": "Russian suburban houses; brick family houses",
+   "placed": 49
+  },
+  "hou_dach1": {
+   "id": 21070,
+   "model": "vlv_hou_dach1",
+   "txd": "vlv_walls",
+   "dist": 180,
+   "tris": 317,
+   "verts": 620,
+   "size": [
+    7.0,
+    8.4,
+    7.1
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "planks",
+    "seam",
+    "stone",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": null,
+   "high_tris": 819,
+   "name": "Small dacha, painted planks",
+   "category": "HOUSES",
+   "keywords": "Small countryside cottages",
+   "placed": 15
+  },
+  "hou_dach2": {
+   "id": 21071,
+   "model": "vlv_hou_dach2",
+   "txd": "vlv_walls",
+   "dist": 180,
+   "tris": 98,
+   "verts": 198,
+   "size": [
+    8.0,
+    11.1,
+    7.6
+   ],
+   "mats": [
+    "concrete",
+    "glass_c",
+    "metal",
+    "planks",
+    "rtile",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": null,
+   "high_tris": 98,
+   "name": "A-frame dacha",
+   "category": "HOUSES",
+   "keywords": "Small countryside cottages",
+   "placed": 10
+  },
+  "hou_vil1": {
+   "id": 21072,
+   "model": "vlv_hou_vil1",
+   "txd": "vlv_walls",
+   "dist": 200,
+   "tris": 776,
+   "verts": 1487,
+   "size": [
+    18.2,
+    19.1,
+    8.0
+   ],
+   "mats": [
+    "bitumen",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "paving",
+    "planks",
+    "plaster",
+    "tile",
+    "white"
+   ],
+   "boxes": 4,
+   "lod": 21073,
+   "high_tris": 1888,
+   "lod_tris": 72,
+   "name": "Modern villa, white over timber, pool",
+   "category": "HOUSES",
+   "keywords": "Modern villas",
+   "placed": 6
+  },
+  "hou_vil2": {
+   "id": 21074,
+   "model": "vlv_hou_vil2",
+   "txd": "vlv_walls",
+   "dist": 200,
+   "tris": 776,
+   "verts": 1499,
+   "size": [
+    18.2,
+    19.1,
+    8.0
+   ],
+   "mats": [
+    "bitumen",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "paving",
+    "stone",
+    "tile",
+    "white"
+   ],
+   "boxes": 4,
+   "lod": 21075,
+   "high_tris": 1888,
+   "lod_tris": 72,
+   "name": "Modern villa, slate over stone, pool",
+   "category": "HOUSES",
+   "keywords": "Modern villas",
+   "placed": 6
+  },
+  "hou_mans1": {
+   "id": 21076,
+   "model": "vlv_hou_mans1",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 3965,
+   "verts": 7437,
+   "size": [
+    39.5,
+    20.2,
+    14.6
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "rtile",
+    "seam",
+    "white"
+   ],
+   "boxes": 5,
+   "lod": 21077,
+   "high_tris": 12627,
+   "lod_tris": 169,
+   "name": "Luxury mansion with portico and wings",
+   "category": "HOUSES",
+   "keywords": "Luxury mansions",
+   "placed": 8
+  },
+  "com_super": {
+   "id": 21078,
+   "model": "vlv_com_super",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 772,
+   "verts": 1463,
+   "size": [
+    28.6,
+    22.4,
+    8.2
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "corrug",
+    "glass",
+    "metal",
+    "paving",
+    "signs0"
+   ],
+   "boxes": 1,
+   "lod": 21079,
+   "high_tris": 898,
+   "lod_tris": 32,
+   "name": "Supermarket Polar Market",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; supermarket",
+   "placed": 5
+  },
+  "com_hyper": {
+   "id": 21080,
+   "model": "vlv_com_hyper",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 1200,
+   "verts": 2301,
+   "size": [
+    60.1,
+    39.0,
+    11.2
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "corrug",
+    "glass",
+    "metal",
+    "paving",
+    "signs0"
+   ],
+   "boxes": 1,
+   "lod": 21081,
+   "high_tris": 1454,
+   "lod_tris": 52,
+   "name": "Hypermarket Nordmart",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; hypermarket exterior",
+   "placed": 1
+  },
+  "com_groc": {
+   "id": 21082,
+   "model": "vlv_com_groc",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 296,
+   "verts": 589,
+   "size": [
+    13.0,
+    12.9,
+    8.6
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "metal",
+    "paving",
+    "seam",
+    "signs2",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 326,
+   "name": "Grocery store",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; grocery stores",
+   "placed": 17
+  },
+  "com_cloth": {
+   "id": 21083,
+   "model": "vlv_com_cloth",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 690,
+   "verts": 1342,
+   "size": [
+    14.2,
+    17.0,
+    11.0
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "paving",
+    "signs1",
+    "tile"
+   ],
+   "boxes": 1,
+   "lod": 21084,
+   "high_tris": 1174,
+   "lod_tris": 52,
+   "name": "Urban Fashion boutique",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; clothing stores",
+   "placed": 11
+  },
+  "com_elec": {
+   "id": 21085,
+   "model": "vlv_com_elec",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 888,
+   "verts": 1708,
+   "size": [
+    22.3,
+    18.5,
+    13.5
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "paving",
+    "signs0",
+    "tile"
+   ],
+   "boxes": 1,
+   "lod": 21086,
+   "high_tris": 1508,
+   "lod_tris": 32,
+   "name": "Volt Electronics",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; electronics shops",
+   "placed": 9
+  },
+  "com_furn": {
+   "id": 21087,
+   "model": "vlv_com_furn",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 882,
+   "verts": 1700,
+   "size": [
+    26.6,
+    20.4,
+    10.4
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "paving",
+    "planks",
+    "signs2"
+   ],
+   "boxes": 1,
+   "lod": 21088,
+   "high_tris": 1762,
+   "lod_tris": 32,
+   "name": "Furniture house",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; furniture stores",
+   "placed": 8
+  },
+  "com_rest": {
+   "id": 21089,
+   "model": "vlv_com_rest",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 384,
+   "verts": 742,
+   "size": [
+    17.0,
+    14.4,
+    10.3
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "metal",
+    "paving",
+    "plaster",
+    "seam",
+    "signs1",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 504,
+   "name": "Canteen No.7, retro",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; restaurants",
+   "placed": 13
+  },
+  "com_caf": {
+   "id": 21090,
+   "model": "vlv_com_caf",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 346,
+   "verts": 683,
+   "size": [
+    10.0,
+    11.4,
+    6.2
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "metal",
+    "paving",
+    "planks",
+    "signs1",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 408,
+   "name": "Coffee kiosk-cafe",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; coffee shops",
+   "placed": 15
+  },
+  "com_bake": {
+   "id": 21091,
+   "model": "vlv_com_bake",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 460,
+   "verts": 880,
+   "size": [
+    13.0,
+    11.9,
+    12.8
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "paving",
+    "plaster",
+    "rtile",
+    "signs1",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 1054,
+   "name": "Bakery Kolos",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; bakeries",
+   "placed": 12
+  },
+  "com_fast": {
+   "id": 21092,
+   "model": "vlv_com_fast",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 568,
+   "verts": 1079,
+   "size": [
+    16.3,
+    13.5,
+    10.4
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "metal",
+    "paving",
+    "signs1",
+    "tile"
+   ],
+   "boxes": 1,
+   "lod": 21093,
+   "high_tris": 692,
+   "lod_tris": 32,
+   "name": "Burger Dvor with drive-through",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; fast-food restaurants",
+   "placed": 10
+  },
+  "com_pharm": {
+   "id": 21094,
+   "model": "vlv_com_pharm",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 546,
+   "verts": 1025,
+   "size": [
+    10.6,
+    11.4,
+    10.4
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "paving",
+    "plaster",
+    "signs2"
+   ],
+   "boxes": 1,
+   "lod": 21095,
+   "high_tris": 930,
+   "lod_tris": 32,
+   "name": "Pharmacy Zdrav",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; pharmacies",
+   "placed": 16
+  },
+  "com_conv": {
+   "id": 21096,
+   "model": "vlv_com_conv",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 414,
+   "verts": 793,
+   "size": [
+    9.6,
+    10.4,
+    6.3
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "metal",
+    "panel",
+    "paving",
+    "signs2"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 484,
+   "name": "Corner convenience store",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; convenience stores",
+   "placed": 18
+  },
+  "com_parts": {
+   "id": 21097,
+   "model": "vlv_com_parts",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 504,
+   "verts": 980,
+   "size": [
+    20.6,
+    14.4,
+    7.8
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "corrug",
+    "glass",
+    "metal",
+    "paving",
+    "signs2"
+   ],
+   "boxes": 1,
+   "lod": 21098,
+   "high_tris": 630,
+   "lod_tris": 32,
+   "name": "Tyres and wheels shop",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; vehicle parts stores",
+   "placed": 58
+  },
+  "com_moto": {
+   "id": 21099,
+   "model": "vlv_com_moto",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 698,
+   "verts": 1358,
+   "size": [
+    18.2,
+    17.0,
+    11.0
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "paving",
+    "signs2"
+   ],
+   "boxes": 1,
+   "lod": 21100,
+   "high_tris": 1190,
+   "lod_tris": 52,
+   "name": "Motorcycle dealership",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; motorcycle dealerships",
+   "placed": 8
+  },
+  "com_autoa": {
+   "id": 21101,
+   "model": "vlv_com_autoa",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 972,
+   "verts": 1915,
+   "size": [
+    38.0,
+    26.4,
+    11.5
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "paving",
+    "signs0",
+    "tile",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21102,
+   "high_tris": 1800,
+   "lod_tris": 46,
+   "name": "Volvya Motors showroom",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; Russian car dealership architecture",
+   "placed": 1
+  },
+  "com_autob": {
+   "id": 21103,
+   "model": "vlv_com_autob",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 462,
+   "verts": 917,
+   "size": [
+    32.1,
+    23.0,
+    10.0
+   ],
+   "mats": [
+    "concrete",
+    "corrug",
+    "glass",
+    "metal",
+    "paving",
+    "seam",
+    "signs0"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 548,
+   "name": "Northline Auto showroom",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; Russian car dealership architecture",
+   "placed": 1
+  },
+  "com_bank": {
+   "id": 21104,
+   "model": "vlv_com_bank",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 1204,
+   "verts": 2274,
+   "size": [
+    20.2,
+    18.0,
+    14.4
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "paving",
+    "signs0",
+    "stone",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21105,
+   "high_tris": 3562,
+   "lod_tris": 52,
+   "name": "Volvya Bank branch",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; banks",
+   "placed": 14
+  },
+  "com_courier": {
+   "id": 21106,
+   "model": "vlv_com_courier",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 388,
+   "verts": 761,
+   "size": [
+    14.0,
+    14.4,
+    6.5
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "corrug",
+    "glass",
+    "metal",
+    "paving",
+    "signs1",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 482,
+   "name": "Polar Express parcel office",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; convenience stores",
+   "placed": 10
+  },
+  "com_mall": {
+   "id": 21107,
+   "model": "vlv_com_mall",
+   "txd": "vlv_walls",
+   "dist": 290,
+   "tris": 2752,
+   "verts": 5345,
+   "size": [
+    90.3,
+    64.4,
+    21.7
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "signs0",
+    "signs2",
+    "tile"
+   ],
+   "boxes": 2,
+   "lod": 21108,
+   "high_tris": 3616,
+   "lod_tris": 180,
+   "name": "Shopping mall Severny, atrium and drum entrance",
+   "category": "COMMERCIAL",
+   "keywords": "Russian shopping mall exterior",
+   "placed": 2
+  },
+  "com_cinema": {
+   "id": 21109,
+   "model": "vlv_com_cinema",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 738,
+   "verts": 1405,
+   "size": [
+    39.0,
+    28.6,
+    13.0
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "signs2",
+    "stone",
+    "street",
+    "tile"
+   ],
+   "boxes": 9,
+   "lod": 21110,
+   "high_tris": 1016,
+   "lod_tris": 112,
+   "name": "Cinema Aurora, late-Soviet modernist",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; cinemas; Soviet brutalist architecture",
+   "placed": 2
+  },
+  "com_hotel": {
+   "id": 21111,
+   "model": "vlv_com_hotel",
+   "txd": "vlv_walls",
+   "dist": 290,
+   "tris": 4868,
+   "verts": 8384,
+   "size": [
+    40.3,
+    21.8,
+    45.6
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "signs1",
+    "tile",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21112,
+   "high_tris": 19830,
+   "lod_tris": 54,
+   "name": "Northstar Hotel, 12 floors with sail wall",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; hotels",
+   "placed": 2
+  },
+  "com_plaza": {
+   "id": 21113,
+   "model": "vlv_com_plaza",
+   "txd": "vlv_walls",
+   "dist": 299,
+   "tris": 4548,
+   "verts": 8968,
+   "size": [
+    42.6,
+    39.9,
+    141.3
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "paving",
+    "plaster",
+    "signs1",
+    "stone"
+   ],
+   "boxes": 4,
+   "lod": 21114,
+   "high_tris": 9212,
+   "lod_tris": 132,
+   "name": "Volvya Business Plaza, 30 floors",
+   "category": "COMMERCIAL",
+   "keywords": "Russian business centres; office towers",
+   "placed": 2
+  },
+  "com_offc1": {
+   "id": 21115,
+   "model": "vlv_com_offc1",
+   "txd": "vlv_walls",
+   "dist": 290,
+   "tris": 1882,
+   "verts": 3718,
+   "size": [
+    27.2,
+    24.7,
+    61.2
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "signs0",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21116,
+   "high_tris": 3878,
+   "lod_tris": 134,
+   "name": "Office tower, 16 floors, green glass",
+   "category": "COMMERCIAL",
+   "keywords": "Russian business centres; office towers",
+   "placed": 9
+  },
+  "com_offc2": {
+   "id": 21117,
+   "model": "vlv_com_offc2",
+   "txd": "vlv_walls",
+   "dist": 290,
+   "tris": 4032,
+   "verts": 7647,
+   "size": [
+    36.2,
+    16.5,
+    36.4
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "signs4",
+    "tile"
+   ],
+   "boxes": 1,
+   "lod": 21118,
+   "high_tris": 16262,
+   "lod_tris": 30,
+   "name": "Business centre, nine floors, ribbon windows",
+   "category": "COMMERCIAL",
+   "keywords": "Russian business centres",
+   "placed": 11
+  },
+  "com_market": {
+   "id": 21119,
+   "model": "vlv_com_market",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 1294,
+   "verts": 2570,
+   "size": [
+    34.6,
+    29.6,
+    12.9
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "planks",
+    "seam",
+    "signs2",
+    "white"
+   ],
+   "boxes": 7,
+   "lod": 21120,
+   "high_tris": 3156,
+   "lod_tris": 366,
+   "name": "Covered local market hall and stalls",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; local markets; shopping arcades",
+   "placed": 2
+  },
+  "com_repair": {
+   "id": 21121,
+   "model": "vlv_com_repair",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 632,
+   "verts": 1234,
+   "size": [
+    28.4,
+    14.8,
+    8.5
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "corrug",
+    "glass",
+    "metal",
+    "signs2",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21122,
+   "high_tris": 830,
+   "lod_tris": 32,
+   "name": "Vehicle repair centre",
+   "category": "COMMERCIAL",
+   "keywords": "Russian commercial architecture; repair centres; vehicle repair workshops",
+   "placed": 31
+  },
+  "gov_city": {
+   "id": 21123,
+   "model": "vlv_gov_city",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 11753,
+   "verts": 21241,
+   "size": [
+    76.6,
+    27.1,
+    40.6
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "seam",
+    "signs3",
+    "street",
+    "white"
+   ],
+   "boxes": 5,
+   "lod": 21124,
+   "high_tris": 46441,
+   "lod_tris": 233,
+   "name": "City administration headquarters",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; city administration",
+   "placed": 3
+  },
+  "gov_region": {
+   "id": 21125,
+   "model": "vlv_gov_region",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 10168,
+   "verts": 18482,
+   "size": [
+    55.2,
+    20.1,
+    43.0
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "signs3",
+    "stone",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21126,
+   "high_tris": 47032,
+   "lod_tris": 122,
+   "name": "Regional government building",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; regional government",
+   "placed": 1
+  },
+  "gov_polhq": {
+   "id": 21127,
+   "model": "vlv_gov_polhq",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 12506,
+   "verts": 22313,
+   "size": [
+    66.0,
+    23.2,
+    31.6
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "signs3",
+    "white"
+   ],
+   "boxes": 3,
+   "lod": 21128,
+   "high_tris": 48950,
+   "lod_tris": 98,
+   "name": "Police headquarters",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; Russian police department architecture",
+   "placed": 2
+  },
+  "gov_polst": {
+   "id": 21129,
+   "model": "vlv_gov_polst",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 1434,
+   "verts": 2717,
+   "size": [
+    21.9,
+    16.4,
+    11.0
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "signs3",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21130,
+   "high_tris": 4976,
+   "lod_tris": 42,
+   "name": "District police station",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; Russian police department architecture",
+   "placed": 2
+  },
+  "gov_court": {
+   "id": 21131,
+   "model": "vlv_gov_court",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 3691,
+   "verts": 6891,
+   "size": [
+    33.4,
+    25.1,
+    21.4
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "seam",
+    "signs3",
+    "stone",
+    "white"
+   ],
+   "boxes": 3,
+   "lod": 21132,
+   "high_tris": 12743,
+   "lod_tris": 163,
+   "name": "Court of justice",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; court buildings",
+   "placed": 2
+  },
+  "gov_fire": {
+   "id": 21133,
+   "model": "vlv_gov_fire",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 1940,
+   "verts": 3692,
+   "size": [
+    47.1,
+    16.6,
+    20.6
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "seam",
+    "signs3",
+    "white"
+   ],
+   "boxes": 3,
+   "lod": 21134,
+   "high_tris": 5962,
+   "lod_tris": 68,
+   "name": "Fire station with drill tower",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; fire stations",
+   "placed": 3
+  },
+  "gov_hosp": {
+   "id": 21135,
+   "model": "vlv_gov_hosp",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 14442,
+   "verts": 26493,
+   "size": [
+    87.0,
+    22.8,
+    27.6
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "panel",
+    "signs3",
+    "tile",
+    "white"
+   ],
+   "boxes": 3,
+   "lod": 21136,
+   "high_tris": 48978,
+   "lod_tris": 108,
+   "name": "City hospital, seven floors",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; Russian urban hospital architecture",
+   "placed": 3
+  },
+  "gov_clinic": {
+   "id": 21137,
+   "model": "vlv_gov_clinic",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 2490,
+   "verts": 4558,
+   "size": [
+    26.4,
+    18.6,
+    14.7
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "signs0",
+    "tile",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21138,
+   "high_tris": 9214,
+   "lod_tris": 42,
+   "name": "Nova Medical clinic",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; medical clinics",
+   "placed": 2
+  },
+  "gov_ambul": {
+   "id": 21139,
+   "model": "vlv_gov_ambul",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 858,
+   "verts": 1656,
+   "size": [
+    29.2,
+    14.6,
+    8.4
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "signs3",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21140,
+   "high_tris": 1930,
+   "lod_tris": 42,
+   "name": "Ambulance station",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; ambulance stations",
+   "placed": 1
+  },
+  "gov_school": {
+   "id": 21141,
+   "model": "vlv_gov_school",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 6776,
+   "verts": 12762,
+   "size": [
+    80.4,
+    21.2,
+    14.7
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "signs3",
+    "white"
+   ],
+   "boxes": 3,
+   "lod": 21142,
+   "high_tris": 25216,
+   "lod_tris": 108,
+   "name": "School No.12",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; schools",
+   "placed": 4
+  },
+  "gov_univ": {
+   "id": 21143,
+   "model": "vlv_gov_univ",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 10329,
+   "verts": 18721,
+   "size": [
+    91.0,
+    29.1,
+    37.0
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "seam",
+    "signs3",
+    "street",
+    "white"
+   ],
+   "boxes": 5,
+   "lod": 21144,
+   "high_tris": 40321,
+   "lod_tris": 233,
+   "name": "University main building",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; Russian university campuses",
+   "placed": 2
+  },
+  "gov_libr": {
+   "id": 21145,
+   "model": "vlv_gov_libr",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 2618,
+   "verts": 5030,
+   "size": [
+    30.0,
+    18.1,
+    15.9
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "signs4",
+    "stone",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21146,
+   "high_tris": 9664,
+   "lod_tris": 112,
+   "name": "Public library",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; libraries",
+   "placed": 2
+  },
+  "gov_museum": {
+   "id": 21147,
+   "model": "vlv_gov_museum",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 2915,
+   "verts": 5370,
+   "size": [
+    37.0,
+    25.1,
+    18.2
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "seam",
+    "signs4",
+    "white"
+   ],
+   "boxes": 3,
+   "lod": 21148,
+   "high_tris": 9663,
+   "lod_tris": 163,
+   "name": "Museum of the Volvya region",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; museums",
+   "placed": 1
+  },
+  "gov_dk": {
+   "id": 21149,
+   "model": "vlv_gov_dk",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 2479,
+   "verts": 4619,
+   "size": [
+    33.4,
+    31.1,
+    20.9
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "seam",
+    "signs5",
+    "white"
+   ],
+   "boxes": 3,
+   "lod": 21150,
+   "high_tris": 8879,
+   "lod_tris": 163,
+   "name": "House of culture",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; community centres",
+   "placed": 2
+  },
+  "gov_drive": {
+   "id": 21151,
+   "model": "vlv_gov_drive",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 1188,
+   "verts": 2259,
+   "size": [
+    18.6,
+    15.4,
+    11.0
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "panel",
+    "signs4",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21152,
+   "high_tris": 3370,
+   "lod_tris": 42,
+   "name": "Driving school",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; driving schools",
+   "placed": 1
+  },
+  "gov_serv": {
+   "id": 21153,
+   "model": "vlv_gov_serv",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 1518,
+   "verts": 2899,
+   "size": [
+    29.4,
+    17.7,
+    11.0
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "signs4",
+    "tile",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21154,
+   "high_tris": 3768,
+   "lod_tris": 112,
+   "name": "Public service centre",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; public service centres; passport offices",
+   "placed": 2
+  },
+  "gov_milhq": {
+   "id": 21155,
+   "model": "vlv_gov_milhq",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 2806,
+   "verts": 5044,
+   "size": [
+    37.0,
+    18.5,
+    20.8
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "seam",
+    "signs4",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21156,
+   "high_tris": 11044,
+   "lod_tris": 28,
+   "name": "Military administration",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; military administration buildings",
+   "placed": 1
+  },
+  "gov_barrk": {
+   "id": 21157,
+   "model": "vlv_gov_barrk",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 2274,
+   "verts": 4279,
+   "size": [
+    47.8,
+    15.5,
+    12.2
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "plaster",
+    "seam",
+    "signs4",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21158,
+   "high_tris": 8976,
+   "lod_tris": 28,
+   "name": "Military barracks",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; military barracks",
+   "placed": 2
+  },
+  "gov_emerc": {
+   "id": 21159,
+   "model": "vlv_gov_emerc",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 2220,
+   "verts": 4241,
+   "size": [
+    30.6,
+    15.7,
+    16.5
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "panel",
+    "plaster",
+    "signs3",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21160,
+   "high_tris": 7084,
+   "lod_tris": 112,
+   "name": "Emergency service centre",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; emergency service centres",
+   "placed": 1
+  },
+  "gov_prison": {
+   "id": 21161,
+   "model": "vlv_gov_prison",
+   "txd": "vlv_walls",
+   "dist": 290,
+   "tris": 6900,
+   "verts": 13058,
+   "size": [
+    86.0,
+    66.0,
+    16.7
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "metal",
+    "seam",
+    "white"
+   ],
+   "boxes": 10,
+   "lod": 21162,
+   "high_tris": 21582,
+   "lod_tris": 280,
+   "name": "Prison compound with wall and towers",
+   "category": "GOVERNMENT AND PUBLIC",
+   "keywords": "Russian municipal government buildings; prisons",
+   "placed": 1
+  },
+  "ind_heavy": {
+   "id": 21163,
+   "model": "vlv_ind_heavy",
+   "txd": "vlv_walls",
+   "dist": 280,
+   "tris": 3418,
+   "verts": 6664,
+   "size": [
+    78.3,
+    38.8,
+    48.6
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "seam",
+    "signs5",
+    "white"
+   ],
+   "boxes": 4,
+   "lod": 21164,
+   "high_tris": 9026,
+   "lod_tris": 490,
+   "name": "Heavy manufacturing plant Volmash",
+   "category": "INDUSTRIAL",
+   "keywords": "Russian industrial factories; Russian industrial warehouses; heavy manufacturing",
+   "placed": 3
+  },
+  "ind_auto": {
+   "id": 21165,
+   "model": "vlv_ind_auto",
+   "txd": "vlv_walls",
+   "dist": 280,
+   "tris": 2614,
+   "verts": 5044,
+   "size": [
+    78.2,
+    47.5,
+    12.7
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "corrug",
+    "glass",
+    "glass_c",
+    "metal",
+    "signs0",
+    "tile",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21166,
+   "high_tris": 5484,
+   "lod_tris": 38,
+   "name": "Automobile assembly plant",
+   "category": "INDUSTRIAL",
+   "keywords": "Russian industrial factories; Russian industrial warehouses; automobile factories",
+   "placed": 2
+  },
+  "ind_food": {
+   "id": 21167,
+   "model": "vlv_ind_food",
+   "txd": "vlv_walls",
+   "dist": 280,
+   "tris": 1562,
+   "verts": 3015,
+   "size": [
+    47.6,
+    24.3,
+    17.3
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "glass",
+    "glass_c",
+    "metal",
+    "seam",
+    "signs5",
+    "tile",
+    "white"
+   ],
+   "boxes": 5,
+   "lod": 21168,
+   "high_tris": 3276,
+   "lod_tris": 316,
+   "name": "Bread factory with silos",
+   "category": "INDUSTRIAL",
+   "keywords": "Russian industrial factories; Russian industrial warehouses; food-processing factories",
+   "placed": 2
+  },
+  "ind_steel": {
+   "id": 21169,
+   "model": "vlv_ind_steel",
+   "txd": "vlv_walls",
+   "dist": 280,
+   "tris": 700,
+   "verts": 1402,
+   "size": [
+    37.0,
+    19.0,
+    13.9
+   ],
+   "mats": [
+    "brick",
+    "corrug",
+    "glass",
+    "glass_c",
+    "metal",
+    "seam",
+    "signs5",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21170,
+   "high_tris": 1702,
+   "lod_tris": 16,
+   "name": "Steel workshop",
+   "category": "INDUSTRIAL",
+   "keywords": "Russian industrial factories; Russian industrial warehouses; steel workshops",
+   "placed": 32
+  },
+  "ind_wareh": {
+   "id": 21171,
+   "model": "vlv_ind_wareh",
+   "txd": "vlv_walls",
+   "dist": 280,
+   "tris": 560,
+   "verts": 1122,
+   "size": [
+    49.0,
+    28.1,
+    11.9
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "corrug",
+    "glass",
+    "metal",
+    "seam",
+    "signs5",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21172,
+   "high_tris": 650,
+   "lod_tris": 38,
+   "name": "Large warehouse 24",
+   "category": "INDUSTRIAL",
+   "keywords": "Russian industrial factories; Russian industrial warehouses; Russian industrial warehouses",
+   "placed": 15
+  },
+  "ind_distr": {
+   "id": 21173,
+   "model": "vlv_ind_distr",
+   "txd": "vlv_walls",
+   "dist": 280,
+   "tris": 1718,
+   "verts": 3330,
+   "size": [
+    72.2,
+    39.8,
+    11.7
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "corrug",
+    "glass",
+    "metal",
+    "seam",
+    "signs1",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21174,
+   "high_tris": 2112,
+   "lod_tris": 42,
+   "name": "Distribution centre",
+   "category": "INDUSTRIAL",
+   "keywords": "Russian industrial factories; Russian industrial warehouses; distribution centres",
+   "placed": 3
+  },
+  "ind_frght": {
+   "id": 21175,
+   "model": "vlv_ind_frght",
+   "txd": "vlv_walls",
+   "dist": 280,
+   "tris": 1220,
+   "verts": 2440,
+   "size": [
+    54.2,
+    23.9,
+    13.9
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "seam",
+    "signs5",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21176,
+   "high_tris": 2566,
+   "lod_tris": 64,
+   "name": "Freight terminal",
+   "category": "INDUSTRIAL",
+   "keywords": "Russian industrial factories; Russian industrial warehouses; freight terminals; railway freight depots",
+   "placed": 12
+  },
+  "ind_garag": {
+   "id": 21177,
+   "model": "vlv_ind_garag",
+   "txd": "vlv_walls",
+   "dist": 280,
+   "tris": 708,
+   "verts": 1394,
+   "size": [
+    36.2,
+    14.5,
+    8.2
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "glass",
+    "metal",
+    "panel",
+    "signs5",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21178,
+   "high_tris": 986,
+   "lod_tris": 20,
+   "name": "Industrial garage block",
+   "category": "INDUSTRIAL",
+   "keywords": "Russian industrial factories; Russian industrial warehouses; industrial garages",
+   "placed": 32
+  },
+  "ind_maint": {
+   "id": 21179,
+   "model": "vlv_ind_maint",
+   "txd": "vlv_walls",
+   "dist": 280,
+   "tris": 632,
+   "verts": 1252,
+   "size": [
+    31.0,
+    17.0,
+    10.9
+   ],
+   "mats": [
+    "brick",
+    "corrug",
+    "glass",
+    "glass_c",
+    "metal",
+    "seam",
+    "signs5",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21180,
+   "high_tris": 1502,
+   "lod_tris": 16,
+   "name": "Maintenance depot",
+   "category": "INDUSTRIAL",
+   "keywords": "Russian industrial factories; Russian industrial warehouses; maintenance facilities",
+   "placed": 25
+  },
+  "ind_subst": {
+   "id": 21181,
+   "model": "vlv_ind_subst",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 3624,
+   "verts": 6889,
+   "size": [
+    30.1,
+    20.1,
+    9.6
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "gravel",
+    "metal",
+    "tile",
+    "white"
+   ],
+   "boxes": 8,
+   "lod": 21182,
+   "high_tris": 8512,
+   "lod_tris": 3244,
+   "name": "Power substation",
+   "category": "INDUSTRIAL",
+   "keywords": "Russian industrial factories; Russian industrial warehouses; power substations",
+   "placed": 2
+  },
+  "ind_cont": {
+   "id": 21183,
+   "model": "vlv_ind_cont",
+   "txd": "vlv_walls",
+   "dist": 180,
+   "tris": 700,
+   "verts": 1400,
+   "size": [
+    25.1,
+    8.2,
+    7.8
+   ],
+   "mats": [
+    "corrug",
+    "metal"
+   ],
+   "boxes": 14,
+   "lod": 21184,
+   "high_tris": 700,
+   "lod_tris": 140,
+   "name": "Container stack, mixed colours",
+   "category": "INDUSTRIAL",
+   "keywords": "Russian industrial factories; Russian industrial warehouses; container yards; cargo facilities",
+   "placed": 79
+  },
+  "ind_crane": {
+   "id": 21185,
+   "model": "vlv_ind_crane",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 144,
+   "verts": 288,
+   "size": [
+    44.0,
+    8.9,
+    16.9
+   ],
+   "mats": [
+    "glass",
+    "metal"
+   ],
+   "boxes": 4,
+   "lod": null,
+   "high_tris": 144,
+   "name": "Gantry container crane",
+   "category": "INDUSTRIAL",
+   "keywords": "Russian industrial factories; Russian industrial warehouses; cargo facilities",
+   "placed": 3
+  },
+  "ind_guard": {
+   "id": 21186,
+   "model": "vlv_ind_guard",
+   "txd": "vlv_walls",
+   "dist": 150,
+   "tris": 300,
+   "verts": 581,
+   "size": [
+    10.8,
+    3.2,
+    3.8
+   ],
+   "mats": [
+    "bitumen",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "panel",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": null,
+   "high_tris": 532,
+   "name": "Security booth with barrier",
+   "category": "INDUSTRIAL",
+   "keywords": "Russian industrial factories; Russian industrial warehouses; security booths",
+   "placed": 1
+  },
+  "tra_air": {
+   "id": 21187,
+   "model": "vlv_tra_air",
+   "txd": "vlv_walls",
+   "dist": 299,
+   "tris": 2936,
+   "verts": 5840,
+   "size": [
+    140.0,
+    62.7,
+    19.0
+   ],
+   "mats": [
+    "concrete",
+    "corrug",
+    "glass",
+    "glass_c",
+    "metal",
+    "seam",
+    "signs4",
+    "tile",
+    "white"
+   ],
+   "boxes": 11,
+   "lod": 21188,
+   "high_tris": 3910,
+   "lod_tris": 508,
+   "name": "Volvya international airport terminal",
+   "category": "TRANSPORT",
+   "keywords": "Russian public transportation terminals; international airport terminal",
+   "placed": 1
+  },
+  "tra_tower": {
+   "id": 21189,
+   "model": "vlv_tra_tower",
+   "txd": "vlv_walls",
+   "dist": 299,
+   "tris": 1328,
+   "verts": 2517,
+   "size": [
+    18.2,
+    18.0,
+    46.6
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "panel",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21190,
+   "high_tris": 3770,
+   "lod_tris": 194,
+   "name": "Airport control tower",
+   "category": "TRANSPORT",
+   "keywords": "Russian public transportation terminals; airport control towers",
+   "placed": 1
+  },
+  "tra_hangar": {
+   "id": 21191,
+   "model": "vlv_tra_hangar",
+   "txd": "vlv_walls",
+   "dist": 290,
+   "tris": 516,
+   "verts": 1031,
+   "size": [
+    40.5,
+    36.6,
+    15.7
+   ],
+   "mats": [
+    "concrete",
+    "corrug",
+    "glass",
+    "glass_c",
+    "metal",
+    "seam",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21192,
+   "high_tris": 1420,
+   "lod_tris": 104,
+   "name": "Aircraft hangar",
+   "category": "TRANSPORT",
+   "keywords": "Russian public transportation terminals; hangars",
+   "placed": 3
+  },
+  "tra_rail": {
+   "id": 21193,
+   "model": "vlv_tra_rail",
+   "txd": "vlv_walls",
+   "dist": 290,
+   "tris": 6050,
+   "verts": 11200,
+   "size": [
+    120.0,
+    28.4,
+    21.2
+   ],
+   "mats": [
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "paving",
+    "plaster",
+    "seam",
+    "signs4",
+    "street",
+    "white"
+   ],
+   "boxes": 4,
+   "lod": 21194,
+   "high_tris": 18690,
+   "lod_tris": 272,
+   "name": "Central railway station with clock hall",
+   "category": "TRANSPORT",
+   "keywords": "Russian railway station architecture",
+   "placed": 3
+  },
+  "tra_bus": {
+   "id": 21195,
+   "model": "vlv_tra_bus",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 1858,
+   "verts": 3605,
+   "size": [
+    48.6,
+    23.3,
+    11.5
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "seam",
+    "signs4",
+    "tile",
+    "white"
+   ],
+   "boxes": 8,
+   "lod": 21196,
+   "high_tris": 3502,
+   "lod_tris": 160,
+   "name": "Bus terminal with bays",
+   "category": "TRANSPORT",
+   "keywords": "Russian public transportation terminals; bus terminals",
+   "placed": 3
+  },
+  "tra_metro": {
+   "id": 21197,
+   "model": "vlv_tra_metro",
+   "txd": "vlv_walls",
+   "dist": 200,
+   "tris": 218,
+   "verts": 450,
+   "size": [
+    17.2,
+    17.2,
+    11.0
+   ],
+   "mats": [
+    "concrete",
+    "glass",
+    "metal",
+    "planks",
+    "seam",
+    "signs5",
+    "stone"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 388,
+   "name": "Metro entrance pavilion",
+   "category": "TRANSPORT",
+   "keywords": "metro-style underground stations",
+   "placed": 2
+  },
+  "tra_fuel": {
+   "id": 21198,
+   "model": "vlv_tra_fuel",
+   "txd": "vlv_walls",
+   "dist": 240,
+   "tris": 680,
+   "verts": 1335,
+   "size": [
+    26.1,
+    24.4,
+    7.6
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "metal",
+    "seam",
+    "signs0",
+    "tile",
+    "white"
+   ],
+   "boxes": 10,
+   "lod": 21199,
+   "high_tris": 834,
+   "lod_tris": 190,
+   "name": "Arctic Fuel station with shop and pumps",
+   "category": "TRANSPORT",
+   "keywords": "Russian petrol station architecture",
+   "placed": 4
+  },
+  "tra_toll": {
+   "id": 21200,
+   "model": "vlv_tra_toll",
+   "txd": "vlv_walls",
+   "dist": 240,
+   "tris": 150,
+   "verts": 300,
+   "size": [
+    26.2,
+    12.0,
+    6.4
+   ],
+   "mats": [
+    "concrete",
+    "glass",
+    "metal",
+    "seam",
+    "street",
+    "white"
+   ],
+   "boxes": 6,
+   "lod": null,
+   "high_tris": 150,
+   "name": "Highway toll plaza",
+   "category": "TRANSPORT",
+   "keywords": "Russian public transportation terminals; toll plazas",
+   "placed": 1
+  },
+  "tra_park": {
+   "id": 21201,
+   "model": "vlv_tra_park",
+   "txd": "vlv_walls",
+   "dist": 260,
+   "tris": 832,
+   "verts": 1628,
+   "size": [
+    44.0,
+    28.0,
+    16.4
+   ],
+   "mats": [
+    "asphalt",
+    "bitumen",
+    "concrete",
+    "metal",
+    "street",
+    "tile",
+    "white"
+   ],
+   "boxes": 21,
+   "lod": 21202,
+   "high_tris": 832,
+   "lod_tris": 832,
+   "name": "Multi-level parking structure",
+   "category": "TRANSPORT",
+   "keywords": "Russian underground parking architecture; parking structures",
+   "placed": 2
+  },
+  "tra_foot": {
+   "id": 21203,
+   "model": "vlv_tra_foot",
+   "txd": "vlv_walls",
+   "dist": 240,
+   "tris": 1582,
+   "verts": 3164,
+   "size": [
+    26.4,
+    13.7,
+    9.1
+   ],
+   "mats": [
+    "concrete",
+    "metal",
+    "paving",
+    "seam",
+    "white"
+   ],
+   "boxes": 71,
+   "lod": 21204,
+   "high_tris": 4102,
+   "lod_tris": 1582,
+   "name": "Covered pedestrian bridge",
+   "category": "TRANSPORT",
+   "keywords": "pedestrian bridges",
+   "placed": 2
+  },
+  "tra_insp": {
+   "id": 21205,
+   "model": "vlv_tra_insp",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 1194,
+   "verts": 2299,
+   "size": [
+    31.2,
+    14.5,
+    8.7
+   ],
+   "mats": [
+    "bitumen",
+    "brick",
+    "concrete",
+    "glass",
+    "glass_c",
+    "metal",
+    "panel",
+    "signs5",
+    "white"
+   ],
+   "boxes": 2,
+   "lod": 21206,
+   "high_tris": 2732,
+   "lod_tris": 36,
+   "name": "Vehicle inspection centre",
+   "category": "TRANSPORT",
+   "keywords": "Russian public transportation terminals; vehicle inspection centres",
+   "placed": 2
+  },
+  "tra_depot": {
+   "id": 21207,
+   "model": "vlv_tra_depot",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 1242,
+   "verts": 2488,
+   "size": [
+    48.2,
+    18.5,
+    10.1
+   ],
+   "mats": [
+    "brick",
+    "corrug",
+    "glass",
+    "glass_c",
+    "metal",
+    "seam",
+    "signs4",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": 21208,
+   "high_tris": 2184,
+   "lod_tris": 74,
+   "name": "Bus and taxi depot",
+   "category": "TRANSPORT",
+   "keywords": "Russian public transportation terminals; bus depots; taxi depots",
+   "placed": 2
+  },
+  "str_lamp1": {
+   "id": 21209,
+   "model": "vlv_str_lamp1",
+   "txd": "vlv_walls",
+   "dist": 160,
+   "tris": 50,
+   "verts": 102,
+   "size": [
+    0.5,
+    3.1,
+    9.6
+   ],
+   "mats": [
+    "metal",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 80,
+   "name": "Street lamp, single arm",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; street lamps",
+   "placed": 3645
+  },
+  "str_lamp2": {
+   "id": 21210,
+   "model": "vlv_str_lamp2",
+   "txd": "vlv_walls",
+   "dist": 160,
+   "tris": 70,
+   "verts": 142,
+   "size": [
+    0.5,
+    5.8,
+    9.6
+   ],
+   "mats": [
+    "metal",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 100,
+   "name": "Street lamp, double arm",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; street lamps",
+   "placed": 410
+  },
+  "str_lamp3": {
+   "id": 21211,
+   "model": "vlv_str_lamp3",
+   "txd": "vlv_walls",
+   "dist": 160,
+   "tris": 66,
+   "verts": 138,
+   "size": [
+    0.8,
+    0.7,
+    5.0
+   ],
+   "mats": [
+    "metal",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 132,
+   "name": "Park lantern",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; street lamps",
+   "placed": 80
+  },
+  "str_tlight": {
+   "id": 21212,
+   "model": "vlv_str_tlight",
+   "txd": "vlv_walls",
+   "dist": 120,
+   "tris": 48,
+   "verts": 96,
+   "size": [
+    0.5,
+    0.5,
+    3.6
+   ],
+   "mats": [
+    "metal",
+    "street"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 120,
+   "name": "Traffic light with pedestrian head",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; traffic lights",
+   "placed": 298
+  },
+  "str_signped": {
+   "id": 21213,
+   "model": "vlv_str_signped",
+   "txd": "vlv_walls",
+   "dist": 90,
+   "tris": 24,
+   "verts": 48,
+   "size": [
+    0.7,
+    0.1,
+    2.9
+   ],
+   "mats": [
+    "metal",
+    "street"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 36,
+   "name": "Road sign: pedestrian crossing",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; road signs",
+   "placed": 960
+  },
+  "str_signprk": {
+   "id": 21214,
+   "model": "vlv_str_signprk",
+   "txd": "vlv_walls",
+   "dist": 90,
+   "tris": 24,
+   "verts": 48,
+   "size": [
+    0.7,
+    0.1,
+    2.9
+   ],
+   "mats": [
+    "metal",
+    "street"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 36,
+   "name": "Road sign: parking",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; road signs",
+   "placed": 100
+  },
+  "str_sign60": {
+   "id": 21215,
+   "model": "vlv_str_sign60",
+   "txd": "vlv_walls",
+   "dist": 90,
+   "tris": 24,
+   "verts": 48,
+   "size": [
+    0.7,
+    0.1,
+    2.9
+   ],
+   "mats": [
+    "metal",
+    "street"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 36,
+   "name": "Road sign: speed limit 60",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; road signs",
+   "placed": 22
+  },
+  "str_signno": {
+   "id": 21216,
+   "model": "vlv_str_signno",
+   "txd": "vlv_walls",
+   "dist": 90,
+   "tris": 24,
+   "verts": 48,
+   "size": [
+    0.7,
+    0.1,
+    2.9
+   ],
+   "mats": [
+    "metal",
+    "street"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 36,
+   "name": "Road sign: no entry",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; road signs",
+   "placed": 1
+  },
+  "str_signbus": {
+   "id": 21217,
+   "model": "vlv_str_signbus",
+   "txd": "vlv_walls",
+   "dist": 90,
+   "tris": 24,
+   "verts": 48,
+   "size": [
+    0.7,
+    0.1,
+    2.9
+   ],
+   "mats": [
+    "metal",
+    "street"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 36,
+   "name": "Road sign: bus stop",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; road signs",
+   "placed": 293
+  },
+  "str_bus": {
+   "id": 21218,
+   "model": "vlv_str_bus",
+   "txd": "vlv_walls",
+   "dist": 140,
+   "tris": 112,
+   "verts": 224,
+   "size": [
+    5.0,
+    2.2,
+    2.6
+   ],
+   "mats": [
+    "glass",
+    "metal",
+    "planks",
+    "street"
+   ],
+   "boxes": 5,
+   "lod": null,
+   "high_tris": 112,
+   "name": "Bus shelter with timetable and bench",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; bus shelters",
+   "placed": 293
+  },
+  "str_bench": {
+   "id": 21219,
+   "model": "vlv_str_bench",
+   "txd": "vlv_walls",
+   "dist": 80,
+   "tris": 106,
+   "verts": 212,
+   "size": [
+    2.0,
+    0.5,
+    0.9
+   ],
+   "mats": [
+    "metal",
+    "planks"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 160,
+   "name": "Slatted park bench",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; benches",
+   "placed": 1000
+  },
+  "str_bin": {
+   "id": 21220,
+   "model": "vlv_str_bin",
+   "txd": "vlv_walls",
+   "dist": 70,
+   "tris": 40,
+   "verts": 80,
+   "size": [
+    0.6,
+    0.6,
+    0.8
+   ],
+   "mats": [
+    "concrete",
+    "metal"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 80,
+   "name": "Concrete litter bin",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; trash bins",
+   "placed": 960
+  },
+  "str_dump": {
+   "id": 21221,
+   "model": "vlv_str_dump",
+   "txd": "vlv_walls",
+   "dist": 110,
+   "tris": 70,
+   "verts": 137,
+   "size": [
+    6.0,
+    3.0,
+    1.9
+   ],
+   "mats": [
+    "concrete",
+    "corrug",
+    "metal"
+   ],
+   "boxes": 6,
+   "lod": null,
+   "high_tris": 70,
+   "name": "Refuse enclosure with containers",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; trash bins",
+   "placed": 251
+  },
+  "str_info": {
+   "id": 21222,
+   "model": "vlv_str_info",
+   "txd": "vlv_walls",
+   "dist": 90,
+   "tris": 36,
+   "verts": 72,
+   "size": [
+    1.4,
+    0.2,
+    2.3
+   ],
+   "mats": [
+    "metal",
+    "street"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 36,
+   "name": "Public information board",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; public information boards",
+   "placed": 100
+  },
+  "str_billb": {
+   "id": 21223,
+   "model": "vlv_str_billb",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 36,
+   "verts": 72,
+   "size": [
+    6.2,
+    0.6,
+    8.2
+   ],
+   "mats": [
+    "metal",
+    "street"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 52,
+   "name": "Billboard 6 x 3 m",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; advertising billboards",
+   "placed": 22
+  },
+  "str_digi": {
+   "id": 21224,
+   "model": "vlv_str_digi",
+   "txd": "vlv_walls",
+   "dist": 140,
+   "tris": 14,
+   "verts": 28,
+   "size": [
+    1.3,
+    0.4,
+    2.9
+   ],
+   "mats": [
+    "metal",
+    "street"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 14,
+   "name": "Digital advertising pillar",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; digital advertising displays",
+   "placed": 93
+  },
+  "str_clock": {
+   "id": 21225,
+   "model": "vlv_str_clock",
+   "txd": "vlv_walls",
+   "dist": 110,
+   "tris": 46,
+   "verts": 94,
+   "size": [
+    1.0,
+    0.3,
+    5.0
+   ],
+   "mats": [
+    "metal",
+    "street"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 76,
+   "name": "Street clock",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; street clocks",
+   "placed": 61
+  },
+  "str_bike": {
+   "id": 21226,
+   "model": "vlv_str_bike",
+   "txd": "vlv_walls",
+   "dist": 70,
+   "tris": 120,
+   "verts": 240,
+   "size": [
+    2.0,
+    0.8,
+    0.8
+   ],
+   "mats": [
+    "metal"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 120,
+   "name": "Bicycle rack",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; bicycle racks",
+   "placed": 73
+  },
+  "str_phone": {
+   "id": 21227,
+   "model": "vlv_str_phone",
+   "txd": "vlv_walls",
+   "dist": 90,
+   "tris": 110,
+   "verts": 220,
+   "size": [
+    1.1,
+    1.1,
+    2.5
+   ],
+   "mats": [
+    "concrete",
+    "glass",
+    "metal"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 110,
+   "name": "Public phone booth",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; public phone booths",
+   "placed": 67
+  },
+  "str_kiosk": {
+   "id": 21228,
+   "model": "vlv_str_kiosk",
+   "txd": "vlv_walls",
+   "dist": 130,
+   "tris": 50,
+   "verts": 100,
+   "size": [
+    3.6,
+    3.1,
+    2.8
+   ],
+   "mats": [
+    "corrug",
+    "glass",
+    "metal",
+    "signs2",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 80,
+   "name": "Newspaper kiosk",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; newspaper stands",
+   "placed": 119
+  },
+  "str_meter": {
+   "id": 21229,
+   "model": "vlv_str_meter",
+   "txd": "vlv_walls",
+   "dist": 70,
+   "tris": 26,
+   "verts": 52,
+   "size": [
+    0.3,
+    0.2,
+    1.5
+   ],
+   "mats": [
+    "glass",
+    "metal"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 38,
+   "name": "Parking meter",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; parking meters",
+   "placed": 300
+  },
+  "str_bolla": {
+   "id": 21230,
+   "model": "vlv_str_bolla",
+   "txd": "vlv_walls",
+   "dist": 60,
+   "tris": 30,
+   "verts": 62,
+   "size": [
+    0.2,
+    0.2,
+    0.9
+   ],
+   "mats": [
+    "metal",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 60,
+   "name": "Bollard",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; bollards",
+   "placed": 200
+  },
+  "str_guard": {
+   "id": 21231,
+   "model": "vlv_str_guard",
+   "txd": "vlv_walls",
+   "dist": 150,
+   "tris": 74,
+   "verts": 148,
+   "size": [
+    8.1,
+    0.2,
+    1.2
+   ],
+   "mats": [
+    "metal"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 74,
+   "name": "Steel guardrail, 8 m",
+   "category": "STREET",
+   "keywords": "road infrastructure guardrails",
+   "placed": 22
+  },
+  "str_jersey": {
+   "id": 21232,
+   "model": "vlv_str_jersey",
+   "txd": "vlv_walls",
+   "dist": 120,
+   "tris": 28,
+   "verts": 50,
+   "size": [
+    4.0,
+    0.6,
+    0.9
+   ],
+   "mats": [
+    "concrete"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 28,
+   "name": "Concrete highway divider, 4 m",
+   "category": "STREET",
+   "keywords": "highway dividers",
+   "placed": 5
+  },
+  "str_cabin": {
+   "id": 21233,
+   "model": "vlv_str_cabin",
+   "txd": "vlv_walls",
+   "dist": 80,
+   "tris": 26,
+   "verts": 52,
+   "size": [
+    1.1,
+    0.5,
+    1.4
+   ],
+   "mats": [
+    "metal",
+    "street"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 26,
+   "name": "Utility cabinet",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; utility cabinets",
+   "placed": 276
+  },
+  "str_hydr": {
+   "id": 21234,
+   "model": "vlv_str_hydr",
+   "txd": "vlv_walls",
+   "dist": 60,
+   "tris": 96,
+   "verts": 184,
+   "size": [
+    0.5,
+    0.3,
+    0.8
+   ],
+   "mats": [
+    "metal"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 192,
+   "name": "Fire hydrant",
+   "category": "STREET",
+   "keywords": "Russian city street furniture; utility cabinets",
+   "placed": 311
+  },
+  "str_power": {
+   "id": 21235,
+   "model": "vlv_str_power",
+   "txd": "vlv_walls",
+   "dist": 290,
+   "tris": 248,
+   "verts": 496,
+   "size": [
+    10.1,
+    3.8,
+    24.1
+   ],
+   "mats": [
+    "metal",
+    "tile"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 248,
+   "name": "Power line pylon",
+   "category": "STREET",
+   "keywords": "utility infrastructure",
+   "placed": 5
+  },
+  "lan_birch": {
+   "id": 21236,
+   "model": "vlv_lan_birch",
+   "txd": "vlv_trees",
+   "dist": 190,
+   "tris": 12,
+   "verts": 24,
+   "size": [
+    7.0,
+    6.1,
+    11.0
+   ],
+   "mats": [
+    "t_birch"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 66,
+   "name": "Birch",
+   "category": "LANDSCAPE",
+   "keywords": "landscape: tree varieties, shrubs",
+   "placed": 4840
+  },
+  "lan_spruce": {
+   "id": 21237,
+   "model": "vlv_lan_spruce",
+   "txd": "vlv_trees",
+   "dist": 190,
+   "tris": 12,
+   "verts": 24,
+   "size": [
+    7.5,
+    6.5,
+    15.0
+   ],
+   "mats": [
+    "t_spruce"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 66,
+   "name": "Spruce",
+   "category": "LANDSCAPE",
+   "keywords": "landscape: tree varieties, shrubs",
+   "placed": 3157
+  },
+  "lan_pine": {
+   "id": 21238,
+   "model": "vlv_lan_pine",
+   "txd": "vlv_trees",
+   "dist": 190,
+   "tris": 12,
+   "verts": 24,
+   "size": [
+    9.0,
+    7.8,
+    18.0
+   ],
+   "mats": [
+    "t_pine"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 66,
+   "name": "Scots pine",
+   "category": "LANDSCAPE",
+   "keywords": "landscape: tree varieties, shrubs",
+   "placed": 1391
+  },
+  "lan_poplar": {
+   "id": 21239,
+   "model": "vlv_lan_poplar",
+   "txd": "vlv_trees",
+   "dist": 190,
+   "tris": 12,
+   "verts": 24,
+   "size": [
+    7.0,
+    6.1,
+    16.0
+   ],
+   "mats": [
+    "t_poplar"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 66,
+   "name": "Lombardy poplar",
+   "category": "LANDSCAPE",
+   "keywords": "landscape: tree varieties, shrubs",
+   "placed": 1160
+  },
+  "lan_maple": {
+   "id": 21240,
+   "model": "vlv_lan_maple",
+   "txd": "vlv_trees",
+   "dist": 190,
+   "tris": 12,
+   "verts": 24,
+   "size": [
+    8.0,
+    6.9,
+    9.0
+   ],
+   "mats": [
+    "t_maple"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 66,
+   "name": "Autumn maple",
+   "category": "LANDSCAPE",
+   "keywords": "landscape: tree varieties, shrubs",
+   "placed": 953
+  },
+  "lan_bush": {
+   "id": 21241,
+   "model": "vlv_lan_bush",
+   "txd": "vlv_trees",
+   "dist": 90,
+   "tris": 12,
+   "verts": 24,
+   "size": [
+    2.6,
+    2.3,
+    1.8
+   ],
+   "mats": [
+    "t_bush"
+   ],
+   "boxes": 0,
+   "lod": null,
+   "high_tris": 36,
+   "name": "Shrub",
+   "category": "LANDSCAPE",
+   "keywords": "landscape: tree varieties, shrubs",
+   "placed": 913
+  },
+  "lan_reed": {
+   "id": 21242,
+   "model": "vlv_lan_reed",
+   "txd": "vlv_trees",
+   "dist": 90,
+   "tris": 12,
+   "verts": 24,
+   "size": [
+    2.4,
+    2.1,
+    1.8
+   ],
+   "mats": [
+    "t_reed"
+   ],
+   "boxes": 0,
+   "lod": null,
+   "high_tris": 36,
+   "name": "Reeds",
+   "category": "LANDSCAPE",
+   "keywords": "landscape: tree varieties, shrubs",
+   "placed": 35
+  },
+  "lan_rock1": {
+   "id": 21243,
+   "model": "vlv_lan_rock1",
+   "txd": "vlv_land",
+   "dist": 150,
+   "tris": 42,
+   "verts": 90,
+   "size": [
+    3.4,
+    2.5,
+    1.2
+   ],
+   "mats": [
+    "rock"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 210,
+   "name": "Boulder",
+   "category": "LANDSCAPE",
+   "keywords": "rock formations",
+   "placed": 438
+  },
+  "lan_rock2": {
+   "id": 21244,
+   "model": "vlv_lan_rock2",
+   "txd": "vlv_land",
+   "dist": 250,
+   "tris": 42,
+   "verts": 90,
+   "size": [
+    9.8,
+    6.6,
+    4.0
+   ],
+   "mats": [
+    "rock"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 210,
+   "name": "Rock outcrop",
+   "category": "LANDSCAPE",
+   "keywords": "rock formations",
+   "placed": 434
+  },
+  "lan_flower": {
+   "id": 21245,
+   "model": "vlv_lan_flower",
+   "txd": "vlv_walls",
+   "dist": 90,
+   "tris": 284,
+   "verts": 592,
+   "size": [
+    4.4,
+    1.6,
+    0.8
+   ],
+   "mats": [
+    "concrete",
+    "grass",
+    "metal",
+    "white"
+   ],
+   "boxes": 0,
+   "lod": null,
+   "high_tris": 1780,
+   "name": "Flower bed in stone border",
+   "category": "LANDSCAPE",
+   "keywords": "flower beds",
+   "placed": 52
+  },
+  "lan_fount": {
+   "id": 21246,
+   "model": "vlv_lan_fount",
+   "txd": "vlv_walls",
+   "dist": 160,
+   "tris": 352,
+   "verts": 650,
+   "size": [
+    12.0,
+    12.0,
+    4.6
+   ],
+   "mats": [
+    "concrete",
+    "stone",
+    "tile"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 864,
+   "name": "Tiered fountain",
+   "category": "LANDSCAPE",
+   "keywords": "fountains; public squares",
+   "placed": 7
+  },
+  "lan_play": {
+   "id": 21247,
+   "model": "vlv_lan_play",
+   "txd": "vlv_walls",
+   "dist": 130,
+   "tris": 240,
+   "verts": 475,
+   "size": [
+    12.0,
+    10.0,
+    3.6
+   ],
+   "mats": [
+    "metal",
+    "planks",
+    "plaster",
+    "tile"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 240,
+   "name": "Playground: slide, swing, sandbox",
+   "category": "LANDSCAPE",
+   "keywords": "playgrounds",
+   "placed": 149
+  },
+  "lan_sport": {
+   "id": 21248,
+   "model": "vlv_lan_sport",
+   "txd": "vlv_walls",
+   "dist": 200,
+   "tris": 1728,
+   "verts": 3395,
+   "size": [
+    40.1,
+    22.1,
+    3.5
+   ],
+   "mats": [
+    "metal",
+    "tile",
+    "white"
+   ],
+   "boxes": 4,
+   "lod": null,
+   "high_tris": 6660,
+   "name": "Fenced sports field with goals",
+   "category": "LANDSCAPE",
+   "keywords": "sports fields",
+   "placed": 10
+  },
+  "lan_statue": {
+   "id": 21249,
+   "model": "vlv_lan_statue",
+   "txd": "vlv_walls",
+   "dist": 240,
+   "tris": 60,
+   "verts": 122,
+   "size": [
+    8.0,
+    8.0,
+    18.7
+   ],
+   "mats": [
+    "metal",
+    "stone"
+   ],
+   "boxes": 2,
+   "lod": null,
+   "high_tris": 60,
+   "name": "Obelisk monument on stepped plinth",
+   "category": "LANDSCAPE",
+   "keywords": "public squares",
+   "placed": 6
+  },
+  "lan_fence": {
+   "id": 21250,
+   "model": "vlv_lan_fence",
+   "txd": "vlv_walls",
+   "dist": 110,
+   "tris": 148,
+   "verts": 296,
+   "size": [
+    8.0,
+    0.1,
+    1.1
+   ],
+   "mats": [
+    "planks"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 340,
+   "name": "Village picket fence, 8 m",
+   "category": "LANDSCAPE",
+   "keywords": "rural settlements",
+   "placed": 240
+  },
+  "rod_city": {
+   "id": 21251,
+   "model": "vlv_rod_city",
+   "txd": "vlv_land",
+   "dist": 290,
+   "tris": 10,
+   "verts": 20,
+   "size": [
+    114.0,
+    16.0,
+    3.0
+   ],
+   "mats": [
+    "concrete",
+    "road4",
+    "zebra"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 10,
+   "name": "City street, four lanes, 114 m",
+   "category": "INFRASTRUCTURE",
+   "keywords": "asphalt roads; road markings; pedestrian crossings",
+   "placed": 535
+  },
+  "rod_cross": {
+   "id": 21252,
+   "model": "vlv_rod_cross",
+   "txd": "vlv_land",
+   "dist": 290,
+   "tris": 10,
+   "verts": 20,
+   "size": [
+    16.0,
+    16.0,
+    3.0
+   ],
+   "mats": [
+    "asphalt",
+    "concrete"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 10,
+   "name": "Street intersection",
+   "category": "INFRASTRUCTURE",
+   "keywords": "road intersections",
+   "placed": 297
+  },
+  "pad_res": {
+   "id": 21253,
+   "model": "vlv_pad_res",
+   "txd": "vlv_land",
+   "dist": 290,
+   "tris": 32,
+   "verts": 63,
+   "size": [
+    114.0,
+    114.0,
+    3.2
+   ],
+   "mats": [
+    "asphalt",
+    "concrete",
+    "grass",
+    "paving"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 32,
+   "name": "Residential block ground with courtyard drives",
+   "category": "INFRASTRUCTURE",
+   "keywords": "landscaped courtyards; sidewalks; curbs",
+   "placed": 160
+  },
+  "pad_com": {
+   "id": 21254,
+   "model": "vlv_pad_com",
+   "txd": "vlv_land",
+   "dist": 290,
+   "tris": 98,
+   "verts": 195,
+   "size": [
+    114.0,
+    114.0,
+    3.2
+   ],
+   "mats": [
+    "asphalt",
+    "concrete",
+    "paving",
+    "white"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 98,
+   "name": "Commercial block ground with parking bays",
+   "category": "INFRASTRUCTURE",
+   "keywords": "parking bays; sidewalks",
+   "placed": 25
+  },
+  "pad_ind": {
+   "id": 21255,
+   "model": "vlv_pad_ind",
+   "txd": "vlv_land",
+   "dist": 290,
+   "tris": 20,
+   "verts": 39,
+   "size": [
+    114.0,
+    114.0,
+    3.2
+   ],
+   "mats": [
+    "concrete",
+    "paving"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 20,
+   "name": "Industrial concrete yard",
+   "category": "INFRASTRUCTURE",
+   "keywords": "concrete yards",
+   "placed": 42
+  },
+  "pad_park": {
+   "id": 21256,
+   "model": "vlv_pad_park",
+   "txd": "vlv_land",
+   "dist": 290,
+   "tris": 96,
+   "verts": 195,
+   "size": [
+    114.0,
+    114.0,
+    3.2
+   ],
+   "mats": [
+    "concrete",
+    "grass",
+    "paving"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 96,
+   "name": "Park block ground with paths",
+   "category": "INFRASTRUCTURE",
+   "keywords": "parks; gardens",
+   "placed": 10
+  },
+  "pad_sqr": {
+   "id": 21257,
+   "model": "vlv_pad_sqr",
+   "txd": "vlv_land",
+   "dist": 290,
+   "tris": 20,
+   "verts": 39,
+   "size": [
+    114.0,
+    114.0,
+    3.2
+   ],
+   "mats": [
+    "cobble",
+    "concrete",
+    "paving"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 20,
+   "name": "Cobbled city square",
+   "category": "INFRASTRUCTURE",
+   "keywords": "cobblestone streets; public squares",
+   "placed": 3
+  },
+  "rod_round": {
+   "id": 21258,
+   "model": "vlv_rod_round",
+   "txd": "vlv_land",
+   "dist": 200,
+   "tris": 120,
+   "verts": 224,
+   "size": [
+    10.0,
+    10.0,
+    1.1
+   ],
+   "mats": [
+    "concrete",
+    "grass"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 120,
+   "name": "Roundabout island",
+   "category": "INFRASTRUCTURE",
+   "keywords": "roundabouts",
+   "placed": 34
+  },
+  "rod_pier": {
+   "id": 21259,
+   "model": "vlv_rod_pier",
+   "txd": "vlv_land",
+   "dist": 290,
+   "tris": 22,
+   "verts": 44,
+   "size": [
+    2.8,
+    15.2,
+    28.5
+   ],
+   "mats": [
+    "concrete"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 22,
+   "name": "Bridge pier",
+   "category": "INFRASTRUCTURE",
+   "keywords": "road bridges",
+   "placed": 22
+  },
+  "rod_runwy": {
+   "id": 21260,
+   "model": "vlv_rod_runwy",
+   "txd": "vlv_land",
+   "dist": 290,
+   "tris": 22,
+   "verts": 44,
+   "size": [
+    200.0,
+    45.0,
+    3.1
+   ],
+   "mats": [
+    "asphalt",
+    "concrete",
+    "zebra"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 22,
+   "name": "Runway section, 200 x 45 m",
+   "category": "INFRASTRUCTURE",
+   "keywords": "airport service facilities",
+   "placed": 8
+  },
+  "rod_apron": {
+   "id": 21261,
+   "model": "vlv_rod_apron",
+   "txd": "vlv_land",
+   "dist": 290,
+   "tris": 10,
+   "verts": 20,
+   "size": [
+    200.0,
+    100.0,
+    3.1
+   ],
+   "mats": [
+    "concrete"
+   ],
+   "boxes": 1,
+   "lod": null,
+   "high_tris": 10,
+   "name": "Airport apron, 200 x 100 m",
+   "category": "INFRASTRUCTURE",
+   "keywords": "airport service facilities",
+   "placed": 11
+  },
+  "int_police": {
+   "id": 21262,
+   "model": "vlv_int_police",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 4724,
+   "verts": 9418,
+   "size": [
+    24.4,
+    16.4,
+    3.5
+   ],
+   "mats": [
+    "glass",
+    "metal",
+    "planks",
+    "plaster",
+    "signs3",
+    "tile",
+    "white"
+   ],
+   "boxes": 61,
+   "lod": null,
+   "high_tris": 4802,
+   "name": "Police station: reception, offices, briefing, cells",
+   "category": "INTERIOR",
+   "keywords": "Russian police department architecture; interior",
+   "placed": 1
+  },
+  "int_bank": {
+   "id": 21263,
+   "model": "vlv_int_bank",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 1948,
+   "verts": 3866,
+   "size": [
+    20.4,
+    14.4,
+    4.3
+   ],
+   "mats": [
+    "glass",
+    "metal",
+    "planks",
+    "plaster",
+    "signs0",
+    "stone",
+    "tile",
+    "white"
+   ],
+   "boxes": 39,
+   "lod": null,
+   "high_tris": 2074,
+   "name": "Volvya Bank hall: tellers, ATMs, manager, vault",
+   "category": "INTERIOR",
+   "keywords": "banks; interior",
+   "placed": 1
+  },
+  "int_hosp": {
+   "id": 21264,
+   "model": "vlv_int_hosp",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 3172,
+   "verts": 6300,
+   "size": [
+    28.4,
+    16.4,
+    3.5
+   ],
+   "mats": [
+    "glass",
+    "metal",
+    "planks",
+    "plaster",
+    "signs3",
+    "tile",
+    "white"
+   ],
+   "boxes": 56,
+   "lod": null,
+   "high_tris": 3202,
+   "name": "Hospital: reception, ward, surgery, corridor, lift",
+   "category": "INTERIOR",
+   "keywords": "Russian urban hospital architecture; interior",
+   "placed": 1
+  },
+  "int_shop": {
+   "id": 21265,
+   "model": "vlv_int_shop",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 8446,
+   "verts": 16885,
+   "size": [
+    22.4,
+    16.4,
+    4.3
+   ],
+   "mats": [
+    "glass",
+    "metal",
+    "planks",
+    "plaster",
+    "signs0",
+    "tile",
+    "white"
+   ],
+   "boxes": 28,
+   "lod": null,
+   "high_tris": 8476,
+   "name": "Polar Market sales floor",
+   "category": "INTERIOR",
+   "keywords": "supermarkets; interior",
+   "placed": 1
+  },
+  "int_flat": {
+   "id": 21266,
+   "model": "vlv_int_flat",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 1096,
+   "verts": 2139,
+   "size": [
+    11.4,
+    9.4,
+    3.0
+   ],
+   "mats": [
+    "glass",
+    "metal",
+    "planks",
+    "plaster",
+    "white"
+   ],
+   "boxes": 33,
+   "lod": null,
+   "high_tris": 1096,
+   "name": "Two-room apartment: hall, kitchen, living room, bedroom, bath",
+   "category": "INTERIOR",
+   "keywords": "Russian residential architecture; interior",
+   "placed": 1
+  },
+  "int_admin": {
+   "id": 21267,
+   "model": "vlv_int_admin",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 3820,
+   "verts": 7591,
+   "size": [
+    26.4,
+    18.4,
+    5.4
+   ],
+   "mats": [
+    "concrete",
+    "glass",
+    "metal",
+    "planks",
+    "plaster",
+    "signs3",
+    "stone",
+    "tile",
+    "white"
+   ],
+   "boxes": 54,
+   "lod": null,
+   "high_tris": 4082,
+   "name": "City administration: lobby, stair, offices, meeting room",
+   "category": "INTERIOR",
+   "keywords": "Russian municipal government buildings; interior",
+   "placed": 1
+  },
+  "int_auto": {
+   "id": 21268,
+   "model": "vlv_int_auto",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 2024,
+   "verts": 3973,
+   "size": [
+    26.4,
+    18.4,
+    5.3
+   ],
+   "mats": [
+    "glass",
+    "metal",
+    "planks",
+    "plaster",
+    "signs0",
+    "tile",
+    "white"
+   ],
+   "boxes": 30,
+   "lod": null,
+   "high_tris": 2534,
+   "name": "Volvya Motors showroom floor",
+   "category": "INTERIOR",
+   "keywords": "Russian car dealership architecture; interior",
+   "placed": 1
+  },
+  "int_rail": {
+   "id": 21269,
+   "model": "vlv_int_rail",
+   "txd": "vlv_walls",
+   "dist": 220,
+   "tris": 2592,
+   "verts": 5176,
+   "size": [
+    30.4,
+    16.4,
+    6.3
+   ],
+   "mats": [
+    "glass",
+    "metal",
+    "planks",
+    "plaster",
+    "signs4",
+    "stone",
+    "white"
+   ],
+   "boxes": 26,
+   "lod": null,
+   "high_tris": 2814,
+   "name": "Railway station hall: ticket desks, benches, kiosk",
+   "category": "INTERIOR",
+   "keywords": "Russian railway station architecture; interior",
+   "placed": 1
+  }
+ }
+}
