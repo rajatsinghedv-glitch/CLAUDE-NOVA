@@ -41,7 +41,6 @@ new const ESkinList[][E_ESKIN] = {
     {13203, "IShowSpeed", false, false},
     {13204, "Vladimir Putin", false, false},
     {13205, "R-Truth", false, false},
-    {13206, "Becca", true, false},
     {13207, "Police Woman", true, false},
     {13208, "Batman", false, false},
     {13209, "Lionel Messi", false, false},
@@ -78,195 +77,205 @@ new const ESkinList[][E_ESKIN] = {
     {13240, "Superman", false, false},
     {13241, "Tina (Summer)", true, false},
     {13242, "Yukino", true, true},
-    {13243, "Sarah", true, true},
     {13244, "Patty", true, true},
-    {13245, "Mai Shiranui", true, true},
-    {13246, "Mai (Stockings)", true, true},
-    // NOVA: PRIVATE skins pack (13320-13504, new ids, nothing replaced)
-    {13320, "Adison", true, false},
-    {13321, "Altushka", true, false},
-    {13322, "Antww", false, false},
-    {13323, "Artclown", false, false},
-    {13324, "Aut2Man", false, false},
-    {13325, "Autgrl", true, false},
-    {13326, "Avm1", false, false},
-    {13327, "Balv", false, false},
-    {13328, "Banana", false, false},
-    {13330, "Beaver", false, false},
-    {13331, "Beg1", true, false},
-    {13332, "Bikm1", false, false},
-    {13333, "Bikm2", false, false},
-    {13334, "Bikm3", false, false},
-    {13335, "Bikw1", true, false},
-    {13336, "Blackwom", true, false},
-    {13337, "Bordw", true, false},
-    {13338, "Braz1", false, false},
-    {13339, "Braz10", false, false},
-    {13340, "Braz11", true, false},
-    {13341, "Braz12", false, false},
-    {13342, "Braz13", true, false},
-    {13343, "Braz2", true, false},
-    {13344, "Braz3", true, false},
-    {13345, "Braz4", true, false},
-    {13346, "Braz5", false, false},
-    {13347, "Braz6", false, false},
-    {13348, "Braz7", false, false},
-    {13349, "Braz8", false, false},
-    {13350, "Braz9", false, false},
-    {13351, "Catgirl", true, false},
-    {13352, "Champion", false, false},
-    {13353, "Classwom", true, false},
-    {13354, "Cox", true, false},
-    {13355, "Crystal", true, false},
-    {13356, "Ded", false, false},
-    {13357, "Demo", false, false},
-    {13358, "Diverm", false, false},
-    {13359, "Diverw", true, false},
-    {13360, "Dk", false, false},
-    {13361, "Dolph", false, false},
-    {13362, "Dostm", false, false},
-    {13363, "Dostw", true, false},
-    {13364, "Dresswom", true, false},
-    {13365, "Dubrovsk", false, false},
-    {13366, "Edd", false, false},
-    {13367, "Elka", false, false},
-    {13368, "Emp5", false, false},
-    {13369, "Epm3", false, false},
-    {13370, "Epm4", false, false},
-    {13371, "Fbg1", true, false},
-    {13372, "Fermerm", false, false},
-    {13373, "Fermerw", true, false},
-    {13374, "Fsb1", false, false},
-    {13375, "Fsb2", false, false},
-    {13376, "Fsb3", false, false},
-    {13377, "Fsb4", true, false},
-    {13378, "Ganvest", false, false},
-    {13379, "Genmen", false, false},
-    {13380, "Girlcalmar", true, false},
-    {13381, "Gonf", true, false},
-    {13382, "Gonh", false, false},
-    {13383, "Gtm", false, false},
-    {13384, "Heart", true, false},
-    {13385, "Heartb", false, false},
-    {13386, "Hulig", false, false},
-    {13387, "Icy", false, false},
-    {13388, "Ikim", true, false},
-    {13389, "Japf", false, false},
-    {13390, "Japsh", true, false},
-    {13391, "Jella", true, false},
-    {13392, "Jentm1", false, false},
-    {13393, "Kaban U", false, false},
-    {13394, "Kachok", false, false},
-    {13395, "Kdem", false, false},
-    {13396, "Kerry", false, false},
-    {13397, "Killian", false, false},
-    {13398, "Lamber", false, false},
-    {13399, "Leader", false, false},
-    {13400, "Linagirl", true, false},
-    {13401, "Lizar", false, false},
-    {13402, "Lm1", false, false},
-    {13403, "Lm2", false, false},
-    {13404, "Lm3", false, false},
-    {13405, "Lomp", false, false},
-    {13406, "Lord", false, false},
-    {13407, "Lw1", true, false},
-    {13408, "Lw2", true, false},
-    {13409, "Lw3", true, false},
-    {13410, "Lw4", true, false},
-    {13411, "Mafiawom", true, false},
-    {13412, "Makm1", false, false},
-    {13413, "Martgirl", true, false},
-    {13414, "Men4Ik", false, false},
-    {13415, "Menmansory", false, false},
-    {13416, "Molten", false, false},
-    {13417, "Mont", false, false},
-    {13418, "Motg", true, false},
-    {13419, "Msant", false, false},
-    {13420, "Mvdw1", true, false},
-    {13421, "Mvdw2", true, false},
-    {13422, "Nekras", true, false},
-    {13423, "Ner", false, false},
-    {13424, "Nurse", true, false},
-    {13425, "Okw1", true, false},
-    {13426, "Olen U", false, false},
-    {13427, "Ourm1", false, false},
-    {13428, "Outm6", false, false},
-    {13429, "Outm7", false, false},
-    {13430, "Outw2", true, false},
-    {13431, "Outw3", true, false},
-    {13432, "Outw4", true, false},
-    {13433, "Outw5", true, false},
-    {13434, "Pguy", false, false},
-    {13435, "Pidjg", false, false},
-    {13436, "Pps1", false, false},
-    {13437, "Pps2", false, false},
-    {13438, "Pps3", false, false},
-    {13439, "Punk", false, false},
-    {13440, "Purpg", true, false},
-    {13441, "Rebbit U", false, false},
-    {13442, "Redg", true, false},
-    {13443, "Rizk", true, false},
-    {13444, "Ruf Sld", false, false},
-    {13445, "Ruk", true, false},
-    {13446, "Rusichm1", false, false},
-    {13447, "Rusichm2", false, false},
-    {13448, "Rusichm3", false, false},
-    {13449, "Rusichw1", true, false},
-    {13450, "Sepw1", true, false},
-    {13451, "Sepw2", true, false},
-    {13452, "Sepw3", true, false},
-    {13453, "Sepw4", true, false},
-    {13454, "Sepw5", true, false},
-    {13455, "Serfm", false, false},
-    {13456, "Shafy", false, false},
-    {13457, "Shahtm", false, false},
-    {13458, "Shahtmrol", false, false},
-    {13459, "Shahtw", true, false},
-    {13460, "Shahtwrol", true, false},
-    {13461, "Skelm", false, false},
-    {13462, "Sljh", false, false},
-    {13463, "Smrgr", true, false},
-    {13464, "Smrm1", false, false},
-    {13465, "Smrm2", false, false},
-    {13466, "Sold Forest", false, false},
-    {13467, "Spirith", true, false},
-    {13468, "Stylm1", false, false},
-    {13469, "Stylw1", true, false},
-    {13470, "Tatto", false, false},
-    {13471, "Trent", false, false},
-    {13472, "Valm1", false, false},
-    {13473, "Valw1", true, false},
-    {13474, "Vasil", false, false},
-    {13475, "Vhs", false, false},
-    {13476, "Vhs2", false, false},
-    {13477, "Vhs3", false, false},
-    {13478, "Vhs4", false, false},
-    {13479, "Vog1", true, false},
-    {13480, "Vonw1", true, false},
-    {13481, "Winterm", false, false},
-    {13482, "Winterw", true, false},
-    {13483, "Wolf", false, false},
-    {13484, "Wolf U", false, false},
-    {13485, "Wpijama", true, false},
-    {13486, "Yandere", true, false},
-    {13487, "Yapm1", false, false},
-    {13488, "Yapm2", false, false},
-    {13489, "Yapm3", false, false},
-    {13490, "Yapw1", true, false},
-    {13491, "Zadrot", false, false},
-    {13492, "Zeke", false, false},
-    {13493, "Zimm1", false, false},
-    {13494, "Zimm2", false, false},
-    {13495, "Zimm3", false, false},
-    {13496, "Zimm4", false, false},
-    {13497, "Zimm5", false, false},
-    {13498, "Zimm6", false, false},
-    {13499, "Zimw1", true, false},
-    {13500, "Zimw2", true, false},
-    {13501, "Zimw3", true, false},
-    {13502, "Zimw4", true, false},
-    {13503, "Zimw5", true, false},
-    {13504, "Zimw6", true, false}
+    // NOVA: PRIVATE skins pack (13560-13699 + 13771-13814; 13320-13504 are OBJECTS, do not use)
+    {13560, "Adison", true, false},
+    {13561, "Altushka", true, false},
+    {13562, "Antww", false, false},
+    {13563, "Artclown", false, false},
+    {13564, "Aut2Man", false, false},
+    {13565, "Autgrl", true, false},
+    {13566, "Avm1", false, false},
+    {13567, "Balv", false, false},
+    {13568, "Banana", false, false},
+    {13569, "Beaver", false, false},
+    {13570, "Beg1", true, false},
+    {13571, "Bikm1", false, false},
+    {13572, "Bikm2", false, false},
+    {13573, "Bikm3", false, false},
+    {13574, "Bikw1", true, false},
+    {13575, "Blackwom", true, false},
+    {13576, "Bordw", true, false},
+    {13577, "Braz1", false, false},
+    {13578, "Braz10", false, false},
+    {13579, "Braz11", true, false},
+    {13580, "Braz12", false, false},
+    {13581, "Braz13", true, false},
+    {13582, "Braz2", true, false},
+    {13583, "Braz3", true, false},
+    {13584, "Braz4", true, false},
+    {13585, "Braz5", false, false},
+    {13586, "Braz6", false, false},
+    {13587, "Braz7", false, false},
+    {13588, "Braz8", false, false},
+    {13589, "Braz9", false, false},
+    {13590, "Catgirl", true, false},
+    {13591, "Champion", false, false},
+    {13592, "Classwom", true, false},
+    {13593, "Cox", true, false},
+    {13594, "Crystal", true, false},
+    {13595, "Ded", false, false},
+    {13596, "Demo", false, false},
+    {13597, "Diverm", false, false},
+    {13598, "Diverw", true, false},
+    {13599, "Dk", false, false},
+    {13600, "Dolph", false, false},
+    {13601, "Dostm", false, false},
+    {13602, "Dostw", true, false},
+    {13603, "Dresswom", true, false},
+    {13604, "Dubrovsk", false, false},
+    {13605, "Edd", false, false},
+    {13606, "Elka", false, false},
+    {13607, "Emp5", false, false},
+    {13608, "Epm3", false, false},
+    {13609, "Epm4", false, false},
+    {13610, "Fbg1", true, false},
+    {13611, "Fermerm", false, false},
+    {13612, "Fermerw", true, false},
+    {13613, "Fsb1", false, false},
+    {13614, "Fsb2", false, false},
+    {13615, "Fsb3", false, false},
+    {13616, "Fsb4", true, false},
+    {13617, "Ganvest", false, false},
+    {13618, "Genmen", false, false},
+    {13619, "Girlcalmar", true, false},
+    {13620, "Gonf", true, false},
+    {13621, "Gonh", false, false},
+    {13622, "Gtm", false, false},
+    {13623, "Heart", true, false},
+    {13624, "Heartb", false, false},
+    {13625, "Hulig", false, false},
+    {13626, "Icy", false, false},
+    {13627, "Ikim", true, false},
+    {13628, "Japf", false, false},
+    {13629, "Japsh", true, false},
+    {13630, "Jella", true, false},
+    {13631, "Jentm1", false, false},
+    {13632, "Kaban U", false, false},
+    {13633, "Kachok", false, false},
+    {13634, "Kdem", false, false},
+    {13635, "Kerry", false, false},
+    {13636, "Killian", false, false},
+    {13637, "Lamber", false, false},
+    {13638, "Leader", false, false},
+    {13639, "Linagirl", true, false},
+    {13640, "Lizar", false, false},
+    {13641, "Lm1", false, false},
+    {13642, "Lm2", false, false},
+    {13643, "Lm3", false, false},
+    {13644, "Lomp", false, false},
+    {13645, "Lord", false, false},
+    {13646, "Lw1", true, false},
+    {13647, "Lw2", true, false},
+    {13648, "Lw3", true, false},
+    {13649, "Lw4", true, false},
+    {13650, "Mafiawom", true, false},
+    {13651, "Makm1", false, false},
+    {13652, "Martgirl", true, false},
+    {13653, "Men4Ik", false, false},
+    {13654, "Menmansory", false, false},
+    {13655, "Molten", false, false},
+    {13656, "Mont", false, false},
+    {13657, "Motg", true, false},
+    {13658, "Msant", false, false},
+    {13659, "Mvdw1", true, false},
+    {13660, "Mvdw2", true, false},
+    {13661, "Nekras", true, false},
+    {13662, "Ner", false, false},
+    {13663, "Nurse", true, false},
+    {13664, "Okw1", true, false},
+    {13665, "Olen U", false, false},
+    {13666, "Ourm1", false, false},
+    {13667, "Outm6", false, false},
+    {13668, "Outm7", false, false},
+    {13669, "Outw2", true, false},
+    {13670, "Outw3", true, false},
+    {13671, "Outw4", true, false},
+    {13672, "Outw5", true, false},
+    {13673, "Pguy", false, false},
+    {13674, "Pidjg", false, false},
+    {13675, "Pps1", false, false},
+    {13676, "Pps2", false, false},
+    {13677, "Pps3", false, false},
+    {13678, "Punk", false, false},
+    {13679, "Purpg", true, false},
+    {13680, "Rebbit U", false, false},
+    {13681, "Redg", true, false},
+    {13682, "Rizk", true, false},
+    {13683, "Ruf Sld", false, false},
+    {13684, "Ruk", true, false},
+    {13685, "Rusichm1", false, false},
+    {13686, "Rusichm2", false, false},
+    {13687, "Rusichm3", false, false},
+    {13688, "Rusichw1", true, false},
+    {13689, "Sepw1", true, false},
+    {13690, "Sepw2", true, false},
+    {13691, "Sepw3", true, false},
+    {13692, "Sepw4", true, false},
+    {13693, "Sepw5", true, false},
+    {13694, "Serfm", false, false},
+    {13695, "Shafy", false, false},
+    {13696, "Shahtm", false, false},
+    {13697, "Shahtmrol", false, false},
+    {13698, "Shahtw", true, false},
+    {13699, "Shahtwrol", true, false},
+    {13771, "Skelm", false, false},
+    {13772, "Sljh", false, false},
+    {13773, "Smrgr", true, false},
+    {13774, "Smrm1", false, false},
+    {13775, "Smrm2", false, false},
+    {13776, "Sold Forest", false, false},
+    {13777, "Spirith", true, false},
+    {13778, "Stylm1", false, false},
+    {13779, "Stylw1", true, false},
+    {13780, "Tatto", false, false},
+    {13781, "Trent", false, false},
+    {13782, "Valm1", false, false},
+    {13783, "Valw1", true, false},
+    {13784, "Vasil", false, false},
+    {13785, "Vhs", false, false},
+    {13786, "Vhs2", false, false},
+    {13787, "Vhs3", false, false},
+    {13788, "Vhs4", false, false},
+    {13789, "Vog1", true, false},
+    {13790, "Vonw1", true, false},
+    {13791, "Winterm", false, false},
+    {13792, "Winterw", true, false},
+    {13793, "Wolf", false, false},
+    {13794, "Wolf U", false, false},
+    {13795, "Wpijama", true, false},
+    {13796, "Yandere", true, false},
+    {13797, "Yapm1", false, false},
+    {13798, "Yapm2", false, false},
+    {13799, "Yapm3", false, false},
+    {13800, "Yapw1", true, false},
+    {13801, "Zadrot", false, false},
+    {13802, "Zeke", false, false},
+    {13803, "Zimm1", false, false},
+    {13804, "Zimm2", false, false},
+    {13805, "Zimm3", false, false},
+    {13806, "Zimm4", false, false},
+    {13807, "Zimm5", false, false},
+    {13808, "Zimm6", false, false},
+    {13809, "Zimw1", true, false},
+    {13810, "Zimw2", true, false},
+    {13811, "Zimw3", true, false},
+    {13812, "Zimw4", true, false},
+    {13813, "Zimw5", true, false},
+    {13814, "Zimw6", true, false},
+    {13700, "Albert", false, false},
+    {13701, "Ava", true, false},
+    {13702, "Biker Bob", false, false},
+    {13703, "Biker Slim", false, false},
+    {13704, "Cat Coat", false, false},
+    {13705, "Elegant Suit", false, false},
+    {13706, "Galante", false, false},
+    {13707, "Janitor", false, false},
+    {13708, "Vest Guy", false, false},
+    {13709, "Joe", false, false},
+    {13710, "Liza", true, false},
+    {13711, "Firefighter Woman", true, false},
+    {13712, "Miner Woman", true, false}
 };
 
 
@@ -275,9 +284,13 @@ new const ESkinList[][E_ESKIN] = {
 
 new ESkin_Custom[MAX_PLAYERS];    // 0 = normal skin
 
-#define NSKIN_FIRST (13320)
-#define NSKIN_LAST  (13504)
-stock bool:IsCustomSkin(skinid) { return (ESKIN_FIRST <= skinid <= ESKIN_LAST) || (NSKIN_FIRST <= skinid <= NSKIN_LAST && skinid != 13329); }
+#define NSKIN_FIRST (13560)
+#define NSKIN_LAST  (13699)
+#define NSKIN2_FIRST (13771)
+#define NSKIN2_LAST  (13814)
+#define NSKIN3_FIRST (13700)
+#define NSKIN3_LAST  (13712)
+stock bool:IsCustomSkin(skinid) { return (ESKIN_FIRST <= skinid <= ESKIN_LAST) || (NSKIN_FIRST <= skinid <= NSKIN_LAST) || (NSKIN2_FIRST <= skinid <= NSKIN2_LAST) || (NSKIN3_FIRST <= skinid <= NSKIN3_LAST); }
 stock bool:IsValidSkinEx(skinid) { return (1 <= skinid <= 311 && skinid != 74) || IsCustomSkin(skinid); }
 
 stock bool:ESkin_IsFemale(skinid)
@@ -407,7 +420,7 @@ stock SetVehicleCustomModel(vehicleid, model)  // call right after creating the 
     return 1;
 }
 // NOVA custom cars (Prime Gate models with Nova badges, ids 3300+): custom id -> base car the server knows
-#define NOVA_CC_COUNT 521
+#define NOVA_CC_COUNT 530
 new NovaCC[NOVA_CC_COUNT][2] = {
     {3300, 411},
     {3301, 412},
@@ -929,7 +942,16 @@ new NovaCC[NOVA_CC_COUNT][2] = {
     {3821, 405},
     {3822, 411},
     {3823, 411},
-    {3824, 411}
+    {3824, 411},
+    {4063, 401},
+    {4064, 405},
+    {4065, 405},
+    {4066, 579},
+    {4067, 405},
+    {4068, 581},
+    {4069, 471},
+    {4070, 401},
+    {4071, 405}
 };
 new NovaCCName[NOVA_CC_COUNT][24] = {
     "NOVA Veloce",
@@ -1452,7 +1474,16 @@ new NovaCCName[NOVA_CC_COUNT][24] = {
     "Nova Ultra Cross",
     "Nova Bolt Evo",
     "Nova Comet Pro",
-    "Nova Raptor 4x4"
+    "Nova Raptor 4x4",
+    "Nova Classic 06",
+    "Nova Roadster Z",
+    "Nova Executive GT",
+    "Nova Grand SUV",
+    "Nova Velocity S",
+    "Nova Racer 400",
+    "Nova Quad",
+    "Nova Royal 300",
+    "Nova Forge V8"
 };
 stock Nova_CCIndex(model) { if(model < 3300) return -1; for(new i = 0; i < NOVA_CC_COUNT; i++) if(NovaCC[i][0] == model) return i; return -1; }
 stock Nova_RgbBase(model) { new i = Nova_CCIndex(model); return (i == -1) ? model : NovaCC[i][1]; }
@@ -1539,6 +1570,7 @@ stock FIX_InternalDialog(playerid, dialogid, response, listitem, inputtext[])
 #define EUI_INTERACT        (109)   // long press menu
 #define EUI_FIRST_ID        (101)
 #define EUI_LAST_ID         (110)
+#define NA_UI 113
 #define EUI_ACTION_CREATE   (-1)
 #define EUI_ACTION_DESTROY  (-2)
 #define EUI_ACTION_ONCLOSED (-5)
@@ -2442,7 +2474,7 @@ enum E_ORG_DATA
 
 new g_organization[10][E_ORG_DATA] =
 {
-    {"Ministry of Internal Affairs", {2600.0000,-2406.0000,1501.0000,180.0000}, 1, 0, false},
+    {"Ministry of Internal Affairs", {2596.1992,-2408.8861,1501.0000,180.0000}, 1, 0, false},
     {"Federal Security Service", {533.6000,280.0000,1701.0000,270.0000}, 1, 0, false}, //MIA
     {"Government", {-78.0000, 832.4000, 1701.0000, 0.0000}, 1, 0, false}, //FSB
     {"Mass Media", {2177.6000, -1967.0000, 1701.0000, 270.0000}, 1, 0, false}, //Law
@@ -2451,7 +2483,7 @@ new g_organization[10][E_ORG_DATA] =
     {"Orekhov OCG", {480.666687,737.787536,12.133974,330.378356}, 0, 0, true}, // entrance
     {"Lytkarino OCG", {225.0000,114.8000,1501.0000,0.0}, 1, 1, true},   //Lytkarino OCG
     {"Tambov OCG", {2416.9199,-1926.0798,22.0009,92.48}, 0, 0, true}, // Tambov OCG entrance
-    {"Nova Hospital", {1164.9604,-1324.6031,4001.1001,181.0}, 1, 1, false} // NOVA hospital (faction 10)
+    {"Nova Hospital", {1164.0131,-1324.5464,4001.1001,181.0}, 1, 1, false} // NOVA hospital (faction 10)
 };
 
 // NOVA: the gamemode's real faction numbers (GetPlayerFracName) -> row in the 10-row Nova tables
@@ -3611,10 +3643,10 @@ new Text:BlackJackDouble;
 new Text:BlackJackExit;
 
 new Float:DiceTables[8][4] = {
-    {5.2185,1013.3213,1301.1404,235.9394},
-    {11.2464,1016.9147,1301.1404,182.3381},
-    {17.3805,1013.2471,1301.1404,125.3950},
-    {19.5690,1007.4939,1301.1404,97.4581},
+    {1999.7000,1987.2000,1485.0000,0.0},
+    {2004.1000,1987.2000,1485.0000,0.0},
+    {1994.9000,1983.6000,1485.0000,0.0},
+    {2008.8000,1983.6000,1485.0000,0.0},
     {2515.7908,2455.8906,2499.6641, 0.0},
     {2514.1814,2461.6570,2499.6641, 0.0},
     {2497.9153,2448.8137,2499.6641, 0.0},
@@ -4938,7 +4970,16 @@ new	car_autosalon[][2] = {
     {3366, 80000000},
     {3367, 120000000},
     {3368, 200000000},
-    {3369, 250000000}
+    {3369, 250000000},
+    {4063, 49000},
+    {4064, 422000},
+    {4065, 908000},
+    {4066, 247000},
+    {4067, 788000},
+    {4068, 179000},
+    {4069, 25000},
+    {4070, 106000},
+    {4071, 165000}
 };
 
 
@@ -5017,9 +5058,42 @@ new realchat = 1,levelexp = 4;
 new MatsArmyCar[MAX_PLAYERS];
 new VertMats[MAX_PLAYERS], ggtime;
 new tambovmats = 50000; // NOVA: Tambov OCG warehouse
+#define NWO_PRICE 20
+#define NWO_DPAY 12
+#define NWO_T 5
+#define NWO_TRUCK 5000
+#define NWO_PORTMAX 100000
+#define NWO_DLG_T 27160
+#define NWO_DLG_A 27161
+#define NWO_DLG_L 27162
+#define NWO_DLG_M 27163
+#define NWO_BOX 500
+new NWO_TName[NWO_T][16] = {"MIA police", "FSB", "Hospital", "LVPD", "Army post"};
+new NWO_TPoint[NWO_T] = {2, 3, 5, 6, 4};
+new NWO_Port = 0;
+new NWO_LootAt[MAX_PLAYERS], NWO_Truck[MAX_PLAYERS], NWO_Carry[MAX_PLAYERS];
+#define NWH_N 10
+#define NWH_PAY 60000
+new NWH_Key[NWH_N][12] = {"load", "heli", "mia", "fsb", "army2", "hospital", "lvpd", "batyrevo", "orekhov", "tambov"};
+new NWH_Title[NWH_N][32] = {"Army storage (Military Unit)", "Supply depot (helicopter)", "MIA police", "FSB", "Army post", "Hospital", "LVPD", "Batyrevo OCG", "Orekhov OCG", "Tambov OCG"};
+new Float:NWH_Pos[NWH_N][3] = {
+    {1828.75, 1783.70, 16.20},   // army base entrance +12 m
+    {480.67, 760.00, 12.93},     // supply depot - set the real port with /setwarehouse heli
+    {2579.00, -2406.25, 23.30},  // police department Yuzhny
+    {521.80, 310.60, 12.95},     // FSB / FBI building
+    {1804.75, 1783.70, 16.20},   // army base, second gate
+    {679.00, 1710.20, 26.10},    // hospital
+    {2569.00, -2416.25, 23.30},  // police (LVPD) - same station, other side
+    {1815.63, 1713.20, 16.32},   // Batyrevo OCG
+    {480.67, 727.79, 12.93},     // Orekhov OCG
+    {2416.92, -1916.08, 22.80}   // Tambov OCG
+};
+new NWH_HeliLoad[MAX_PLAYERS], NWH_Lytk = 0;
+#pragma unused NWH_Lytk
 new vertmatbi = 0;new armmatbi = 100000;new armmatsf = 50000;new lspdmatbi = 50000;new sfpdmats = 50000;new lvpdmats = 50000;new fbimats = 50000;new yakuzamats = 50000;new rmmats = 50000;new lcnmats = 50000;
 new hitss[3];
 new sportzal[2],lspic[3],medpic[6],rmpic[2],lcnpic[2],yakexit[2],buygunzakon[6],fbi[8],lspd[6],sf[5],lvpdpic[7];
+new NGOV_Old = -1, Text3D:NGOV_Lbl = Text3D:-1, NGOV_Icon = -1, NGOV_Obj[2] = {-1, -1};
 new marenter[6],bankpic[8],serdce[5],hospital[13],ballasvhod[2],rifa[2],mo[2],vagospic[2],aztecpic[2],grooveexit,swatenter,swatenter2,swatexit,swatexit2,grooveenter,gunarm[2],plen[2],zona,zonaa,sklad[2];
 //
 static VehicleID[MAX_PLAYERS];
@@ -8794,6 +8868,7 @@ public OnPlayerConnect(playerid)
     TicketMoney[playerid] = 0;
     ProposeOffer[playerid] = INVALID_PLAYER_ID;
     udar[playerid] = 0;
+    NWO_BoxOff(playerid); NWO_Truck[playerid] = 0; NWO_LootAt[playerid] = 0;
     MatsArmyCar[playerid] = 0;
     JobCarTime[playerid] = 0;
     ChosenSkin[playerid] = OldSkin[playerid];
@@ -9011,7 +9086,12 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 	if(dialogid == 32880) return NFC_Dialog(playerid, response, listitem); // NOVA faction cars
 	if(dialogid >= 32890 && dialogid <= 32896) return Ad_Dialog(playerid, dialogid, response, listitem, inputtext); // NOVA ad screen
 	if(dialogid >= 32790 && dialogid <= 32794) return NovaF2_Dialog(playerid, dialogid, response, listitem, inputtext), 1;
+	if(dialogid == 32800) return NH_Dialog(playerid, dialogid, response, listitem), 1; // NOVA HOUSES
+	if(dialogid >= 32810 && dialogid <= 32816) return NT_Dialog(playerid, dialogid, response, listitem, inputtext), 1; // NOVA tablet apps
+	if(dialogid >= 32820 && dialogid <= 32822) return NMJ_Dialog(playerid, dialogid, response, listitem), 1; // NOVA miner job
 	if(dialogid == 27151) SetPVarString(playerid, "NovaNotaryTxt", inputtext);
+	if(dialogid == 27170) return DR_PriceDialog(playerid, response, inputtext), 1; // NOVA Drom price
+	if(dialogid >= NWO_DLG_T && dialogid <= NWO_DLG_M) return NWO_Dialog(playerid, dialogid, response, listitem, inputtext), 1; // NOVA supply orders
 	if(dialogid >= 27100 && dialogid <= 27151) return NovaStyle_Dialog(playerid, dialogid, response, listitem), 1; // NOVA STYLE + NOTARY
 	if(dialogid >= D_NB_BUS && dialogid <= D_NB_INFO_T) return NB_Dialog(playerid, dialogid, response, listitem, inputtext);
 	if(dialogid >= D_NR_FINE && dialogid <= D_NR_LIC) return NR_Dialog(playerid, dialogid, response, listitem);
@@ -9036,7 +9116,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 			}
 			case 7: return pc_cmd_flip(playerid, "");
 			case 8: return pc_cmd_setspawn(playerid);
-			case 9: return Nova_ShowDaily(playerid);
+			case 9: return ND_Open(playerid);
 			case 10: return Nova_ShowTut(playerid);
 			case 11: return NP_Show(playerid);
 			case 12: return NF_ShowGarage(playerid);
@@ -15640,7 +15720,7 @@ case 3:
 
 
 
-                    SendClientMessageToAll(COLOR_GREEN,adver);
+                    NT_Push(0, adver); SendClientMessageToAll(COLOR_GREEN,adver);
                     strdel(gVipAdvert[iddd][vadSender],0,24);
                     gVipAdvert[iddd][vadPhone] = 0;
                     strdel(gVipAdvert[iddd][vadText],0,100);
@@ -15715,7 +15795,7 @@ case 3:
                 }
             }
 
-            SendClientMessageToAll(COLOR_GREEN,adver);
+            NT_Push(0, adver); SendClientMessageToAll(COLOR_GREEN,adver);
             strdel(gVipAdvert[iddd][vadSender],0,24);
             gVipAdvert[iddd][vadPhone] = 0;
             strdel(gVipAdvert[iddd][vadText],0,100);
@@ -15776,7 +15856,7 @@ case 3:
                             SendClientMessage(_playerid, COLOR_WHITE, ""SERVER"~ {FFFFFF}You edited 10/10 ads and receive {33aa33}[+1 NC]");
                         }
                     }
-                    SendClientMessageToAll(COLOR_GREEN,adver);
+                    NT_Push(0, adver); SendClientMessageToAll(COLOR_GREEN,adver);
                     strdel(gAdvert[iddd][adSender],0,24);
                     gAdvert[iddd][adPhone] = 0;
                     strdel(gAdvert[iddd][adText],0,100);
@@ -15846,7 +15926,7 @@ case 3:
             format(adver,sizeof(adver),"%s. | %s (tel. %d)",gAdvert[iddd][adText],gAdvert[iddd][adSender],gAdvert[iddd][adPhone]);
             SendClientMessageToAll(0x00FF00FF,adver);
             format(adver,sizeof(adver)," Ad checked by a Nova News employee: %s", gAdvert[iddd][adCheker]);
-            SendClientMessageToAll(COLOR_GREEN,adver);
+            NT_Push(0, adver); SendClientMessageToAll(COLOR_GREEN,adver);
             new _playerid = GetPlayerID(gAdvert[iddd][adCheker]);
             if(IsPlayerConnected(_playerid))
             {
@@ -15948,13 +16028,7 @@ case 3:
                 {
                     new house = PI[playerid][pPhousekey];
                     if(!IsPlayerInRangeOfPoint(playerid, 20.0,HouseInfo[house][hExitx],HouseInfo[house][hExity],HouseInfo[house][hExitz])) return SendClientMessage(playerid, COLOR_GRAD1,"You can only enter the garage in your own house.");
-                    SetPlayerInteriorEx(playerid, 0);
-                    SetPlayerVirtualWorldEx(playerid, house+50);
-                    SetPPos(playerid,-1026.7469,-2611.7305,18.6245);
-                    SetPlayerFacingAngle(playerid, 175.3889);
-                    TogglePlayerControllable(playerid, false);
-                    SetTimerEx("UnFreez", 2900, 0, "d", playerid);
-                    SetCameraBehindPlayer(playerid);
+                    NH_EnterGarage(playerid, house); // NOVA HOUSES: real garage
                 }
             case 2:
                 {
@@ -16568,7 +16642,7 @@ case 3:
                 {
                     SetPlayerInteriorEx(playerid,0);
                     SetPlayerVirtualWorldEx(playerid, 1);
-                    Streamer_UpdateEx(playerid, 2190.0, -1967.0, 1700.5, 1, 0, -1, 2000); // NOVA NEWS room
+                    Streamer_UpdateEx(playerid, 2188.1517, -1964.9231, 1700.5000, 1, 0, -1, 2000); // NOVA NEWS room
                     SetPPos(playerid, 2177.6000,-1967.0000,1701.0000);
                     SetPlayerFacingAngle(playerid, 270.0);
                     SetCameraBehindPlayer(playerid);
@@ -17070,7 +17144,7 @@ case 3:
                 case 1: SPD(playerid, 10098, DIALOG_STYLE_LIST, "Job application"," Mechanic (( 2 lvl ))\n Taxi driver (( 2 lvl ))\n Hotdog seller (( 3 lvl )\n Cash collector (( 3 lvl ))\n Product delivery (( 4 lvl ))\n Trainer (( 5 lvl ))", "Apply", "Exit");
                 case 2:
                     {
-                        SendMes(playerid,COLOR_GRAD1,"In the Area 51 warehouse: %d/500000 mats", armmatbi),SendMes(playerid,COLOR_GRAD1,"In the Aircraft Carrier army warehouse: %d/100000 mats", armmatsf);
+                        SendMes(playerid,COLOR_GRAD1,"Army storage: %d/100000 mats", armmatbi),SendMes(playerid,COLOR_GRAD1,"In the Aircraft Carrier army warehouse: %d/100000 mats", armmatsf);
                         SendMes(playerid,COLOR_GRAD1,"In the FSB warehouse %d/100000 mats", fbimats),SendMes(playerid,COLOR_GRAD1,"In the MIA Arzamas warehouse %d/100000 mats", lspdmatbi);
                         SendMes(playerid,COLOR_GRAD1,"In the warehouse SFPD %d/100000 mats", sfpdmats),SendMes(playerid,COLOR_GRAD1,"In the warehouse LVPD %d/100000 mats", lvpdmats);
                         SendMes(playerid,COLOR_GRAD1,"In the Yakuza mafia warehouse %d/50000 mats", yakuzamats),SendMes(playerid,COLOR_GRAD1,"In the Batyrevo Gang mafia warehouse %d/50000 mats", lcnmats);
@@ -17371,7 +17445,7 @@ case 3:
                 case 9:
                     {
                         if(IsPlayerAttachedObjectSlotUsed(objectplayerid, 4)) RemovePlayerAttachedObject(objectplayerid, 4);
-                        SetPlayerAttachedObject(objectplayerid,4, 3528, 2, 0.111052, 0.021643, -0.000846, 92.280899, 92.752510, 358.071044, 0.100000, 0.100000, 0.100000);
+                        SetPlayerAttachedObject(objectplayerid,4, 19036, 2, 0.09, 0.03, 0.0, 88.0, 75.0, 0.0); // NOVA: 3528 (dragon) is not in the Nova cache - would crash the client
                         SendMes(objectplayerid,0x6ab1ffaa,"Administrator %s gave you an object [Dragon Mask]",PI[playerid][pNames]);
                         SendMes(playerid,0x6ab1ffaa,"You gave the object to the player %s [Dragon Mask]",PI[objectplayerid][pNames]);
                         return 1;
@@ -19434,44 +19508,43 @@ case 5343:
             case 0:
                 {
                     SendClientMessage(playerid,COLOR_GREEN, "Stand on the red marker to fill the truck with materials!");
-                    SetPlayerCheckpoint(playerid,335.9255,1994.7932,17.6406,8.0);
+                    NWH_CP(playerid, 0);
                     MatsArmyCar[playerid] = 20;
                 }
             case 1:
                 {
-                    if(!IsPlayerInRangeOfPoint(playerid, 10.0,334.9307,1962.9658,17.6406)) return SendClientMessage(playerid,COLOR_GREY, "You are not at the unloading zone!");
+                    if(!NWH_Near(playerid, 0)) { NWH_CP(playerid, 0); return SendClientMessage(playerid,COLOR_GREY, "You are not at the army storage - it is marked on the map."); }
                     if(MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] <= 0) return SendClientMessage(playerid, COLOR_GREY, "There are no weapons in the materials truck!");
-                    armmatbi += MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad];
-                    MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] = 0;
+                    NWH_Drop(tmpcar, armmatbi, 100000);
                     format(stringer, sizeof(stringer), "Materials unloaded! In the truck: %d/5000", MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad]);
                     SendClientMessage(playerid, TEAM_GROVE_COLOR, stringer);
-                    SetOtherInt("FracBank[0][fGrove]", FracBank[0][fGrove]);
+                    SetOtherInt("armmatbi", armmatbi);
                 }
             case 2:
                 {
-                    SetPlayerCheckpoint(playerid,-1601.8774,309.4032,7.1875,6.0);
+                    NWH_CP(playerid, 4);
                     SendClientMessage(playerid, COLOR_WHITE, "The map marker is shown as a red marker");
                     MatsArmyCar[playerid] = 21;
                 }
             case 3:
                 {
-                    SetPlayerCheckpoint(playerid,1529.6000,-1691.2000,13.3828,6.0);
+                    NWH_CP(playerid, 2);
                     MatsArmyCar[playerid] = 31;
                 }
             case 4:
                 {
-                    SetPlayerCheckpoint(playerid,-2497.7634,-679.8572,139.3203,6.0);
+                    NWH_CP(playerid, 3);
                     MatsArmyCar[playerid] = 24;
                 }
             case 5:
                 {
-                    SetPlayerCheckpoint(playerid,-1607.2913,683.5955,-5.2422,6.0);
+                    NWH_CP(playerid, 5);
                     MatsArmyCar[playerid] = 35;
                 }
-            case 6: return SPD(playerid, 3232, DIALOG_STYLE_LIST, "Materials delivery to gangs", "- Unloading The Ballas\n- Unloading The Vagos\n- Unloading The Grove\n- Unloading The Aztek\n- Unloading The Rifa", "Select", "Cancel");
+            case 6: return SPD(playerid, 3232, DIALOG_STYLE_LIST, "Materials delivery to OCG", "- Batyrevo OCG\n- Orekhov OCG\n- Tambov OCG\n- Lytkarino OCG", "Select", "Back");
             case 7:
                 {
-                    SetPlayerCheckpoint(playerid,2292.0837,2458.9941,10.8203,6.0);
+                    NWH_CP(playerid, 6);
                     MatsArmyCar[playerid] = 150;//lvpd
                 }
             }
@@ -19484,46 +19557,14 @@ case 5343:
             {
                 if (PI[playerid][pMember] == 19 || proverkaforma[playerid] == 1)
                 {
-                    if(GetVehicleModel(GetPlayerVehicleID(playerid)) != 433) return SendClientMessage(playerid,COLOR_GREY,"You are not in a materials truck!");
-                    switch(listitem)
-                    {
-                    case 0:
-                        {
-                            SetPlayerCheckpoint(playerid,2645.9717,-2005.8618,13.3828,6.0);
-                            MatsArmyCar[playerid]= 100;
-                            return 1;
-                        }
-                    case 1:
-                        {
-                            SetPlayerCheckpoint(playerid,2795.7639,-1619.4196,10.9219,6.0);
-                            MatsArmyCar[playerid]= 101;
-                            return 1;
-                        }
-                    case 2:
-                        {
-                            SetPlayerCheckpoint(playerid,2489.2656,-1670.0692,13.3359,6.0);
-                            MatsArmyCar[playerid]= 102;
-                            return 1;
-                        }
-                    case 3:
-                        {
-                            SetPlayerCheckpoint(playerid,1715.4744,-2112.1699,13.3828,6.0);
-                            MatsArmyCar[playerid]= 103;
-                            return 1;
-                        }
-                    case 4:
-                        {
-                            SetPlayerCheckpoint(playerid,2176.5503,-1803.5483,13.3692,6.0);
-                            MatsArmyCar[playerid]= 104;
-                            return 1;
-                        }
-                    }
+                    if(!IsAMatsCar(GetPlayerVehicleID(playerid))) return SendClientMessage(playerid,COLOR_GREY,"You are not in a materials truck!");
+                    if(listitem < 0 || listitem > 3) return 1;
+                    if(listitem == 3) SetPlayerCheckpoint(playerid, 225.16, 136.0, 13.75, 8.0); else NWH_CP(playerid, 7 + listitem);
+                    MatsArmyCar[playerid] = 100 + listitem;
+                    return SendClientMessage(playerid, COLOR_WHITE, "The OCG warehouse is marked on the map.");
                 }
             }
-            else
-            {
-                return 1;
-            }
+            return 1;
         }
     case 4819:
         {
@@ -20028,7 +20069,7 @@ case 9624:
             
             case 3: 
                 ShowPlayerDialog(playerid, 9628, DIALOG_STYLE_LIST, ""SERVER"Main jobs", 
-                    "1. {FFCD00}Nova Transport Depot (Bus + Taxi)\n2. {FFFFFF}none\n3. {FFFFFF}Pizza delivery", 
+                    "1. {FFCD00}Nova Transport Depot (Bus + Taxi)\n2. {FFB21C}Job Center (Postman, Garbage, Trucker, Cash, Sorting)\n3. {FFFFFF}Pizza delivery", 
                     "Select", "Back");
             
             case 4: 
@@ -20225,7 +20266,7 @@ case 9624:
                 switch(listitem)
                 {
                 case 0: SetPlayerCheckpoint(playerid, -44.6, 467.0, 12.0, 6.0); // NOVA transport depot gate
-                case 1: SetPlayerCheckpoint(playerid, 239.9099,1726.0103,12.1002, 6.0);
+                case 1: SetPlayerCheckpoint(playerid, -26.0, 462.0, 12.3, 4.0); // NOVA job center
                 case 2: SetPlayerCheckpoint(playerid, -43.111511,919.642456,12.001962, 6.0);
                 }
                 CP[playerid] = 0;
@@ -21708,10 +21749,15 @@ case 2934: {
 //-------------------------------- End of dialog -------------------------------
 public OnPlayerDisconnect(playerid, reason)
 {
+    NWO_Free(playerid);
     VW_OnDisc(playerid); // NOVA Van War
+    FW_OnDisc(playerid); // NOVA Family War
     NovaCos_Disconnect(playerid); // NOVA STYLE
     NB_OnDisconnect(playerid); // NOVA bus/taxi
+    JC_OnDisconnect(playerid); // NOVA job center
     NF_OnDisconnect(playerid); // NOVA features
+    NH_ClearCars(playerid); // NOVA HOUSES
+    NMJ_Leave(playerid); // NOVA miner job
     NovaF2_Disconnect(playerid);
     MM_OnDisconnect(playerid);
     ESkin_Reset(playerid);
@@ -22177,10 +22223,15 @@ stock SetPlayerSpawn(playerid)
     if(PI[playerid][pJailed])
     {
         ResetWeapons(playerid);
-        SetPlayerInteriorEx(playerid, 0);
-        switch(random(2)) {
-        case 0: SetPPos(playerid,2555.5000,-2435.6000,1501.0000), SetPlayerFacingAngle(playerid, 0.0);
-        case 1: SetPPos(playerid,2560.5000,-2435.6000,1501.0000), SetPlayerFacingAngle(playerid, 0.0);
+        SetPlayerInteriorEx(playerid, 0); SetPlayerVirtualWorldEx(playerid, 0);
+        Streamer_UpdateEx(playerid, -1514.8, -2765.0, 1606.4, 0, 0, -1, 2500); // NOVA: PRIVATE prison
+        switch(random(6)) {
+        case 0: SetPPos(playerid,-1505.1966,-2733.2633,1601.0000), SetPlayerFacingAngle(playerid, 0.0);
+        case 1: SetPPos(playerid,-1505.1966,-2756.1490,1601.0000), SetPlayerFacingAngle(playerid, 0.0);
+        case 2: SetPPos(playerid,-1524.3715,-2756.1490,1601.0000), SetPlayerFacingAngle(playerid, 0.0);
+        case 3: SetPPos(playerid,-1534.8305,-2756.1490,1601.0000), SetPlayerFacingAngle(playerid, 0.0);
+        case 4: SetPPos(playerid,-1519.1420,-2761.2348,1601.0000), SetPlayerFacingAngle(playerid, 0.0);
+        case 5: SetPPos(playerid,-1513.9125,-2756.1490,1601.0000), SetPlayerFacingAngle(playerid, 0.0);
         }
         return 1;
     }
@@ -22447,6 +22498,7 @@ stock SetPlayerSpawn(playerid)
 public OnPlayerDeath(playerid, killerid, reason)
 {
     VW_OnDeath(playerid, killerid); // NOVA Van War
+    FW_OnDeath(playerid, killerid); // NOVA Family War
     NF_OnDeath(playerid); // NOVA race/duel
     NovaF2_Death(playerid);
     DisablePlayerCheckpoint(playerid);
@@ -22460,7 +22512,7 @@ public OnPlayerDeath(playerid, killerid, reason)
     {
         if (PI[killerid][pMember] != PI[playerid][pMember])
         {
-            if (PI[killerid][pMember] == MZInfo[bNapad] || PI[killerid][pMember] == MZInfo[bFrakVlad])
+            if ((PI[killerid][pMember] == MZInfo[bNapad] || PI[killerid][pMember] == MZInfo[bFrakVlad]) && BW_InZone(killerid) && BW_InZone(playerid)) // NOVA: only kills inside the zone
             {
                 if (PI[playerid][pMember] == MZInfo[bNapad] || PI[playerid][pMember] == MZInfo[bFrakVlad])
                 {
@@ -22918,6 +22970,8 @@ stock GetPosHouse(playerid, id_house)
 public OnPlayerEnterCheckpoint(playerid)
 {
     if(NovaOil_OnCP(playerid)) return 1; // NOVA oil job
+    if(JC_OnCP(playerid)) return 1; // NOVA job center
+    if(MatsArmyCar[playerid] >= 20 && NWO_Army(playerid) && (IsAMatsCar(GetPlayerVehicleID(playerid)) || MatsArmyCar[playerid] == 41 || MatsArmyCar[playerid] == 42)) return NWO_OnCP(playerid, GetPlayerVehicleID(playerid)); // NOVA supply
 	if(pablochek[playerid] == 1)
 	{
 		ShowNotification(playerid, 3, "Driving to the next checkpoint", 2, " ", " ");
@@ -23200,40 +23254,26 @@ public OnPlayerEnterCheckpoint(playerid)
     }
     else if(VertMats[playerid] == 1)
     {
-        if(vertmatbi >= 10000)//if the warehouse has 10k then
-        {
-            SendClientMessage(playerid,COLOR_GREY, "Helicopter loaded");
-            SendClientMessage(playerid, COLOR_WHITE,"Take the materials to Area 51");
-            VertMats[playerid]=2;
-            DisablePlayerCheckpoint(playerid);
-            SetPlayerCheckpoint(playerid,334.5107,1994.6956,17.6406,10); // setting checkpoint
-            return 1;
-        }
-        vertmatbi += 10000;
-        SendMes(playerid,TEAM_GROVE_COLOR, "Mats loaded successfully! Material components in the helicopter: %d/10000", vertmatbi);
-        SendClientMessage(playerid, COLOR_WHITE,"Take the materials to Area 51");
+        if(GetVehicleModel(GetPlayerVehicleID(playerid)) != 548) return SendClientMessage(playerid, COLOR_GREY, "You must be in the cargo helicopter!");
+        NWH_HeliLoad[playerid] = 10000;   // NOVA: load belongs to this pilot only (was one shared value - could be delivered twice)
+        SendMes(playerid,TEAM_GROVE_COLOR, "Helicopter loaded: %d/10000 materials. Fly them to the army storage.", NWH_HeliLoad[playerid]);
         VertMats[playerid]=2;
         DisablePlayerCheckpoint(playerid);
-        SetPlayerCheckpoint(playerid,334.5107,1994.6956,17.6406,10); // setting checkpoint
+        NWH_CP(playerid, 0, 14.0);
         return 1;
     }
     else if(VertMats[playerid] == 2)
     {
-        if(armmatbi == 100000)
-        {
-            SendClientMessage(playerid, COLOR_GREY, "Warehouse full!");
-            DisablePlayerCheckpoint(playerid);
-            return 1;
-        }
-        vertmatbi = 0;
-        armmatbi += 10000;
-        SendMes(playerid,TEAM_GROVE_COLOR,"Mats delivered successfully! Material components in the helicopter: %d/10000", vertmatbi);
-        SendMes(playerid,COLOR_WHITE,"In the Area 51 warehouse %d/100000 mats", armmatbi);
+        if(GetVehicleModel(GetPlayerVehicleID(playerid)) != 548) return SendClientMessage(playerid, COLOR_GREY, "You must be in the cargo helicopter!");
+        new mv = NWH_HeliLoad[playerid], room = 100000 - armmatbi; if(mv > room) mv = room;
+        if(mv <= 0) { DisablePlayerCheckpoint(playerid); VertMats[playerid] = 0; return SendClientMessage(playerid, COLOR_GREY, "Army storage is full!"); }
+        armmatbi += mv; NWH_HeliLoad[playerid] = 0;
+        SendMes(playerid,COLOR_WHITE,"Army storage: %d/100000 materials", armmatbi);
         DisablePlayerCheckpoint(playerid);
         MatsArmyCar[playerid] = 0;
         VertMats[playerid]=0;
-        if(armmatbi >= 100000) { armmatbi = 100000; }
         SetOtherInt("armmatbi", armmatbi);
+        NWH_Pay(playerid, "army storage");
         return 1;
     }
     else if(CP[playerid] == 0 && PicCP[playerid] == 5) return DisablePlayerCheckpoint(playerid), SendClientMessage(playerid, COLOR_WHITE, "You have arrived at the destination."), PicCP[playerid] = 0;
@@ -23284,119 +23324,9 @@ public OnPlayerEnterCheckpoint(playerid)
         CP[playerid]= 0;
         return 1;
     }
-    else if(IsAMatsCar(tmpcar) && MatsArmyCar[playerid] > 0)
+    else if(MatsArmyCar[playerid] >= 20 && (IsAMatsCar(tmpcar) || MatsArmyCar[playerid] == 41 || MatsArmyCar[playerid] == 42))
     {
-        if(MatsArmyCar[playerid] == 20)
-        {
-            if(MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] >= 5000 || armmatbi <= 1000)
-            {
-                SendClientMessage(playerid, COLOR_GREY, "The warehouse is empty or the truck is full!");
-                MatsArmyCar[playerid] = 0;
-                DisablePlayerCheckpoint(playerid);
-                return 1;
-            }
-            MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] += 5000;
-            SendMes(playerid,TEAM_GROVE_COLOR,"Materials loaded successfully! Material components: %d/5000", MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad]);
-            armmatbi -= 5000;
-            SendMes(playerid,COLOR_WHITE,"In the Area 51 warehouse: %d/100000", armmatbi);
-            SendClientMessage(playerid,COLOR_WHITE,"Type: /carm, to start delivering materials");
-            SetOtherInt("armmatbi", armmatbi);
-        }
-        else if(MatsArmyCar[playerid] == 35)
-        {
-            if(MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] == 0 || sfpdmats >= 49999)
-            {
-                SendClientMessage(playerid, COLOR_WHITE, "The SFPD warehouse is full, or the truck is empty!");
-                MatsArmyCar[playerid] = 0;
-                DisablePlayerCheckpoint(playerid);
-                return 1;
-            }
-            MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] -= 5000;//Loaded up
-            sfpdmats += 5000;// adding 5k mats to the LSPD warehouse
-            SendMes(playerid,TEAM_GROVE_COLOR,"Mats delivered successfully! Material components: %d/5000", MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad]);
-            SendMes(playerid,COLOR_WHITE,"Warehouse SFPD: %d/50000", sfpdmats);
-            CP[playerid] = 0;
-            SetOtherInt("sfpdmats", sfpdmats);
-        }
-        else if(MatsArmyCar[playerid] == 150)
-        {
-            if(MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] == 0 || lvpdmats >= 49999)
-            {
-                SendClientMessage(playerid, COLOR_WHITE, "The LVPD warehouse is full, or the truck is empty!");
-                MatsArmyCar[playerid] = 0;
-                DisablePlayerCheckpoint(playerid);
-                return 1;
-            }
-            MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] -= 5000;//Loaded up
-            lvpdmats += 5000;// adding 5k mats to the LSPD warehouse
-            SendMes(playerid,TEAM_GROVE_COLOR,"Mats delivered successfully! Material components: %d/5000", MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad]);
-            SendMes(playerid,COLOR_WHITE,"Warehouse LVPD: %d/50000", lvpdmats);
-            SetOtherInt("lvpdmats", lvpdmats);
-        }
-        else if(MatsArmyCar[playerid] == 31)
-        {
-            if(MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] == 0 || lspdmatbi >= 49999)
-            {
-                SendClientMessage(playerid, COLOR_WHITE, "The MIA Arzamas warehouse is full, or the truck is empty!");
-                MatsArmyCar[playerid] = 0;
-                DisablePlayerCheckpoint(playerid);
-                return 1;
-            }
-            MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] -= 5000;//Loaded up
-            lspdmatbi += 5000;// adding 5k mats to the LSPD warehouse
-            SendMes(playerid,TEAM_GROVE_COLOR,"Mats delivered successfully! Material components: %d/5000", MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad]);
-            SendMes(playerid,COLOR_WHITE,"MIA Arzamas warehouse: %d/50000", lspdmatbi);
-            SetOtherInt("lspdmatbi", lspdmatbi);
-        }
-        else if(MatsArmyCar[playerid] == 24)
-        {
-            if(MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] == 0 || fbimats >= 49999)
-            {
-                SendClientMessage(playerid, COLOR_WHITE, "The FSB warehouse is full or the truck is empty!");
-                MatsArmyCar[playerid] = 0;
-                DisablePlayerCheckpoint(playerid);
-                return 1;
-            }
-            MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] -= 5000;//Loaded up
-            fbimats += 5000;// adding 5k mats to the LSPD warehouse
-            SendMes(playerid,TEAM_GROVE_COLOR,"Mats delivered successfully! Material components: %d/5000", MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad]);
-            SendMes(playerid,COLOR_WHITE,"FSB warehouse: %d/50000", fbimats);
-            SetOtherInt("fbimats", fbimats);
-        }
-        else if(MatsArmyCar[playerid] == 21)
-        {
-            if(MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] == 0 || armmatsf >= 49999)
-            {
-                SendClientMessage(playerid, COLOR_GRAD1, "SF Army warehouse is full, or the truck is empty!");
-                MatsArmyCar[playerid] = 0;
-                DisablePlayerCheckpoint(playerid);
-                return 1;
-            }
-            MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] -= 5000;
-            armmatsf += 5000;
-            SendMes(playerid,TEAM_GROVE_COLOR,"Weapons delivered successfully! Weapons: %d/5000", MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad]);
-            SendMes(playerid,COLOR_WHITE,"Army warehouse SF: %d/50000", armmatsf);
-            SetOtherInt("armmatsf", armmatsf);
-        }
-        else if(MatsArmyCar[playerid] == 35)
-        {
-            if(MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] == 0 || sfpdmats >= 49999)
-            {
-                SendClientMessage(playerid, COLOR_WHITE, "The SFPD warehouse is full, or the truck is empty!");
-                MatsArmyCar[playerid] = 0;
-                DisablePlayerCheckpoint(playerid);
-                return 1;
-            }
-            MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad] -= 5000;//Loaded up
-            sfpdmats += 5000;// adding 5k mats to the LSPD warehouse
-            SendMes(playerid,TEAM_GROVE_COLOR,"Mats delivered successfully! Material components: %d/5000", MatHaul[GetVehicleData(tmpcar, V_ACTION_ID)][mLoad]);
-            SendMes(playerid,COLOR_WHITE,"Warehouse SFPD: %d/50000", sfpdmats);
-            CP[playerid] = 0;
-            SetOtherInt("sfpdmats", sfpdmats);
-        }
-        MatsArmyCar[playerid] = 0;
-        DisablePlayerCheckpoint(playerid);
-        return 1;
+        return NWO_OnCP(playerid, tmpcar);
     }
     else if(CP[playerid] == 123)
     {
@@ -23772,6 +23702,8 @@ CMD:addseatdown(playerid)
 public OnPlayerPickUpPickup(playerid, pickupid) //
 {
     if(NovaNotary_Pickup(playerid, pickupid)) return 1; // NOVA notary
+    if(NAO_Pickup(playerid, pickupid)) return 1; // NOVA army office
+    if(NMJ_Pickup(playerid, pickupid)) return 1; // NOVA miner job
     if(NY_OnPickup(playerid, pickupid)) return 1; // NOVA Winter Fest
     if(NF_OnPickup(playerid, pickupid)) return 1; // NOVA fishing pier
     if(NovaOil_OnPickup(playerid, pickupid)) return 1; // NOVA oil job
@@ -23790,7 +23722,7 @@ public OnPlayerPickUpPickup(playerid, pickupid) //
     {
         SetPlayerInteriorEx(playerid, 0);
         SetPlayerVirtualWorldEx(playerid, 8);
-        Streamer_UpdateEx(playerid, 2420.0, -1900.0, 1500.5, 8, 0, -1, 2000); // NOVA: load the Tambov room first
+        Streamer_UpdateEx(playerid, 2420.0000, -1900.0850, 1500.5000, 8, 0, -1, 2000); // NOVA: load the Tambov room first
         SetPPos(playerid, 2420.0000, -1906.2000, 1501.0000);
         SetPlayerFacingAngle(playerid, 0.0);
         SetCameraBehindPlayer(playerid);
@@ -23811,8 +23743,8 @@ public OnPlayerPickUpPickup(playerid, pickupid) //
         new bool:b = (pickupid == NovaBatyrevoIn);
         SetPlayerInteriorEx(playerid, 1);
         SetPlayerVirtualWorldEx(playerid, 1);
-        if(b) { Streamer_UpdateEx(playerid, 1815.0, 1698.0, 1500.5, 1, 1); SetPPos(playerid, 1815.0000, 1691.8000, 1501.0000); }
-        else  { Streamer_UpdateEx(playerid, 225.0, 121.0, 1500.5, 1, 1);   SetPPos(playerid, 225.0000, 114.8000, 1501.0000); }
+        if(b) { Streamer_UpdateEx(playerid, 1815.0000, 1697.5220, 1500.4917, 1, 1); SetPPos(playerid, 1815.0000, 1691.8000, 1501.0000); }
+        else  { Streamer_UpdateEx(playerid, 225.0000, 119.2752, 1500.5000, 1, 1);   SetPPos(playerid, 225.0000, 114.8000, 1501.0000); }
         SetPlayerFacingAngle(playerid, 0.0);
         SetCameraBehindPlayer(playerid);
         TogglePlayerControllable(playerid, 0);
@@ -23839,7 +23771,7 @@ public OnPlayerPickUpPickup(playerid, pickupid) //
     {
         SetPlayerInteriorEx(playerid, 0);
         SetPlayerVirtualWorldEx(playerid, 1);
-        Streamer_UpdateEx(playerid, 2575.0, -2416.0, 1500.5, 1, 0); // NOVA PD: load the station room first
+        Streamer_UpdateEx(playerid, 2574.6005, -2422.0885, 1500.5000, 1, 0); // NOVA PD: load the station room first
         SetPPos(playerid, 2583.0000, -2407.0000, 1501.0000); SetPlayerFacingAngle(playerid, 180.0);
         SetPlayerFacingAngle(playerid, 0.0);
         TogglePlayerControllable(playerid,0);
@@ -24084,7 +24016,7 @@ public OnPlayerPickUpPickup(playerid, pickupid) //
     {
         SetPlayerInteriorEx(playerid, 0);
         SetPlayerVirtualWorldEx(playerid, 1);
-        Streamer_UpdateEx(playerid, 1816.0, 1800.0, 1700.5, 1, 0, -1, 2000); // NOVA army base
+        Streamer_UpdateEx(playerid, 1816.0000, 1800.4066, 1700.5000, 1, 0, -1, 2000); // NOVA army base
         SetPPos(playerid, 1816.0000,1790.6000,1701.0000);
         SetPlayerFacingAngle(playerid, 0.0);
         TogglePlayerControllable(playerid, 0);
@@ -24103,8 +24035,8 @@ public OnPlayerPickUpPickup(playerid, pickupid) //
     }
     else if(pickupid == enterpickup[0])
     {
-        SetPPos(playerid, -15.2706,978.3472,1301.0073);
-        SetPlayerFacingAngle(playerid, 268.6517);
+        SetPPos(playerid, 2023.9000,2000.4000,1485.0000); // NOVA: PRIVATE casino
+        SetPlayerFacingAngle(playerid, 90.0);
         SetPlayerInteriorEx(playerid, 0);
         SetCameraBehindPlayer(playerid);
         SetPlayerVirtualWorldEx(playerid, 1);
@@ -24263,7 +24195,7 @@ public OnPlayerPickUpPickup(playerid, pickupid) //
         if(GetPVarInt(playerid,"MdEnter") > gettime()) return SendClientMessage(playerid, -1, "You were kicked out of the hospital, wait for your time.");
         SetPlayerVirtualWorldEx(playerid, 1);
         SetPlayerInteriorEx(playerid, 1);
-        Streamer_UpdateEx(playerid, 1165.7, -1344.8, 4000.6, 1, 1, -1, 2000); // NOVA hospital room
+        Streamer_UpdateEx(playerid, 1166.7520, -1343.7596, 4000.5996, 1, 1, -1, 2000); // NOVA hospital room
         SetPPos(playerid,1174.9686,-1330.9508,4001.1001);
         SetPlayerFacingAngle(playerid, 90.9487);
         TogglePlayerControllable(playerid, false);
@@ -24291,8 +24223,8 @@ public OnPlayerPickUpPickup(playerid, pickupid) //
         if(PI[playerid][pMember] != 10) return SendClientMessage(playerid, -1, "You don't have keys");
         SetPlayerVirtualWorldEx(playerid, 1);
         SetPlayerInteriorEx(playerid, 1);
-        Streamer_UpdateEx(playerid, 1165.7, -1344.8, 4000.6, 1, 1, -1, 2000);
-        SetPPos(playerid,1164.9604,-1324.6031,4001.1001);
+        Streamer_UpdateEx(playerid, 1166.7520, -1343.7596, 4000.5996, 1, 1, -1, 2000);
+        SetPPos(playerid,1164.0131,-1324.5464,4001.1001);
         SetPlayerFacingAngle(playerid, 181.2934);
         TogglePlayerControllable(playerid, false);
         SetTimerEx("UnFreez", 2900, 0, "d", playerid);
@@ -24301,7 +24233,7 @@ public OnPlayerPickUpPickup(playerid, pickupid) //
         if(PI[playerid][pMember] != 10) return SendClientMessage(playerid, -1, "You are not a doctor!");
         SetPlayerVirtualWorldEx(playerid, 1);
         SetPlayerInteriorEx(playerid, 1);
-        SetPPos(playerid,1160.2570,-1330.8467,4001.1001);
+        SetPPos(playerid,1161.2742,-1330.9508,4001.1001);
         SetPlayerFacingAngle(playerid, 91.5329);
         TogglePlayerControllable(playerid, false);
         SetTimerEx("UnFreez", 2900, 0, "d", playerid);
@@ -24310,7 +24242,7 @@ public OnPlayerPickUpPickup(playerid, pickupid) //
         if(PI[playerid][pMember] != 10) return SendClientMessage(playerid, -1, "You are not a doctor!");
         SetPlayerVirtualWorldEx(playerid, 1);
         SetPlayerInteriorEx(playerid, 1);
-        SetPPos(playerid,1164.3702,-1328.9469,4001.1001);
+        SetPPos(playerid,1164.0131,-1328.8160,4001.1001);
         SetPlayerFacingAngle(playerid, 359.6103);
         TogglePlayerControllable(playerid, false);
         SetTimerEx("UnFreez", 2900, 0, "d", playerid);
@@ -24507,7 +24439,7 @@ public OnPlayerPickUpPickup(playerid, pickupid) //
     {
 
         SetPlayerInteriorEx(playerid,0);
-        Streamer_UpdateEx(playerid, 2575.0, -2416.0, 1500.5, 0, 0); // NOVA PD: load the station room first
+        Streamer_UpdateEx(playerid, 2574.6005, -2422.0885, 1500.5000, 0, 0); // NOVA PD: load the station room first
         SetPPos(playerid,2583.0000,-2407.0000,1501.0000); SetPlayerFacingAngle(playerid, 180.0);
         SetPlayerFacingAngle(playerid, 0.0);
         SetCameraBehindPlayer(playerid);
@@ -24854,7 +24786,7 @@ public OnPlayerPickUpPickup(playerid, pickupid) //
         if(GetPVarInt(playerid,"MerEnter") > gettime()) return SendClientMessage(playerid, -1, "You were kicked out of City Hall, wait for your time.");
         SetPlayerInteriorEx(playerid,0);
         SetPlayerVirtualWorldEx(playerid, 1);
-        Streamer_UpdateEx(playerid, -78.0, 840.0, 1700.5, 1, 0, -1, 2000); // NOVA Government room
+        Streamer_UpdateEx(playerid, -78.0000, 836.5769, 1700.8701, 1, 0, -1, 2000); // NOVA Government room
         SetPPos(playerid,-78.0000,832.4000,1701.0000);
         SetPlayerFacingAngle(playerid, 0.0);
         SetCameraBehindPlayer(playerid);
@@ -25826,6 +25758,7 @@ public OnPlayerStateChange(playerid, newstate, oldstate)
 {
     NB_OnStateChange(playerid, newstate, oldstate); // NOVA bus/taxi
     if(newstate == PLAYER_STATE_DRIVER && NovaFactionCars_Check(playerid)) return 1; // NOVA faction cars
+    if(newstate == PLAYER_STATE_DRIVER && IsAMatsCar(GetPlayerVehicleID(playerid)) && NWO_Army(playerid)) { NWO_BoxOff(playerid); NWO_ArmyMenu(playerid); } // NOVA supply truck menu
 	if(     newstate == PLAYER_STATE_DRIVER &&
                 GetVehicleModel(GetPlayerVehicleID(playerid)) == 574 &&
                 !GetPVarInt(playerid, "sweeper_work")   )
@@ -27084,6 +27017,7 @@ publics: LoadHouses()
             HouseInfo[he][hOwned] = cache_get_field_content_int(he, "hOwned");
             HouseInfo[he][hTakings] = cache_get_field_content_int(he, "hTakings");
             HouseInfo[he][hKlass] = cache_get_field_content_int(he, "hKlass");
+            NH_Apply(he); // NOVA HOUSES: new interiors
 
             //Car
             HouseInfo[he][hCarx] = cache_get_field_content_float(he, "hCarx");
@@ -27125,6 +27059,22 @@ publics: LoadHouses()
         CreateDynamic3DTextLabel("Exit from basement\nKey "SERVER"'ALT'", -1, -1579.0845,467.1120,43.3883,9.0);
 
         printf("Houses loaded successfully: %d pcs.", TOTALHOUSE);
+        NH_Init(); // NOVA HOUSES
+        NHL_Houses(); // NOVA HILLS villas
+        NH_PrivateCasino(); // NOVA: PRIVATE casino interior
+        NAO_Init(); // NOVA army office (PRIVATE voenkom)
+        NWH_Init(); // NOVA warehouse delivery points
+        NGOV_Init(); // NOVA PRIVATE government buildings
+        NMJ_Init(); // NOVA miner job
+        CreateDynamicObject(3997, -1500.0000, -2800.0000, 1600.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVA PRIVATE prison
+        CreateDynamicObject(3998, -1500.0000, -2800.0000, 1600.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVA PRIVATE prison
+        CreateDynamicObject(3999, -1500.0000, -2800.0000, 1600.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVA PRIVATE prison
+        CreateDynamicObject(4000, -1500.0000, -2800.0000, 1600.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVA PRIVATE prison
+        CreateDynamicObject(4001, -1500.0000, -2800.0000, 1600.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVA PRIVATE prison
+        CreateDynamicObject(4002, -1500.0000, -2800.0000, 1600.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVA PRIVATE prison
+        CreateDynamicObject(4003, -1500.0000, -2800.0000, 1600.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVA PRIVATE prison
+        CreateDynamicObject(4004, -1500.0000, -2800.0000, 1600.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVA PRIVATE prison
+        CreateDynamicObject(4005, -1500.0000, -2800.0000, 1600.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVA PRIVATE prison
     }
     else printf("Houses not loaded");
 
@@ -27134,7 +27084,7 @@ publics: LoadHouses()
     }
     AreaBase = CreateDynamicSphere(492.6442,-153.7014,611.1124,50.0);
     door_fbi_area = CreateDynamicSphere(584.0284,1270.3948,1080.3250,4.0);
-    jail_area[0] = CreateDynamicSphere(5512.0732,1249.1172,23.1886, 50.0); // demorgan
+    jail_area[0] = CreateDynamicSphere(-1514.7840,-2765.0490,1606.3895, 53.1); // NOVA: PRIVATE prison (was demorgan)
     jail_area[1] = CreateDynamicSphere(264.1425,77.4712,1001.0391, 40.0); // xz
     jail_area[2] = CreateDynamicSphere(219.5400,109.9767,999.0156, 40.0); // xz
     jail_area[3] = CreateDynamicSphere(198.3642,161.8103,1003.0300, 40.0); // xz
@@ -27455,9 +27405,9 @@ public OnGameModeInit()
     CreateDynamic3DTextLabel("{D66BFF}TAMBOV OCG\n{FFFFFF}Enter base", 0xD66BFFFF,
         2416.9199, -1926.0798, 22.8009, 10.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 0, 0, 0);
     // FLASH: Tambov base = OCG room, virtual world 8
-    TambovExitPickup = CreatePickup(1272, 23, 2420.0000, -1907.3000, 1501.0000, 8);
+    TambovExitPickup = CreatePickup(1272, 23, 2420.0000, -1907.0736, 1501.0000, 8);
     CreateDynamic3DTextLabel("{D66BFF}TAMBOV OCG\n{FFFFFF}Exit base", 0xD66BFFFF,
-        2420.0000, -1907.3000, 1501.8000, 8.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 0, 8, 0);
+        2420.0000, -1907.0736, 1501.8000, 8.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 0, 8, 0);
     // FLASH: Yuzhny police department entrance (inside = MIA police room, virtual world 1)
     NovaPD_CreateObjects(); // NOVA PD: new station building + station room
     NovaFactionCars(); // NOVA: faction cars at every faction building
@@ -28655,8 +28605,8 @@ public OnGameModeInit()
     realtorFreePickup = CreatePickup(1273,1,1494.6450,1309.0562,1093.2839, -1);
     RealtorPickupExit = CreatePickup(19132,1,1494.4130,1303.5784,1093.2891, -1); // Exit from realtors
     //=== City Hall
-    numberpick = CreatePickup(1239, 23, 2589.1000, -2413.3000, 1501.0000, -1); // NOVA PD: vehicle plates desk
-    CreateDynamic3DTextLabel(""SERVER"{FFFFFF}Getting plates\nfor personal vehicle", 0xFFFFFFFF, 2589.1000, -2413.3000, 1501.0000 + 0.5, 10.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 1, -1, -1);
+    numberpick = CreatePickup(1239, 23, 2588.9997, -2410.7721, 1501.0000, -1); // NOVA PD: vehicle plates desk
+    CreateDynamic3DTextLabel(""SERVER"{FFFFFF}Getting plates\nfor personal vehicle", 0xFFFFFFFF, 2588.9997, -2410.7721, 1501.0000 + 0.5, 10.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 1, -1, -1);
 	
 
     createfam = CreatePickup(1314, 23, -2146.3137,-2999.5642,-68.6376, -1);
@@ -28704,14 +28654,14 @@ public OnGameModeInit()
     // sportzal[0] = CreatePickup(19132,23,2229.7566,-1721.5988,13.5646);//LS gym
     // sportzal[1] = CreatePickup(19132,23,772.4290,-5.0806,1000.7289);//gym
     lspic[0] = CreatePickup(19132,23,2168.5000,-1966.0000,18.8500); // NOVA NEWS entrance
-    lspic[1] = CreatePickup(19132,23,2176.2000,-1967.0000,1701.0000,-1); // NOVA NEWS exit
+    lspic[1] = CreatePickup(19132,23,2175.8414,-1967.0000,1701.0000,-1); // NOVA NEWS exit
     lspic[2] = CreatePickup(19132,23,1648.9468,-1641.9387,83.7813); // LSN roof
     medpic[0] = CreatePickup(19132,23,679.0000,1700.2000,25.5000);// NOVA hospital entrance
-    medpic[1] = CreatePickup(19132,23,1176.5469,-1330.9290,4001.1001, 1); // Medics LS Exit
-    medpic[2] = CreatePickup(19132,23,1165.1573,-1322.6088,4001.1001, 1); // Medics LS roof
+    medpic[1] = CreatePickup(19132,23,1174.9686,-1330.9508,4001.1001, 1); // Medics LS Exit
+    medpic[2] = CreatePickup(19132,23,1164.0131,-1324.5464,4001.1001, 1); // Medics LS roof
     medpic[3] = CreatePickup(19132,23,658.2000,1705.6000,25.5000); // NOVA hospital staff entrance
-    medpic[4] = CreatePickup(19132,23,1163.2020,-1330.9395,4001.1001, 1);
-    medpic[5] = CreatePickup(19132,23,1162.3298,-1330.9325,4001.1001, 1);
+    medpic[4] = CreatePickup(19132,23,1164.0131,-1330.9508,4001.1001, 1);
+    medpic[5] = CreatePickup(19132,23,1161.2742,-1330.9508,4001.1001, 1);
     // SPAWN
     P_VOKZALLS[0] = CreatePickup(19132, 1,1730.0175,-1874.9624,13.7828, 0);
     P_VOKZALLS[1] = CreatePickup(19132, 1,1893.7062,-2093.4875,1000.9810, 1);
@@ -28723,19 +28673,19 @@ public OnGameModeInit()
     //paintvnutrpic1 = CreatePickup(19132,23,299.9672,-141.9943,1004.0625);// Enter
     //paintulicpic = CreatePickup(19132,23,2495.4136,2781.5190,10.8203);// Exit
     //paintulicpic1 = CreatePickup(19132,23,2503.4006,2778.9316,10.8203);// Enter
-    hospital[0] = CreatePickup(1240,23,1168.3625,-1365.2372,4001.1001, 1); // Heart in hospital
-    hospital[1] = CreatePickup(1240,23,1171.5605,-1365.4576,4001.1001, 1); // Heart in hospital
-    hospital[2] = CreatePickup(1240,23,1156.4827,-1357.8650,4001.1001, 1); // Heart in hospital
-    hospital[3] = CreatePickup(1240,23,1156.5234,-1350.9738,4001.1001, 1); // Heart in hospital
-    hospital[4] = CreatePickup(1240,23,1173.8329,-1351.1759,4001.1001, 1); // Heart in hospital
-    hospital[5] = CreatePickup(1240,23,1173.8367,-1357.9335,4001.1001, 1); // Heart in hospital
-    hospital[6] = CreatePickup(1240,23,1156.5062,-1348.0830,4001.1001, 1); // Heart in hospital
-    hospital[7] = CreatePickup(1240,23,1156.4901,-1341.1954,4001.1001, 1); // Heart in hospital
-    hospital[8] = CreatePickup(1240,23,1173.8180,-1348.2413,4001.1001, 1); // Heart in hospital
-    hospital[9] = CreatePickup(1240,23,1173.8123,-1341.4419,4001.1001, 1); // Heart in hospital
-    hospital[10] = CreatePickup(1240,23,1161.6763,-1365.5442,4001.1001, 1); // Heart in hospital
-    hospital[11] = CreatePickup(1240,23,1158.8669,-1365.3230,4001.1001, 1); // Heart in hospital
-    hospital[12] = CreatePickup(1559,23,1175.5060,-1356.2592,4001.1001, 1); // Heart in hospital
+    hospital[0] = CreatePickup(1240,23,1164.0131,-1365.1077,4001.0999, 1); // Heart in hospital
+    hospital[1] = CreatePickup(1240,23,1174.9686,-1369.3773,4001.1018, 1); // Heart in hospital
+    hospital[2] = CreatePickup(1240,23,1155.7964,-1358.7033,4001.1001, 1); // Heart in hospital
+    hospital[3] = CreatePickup(1240,23,1161.2742,-1354.4337,4001.0999, 1); // Heart in hospital
+    hospital[4] = CreatePickup(1240,23,1174.9686,-1352.2989,4001.1001, 1); // Heart in hospital
+    hospital[5] = CreatePickup(1240,23,1172.2297,-1356.5685,4001.1001, 1); // Heart in hospital
+    hospital[6] = CreatePickup(1240,23,1164.0131,-1348.0293,4001.0996, 1); // Heart in hospital
+    hospital[7] = CreatePickup(1240,23,1161.2742,-1335.2204,4001.1001, 1); // Heart in hospital
+    hospital[8] = CreatePickup(1240,23,1174.9686,-1352.2989,4001.1001, 1); // Heart in hospital
+    hospital[9] = CreatePickup(1240,23,1174.9686,-1341.6248,4001.1001, 1); // Heart in hospital
+    hospital[10] = CreatePickup(1240,23,1161.2742,-1365.1077,4001.1000, 1); // Heart in hospital
+    hospital[11] = CreatePickup(1240,23,1158.5353,-1365.1077,4001.1001, 1); // Heart in hospital
+    hospital[12] = CreatePickup(1559,23,1174.9686,-1354.4337,4001.1001, 1); // Heart in hospital
     serdce[0] = CreatePickup(1240,23,-778.0333,1544.8420,1139.2369);//heart in ash
     serdce[1] = CreatePickup(1240,23,1467.1392,-1805.4489,2995.6321, 1);//heart in city hall
     serdce[2] = CreatePickup(1240,23,2131.47,-2283.91,20.67);//heart at loaders
@@ -28752,18 +28702,18 @@ public OnGameModeInit()
 
     //tserkov[0] = CreatePickup(19132, 23, 1879.8152,1170.2408,30.0091);
     //tserkov[1] = CreatePickup(19132, 23, 2500.4209,2500.2651,1500.9972);
-    razdevalka[0] = CreatePickup(1275, 23, 2597.6000,-2404.4000,1501.0000,-1); // MIA Arzamas
+    razdevalka[0] = CreatePickup(1275, 23, 2596.1992,-2408.8861,1501.0000,-1); // MIA Arzamas
     razdevalka[1] = CreatePickup(1275, 23, -2658.6704,-1826.4879,4.1045,-1);
     razdevalka[2] = CreatePickup(1275, 23, 212.3952,182.1377,1003.0313,122);
     razdevalka[3] = CreatePickup(1275, 23, 713.8503,-1296.0908,1102.0000,3);
     razdevalka[4] = CreatePickup(1275, 23, -1824.4492,-1988.2369,-0.5234,-1);
     razdevalka[5] = CreatePickup(1275, 23, 952.4358,8.1807,1380.9962);
     razdevalka[6] = CreatePickup(1275, 23, 548.0000,293.6000,1701.0000, -1); // NOVA FBI locker
-    razdevalka[7] = CreatePickup(1275, 23, 1159.0010,-1324.1589,4001.1001, 1); // MCHS
+    razdevalka[7] = CreatePickup(1275, 23, 1161.2742,-1324.5464,4001.1001, 1); // MCHS
     razdevalka[8] = CreatePickup(1275, 23, 229.3250,168.6987,1003.0234);
     razdevalka[9] = CreatePickup(1275, 23, -795.2935,1553.9207,1139.2369);
     razdevalka[10] = CreatePickup(1275, 23, -812.0899,-675.9764,4004.5850);
-    barkazino[0] = CreatePickup(1239,23,16.0059,1000.0524,1300.5625,-1); // Casino bar
+    barkazino[0] = CreatePickup(1239,23,2017.4000,2003.4000,1484.6000,-1); // Casino bar
     // barkazino[1] = CreatePickup(1239,23,2199.6467,1603.8728,1005.0625,VW_CALIGULAS); // Casino bar
     // RACE
     /*
@@ -28845,12 +28795,12 @@ public OnGameModeInit()
     buygunzakon[5] = CreatePickup(353,23,-1810.3722,-1975.3984,-0.5234,-1); //THE DAMN ARMY
 
     buygunzakon[0] = CreatePickup(353,23,1281.6494,-216.2950,1201.9819,-1); //gun FSB
-    buygunzakon[1] = CreatePickup(353,23,2602.6000,-2404.4000,1501.0000,-1); //gun Police
+    buygunzakon[1] = CreatePickup(353,23,2596.1992,-2408.8861,1501.0000,-1); //gun Police
     //buygunzakon[2] = CreatePickup(353,23,311.9774,-165.2273,999.6010,1); //gun Police
     //buygunzakon[3] = CreatePickup(353,23,302.5668,-127.6718,1004.0625,15); //gun Police
     //buygunzakon[4] = CreatePickup(353,23,290.3902,-107.9638,1001.5156,0); //gun swat
     lspd[0] = CreatePickup(19132,23,150.8344,1263.2776,13.2951,-1);//Lspd entrance
-    lspd[1] = CreatePickup(19132,23,2583.0000,-2405.3000,1501.0000,-1);//Lspd exit (NOVA PD)
+    lspd[1] = CreatePickup(19132,23,2583.0000,-2405.1139,1501.0000,-1);//Lspd exit (NOVA PD)
     //lspd[4] = CreatePickup(19132,23,316.6778,-170.0422,999.5938,5);//Lspd exit from ammo
     //lspd[2] = CreatePickup(19132,23,1524.486938,-1677.990844,6.218750);//Lspd Enter
     //lspd[5] = CreatePickup(19132,23,1568.6144,-1689.9901,6.2188);//Lspd Entrance from garage
@@ -28884,7 +28834,7 @@ public OnGameModeInit()
     //
     marenter[0] = CreatePickup(19132,23,-73.7000,855.6000,12.0500, -1);// City Hall//entrance to city hall
     marenter[1] = CreatePickup(19132,23,1489.4110,-1810.3328,2995.6211, 1);// City Hall//entrance to city hall
-    marenter[3] = CreatePickup(19132,23,-78.0000,831.1000,1701.0000, -1);// NOVA: exit from Government
+    marenter[3] = CreatePickup(19132,23,-78.0000,832.4000,1701.0000, -1);// NOVA: exit from Government
     marenter[4] = CreatePickup(19132,23,1437.931,-1786.454,33.43);// from city hall roof
     marenter[5] = CreatePickup(19132,23,1497.3665,-1797.9243,2995.6240, 1);// to city hall roof
 
@@ -28918,7 +28868,7 @@ public OnGameModeInit()
     CreateDynamic3DTextLabel("To exit the garage press 'ALT'", -1, -1026.7469,-2611.7305,18.6245+0.8,9.0);
     CreateDynamic3DTextLabel("To leave the garage\nHonk 'H'\nOr type /exitgarage\n(ONLY IN A VEHICLE)", COLOR_BLUE, 995.9982,999.8981,1501.0314+0.8,9.0);
     enterpickup[0] = CreatePickup(19132,1,-111.6859,986.7856,12.7537, 0); // Entrance to 4 dragons
-    exitpickup[0] = CreatePickup(19132,1,-18.2004,978.4162,1301.0000, -1); // Exit from 4 dragons
+    exitpickup[0] = CreatePickup(19132,1,2026.0000,2000.4000,1484.4000, -1); // Exit from 4 dragons
     //enterpickup[1] = CreatePickup(19132,1,2196.9653,1677.1760,12.3672, 0); // Entrance to caligula
     //exitpickup[1] = CreatePickup(19132,1,2233.9465,1714.6853,1012.3828, VW_CALIGULAS); // Exit from caligula
     dresspickup[0] = CreatePickup(1275,2,1963.3717,1062.4791,994.4688, VW_DRAGONS); // 4 dragons locker room
@@ -28926,7 +28876,7 @@ public OnGameModeInit()
     army[0] = CreatePickup(19132,23,-1372.8932,498.9633,11.1953); // SF Army
     army[1] = CreatePickup(19132,23,690.8471,-1332.6432,1102.0000,3); // SF Army
     army[2] = CreatePickup(19132,23,1816.7490,1783.7092,15.6181); // LV Army
-    army[3] = CreatePickup(19132,23,1816.0000,1789.2000,1701.0000,-1); // NOVA army base exit
+    army[3] = CreatePickup(19132,23,1816.0000,1789.5104,1701.0000,-1); // NOVA army base exit
     //----------------------------------------------------------------------[ Russian ]----------------------------------------
     plen[0] = CreatePickup(19132,23,305.6964,-159.2085,999.5938);//arrow1
     plen[1] = CreatePickup(19132,23,306.4392,-159.2731,999.5938);//arrow2
@@ -28967,30 +28917,30 @@ public OnGameModeInit()
     actormed = CreateActorEx("", "", 137,1215.5027,-1819.4977,13.5974,160.0362, 0);//sit down 1
     ApplyActorAnimation(actormed, "BEACH", "Lay_Bac_loop", 4.1, 1, 0, 0, 0, 0);
     // Sick person
-    actormed = CreateActorEx("", "", 1, 1169.7849,-1323.4867,4001.1001,180.4050, 1);//sit down 1
+    actormed = CreateActorEx("", "", 1, 1169.4908,-1324.5464,4001.1001,180.4050, 1);//sit down 1
     ApplyActorAnimation(actormed, "MISC", "seat_LR", 4.1, 1, 0, 0, 0, 0);
 
-    actormed = CreateActorEx("", "", 23, 1173.3502,-1323.4850,4001.1001,177.3994, 1);//sit down 1
+    actormed = CreateActorEx("", "", 23, 1172.2297,-1324.5464,4001.1001,177.3994, 1);//sit down 1
     ApplyActorAnimation(actormed, "MISC", "seat_LR", 4.1, 1, 0, 0, 0, 0);
 
-    actormed = CreateActorEx("", "", 23, 1173.3502,-1323.4850,4001.1001,177.3994, 1);//sit down 1
+    actormed = CreateActorEx("", "", 23, 1172.2297,-1324.5464,4001.1001,177.3994, 1);//sit down 1
     ApplyActorAnimation(actormed, "MISC", "seat_LR", 4.1, 1, 0, 0, 0, 0);
 
-    actormed = CreateActorEx("", "", 23, 1162.3319,-1353.0922,4001.1001,267.0259, 1);//sit down 1
+    actormed = CreateActorEx("", "", 23, 1161.2742,-1354.4337,4001.0999,267.0259, 1);//sit down 1
     ApplyActorAnimation(actormed, "MISC", "seat_LR", 4.1, 1, 0, 0, 0, 0);
 
-    actormed = CreateActorEx("", "", 14, 1169.1947,-1338.4258,4001.1001,7.3623, 1);//sit down 1
+    actormed = CreateActorEx("", "", 14, 1169.4908,-1339.4900,4001.1001,7.3623, 1);//sit down 1
     ApplyActorAnimation(actormed, "MISC", "seat_LR", 4.1, 1, 0, 0, 0, 0);
     //
-    actormed = CreateActorEx("", "", 119, 1165.1897,-1365.5345,4001.7800,3.5189, 1);//lie down 4
+    actormed = CreateActorEx("", "", 119, 1164.0131,-1365.1077,4001.7798,3.5189, 1);//lie down 4
     ApplyActorAnimation(actormed, "BEACH", "Sitnwait_Loop_W", 4.1, 1, 0, 0, 0, 0);
 
-    actormed = CreateActorEx("", "", 190, 1173.0675,-1351.3505,4001.7214,94.2413, 1);//sleep on side
+    actormed = CreateActorEx("", "", 190, 1172.2297,-1352.2989,4001.7214,94.2413, 1);//sleep on side
     ApplyActorAnimation(actormed, "CRACK", "Crckidle2", 4.1, 1, 0, 0, 0, 0);
 
-    actormed = CreateActorEx("", "", 308, 1172.4269,-1337.2716,4001.1001,299.9760, 1);//doctor who talks too much
+    actormed = CreateActorEx("", "", 308, 1172.2297,-1337.3552,4001.1001,299.9760, 1);//doctor who talks too much
 
-    actormed = CreateActorEx("", "", 274, 1173.3552,-1336.4513,4001.1001,127.2870, 1);//doctor who talks too much
+    actormed = CreateActorEx("", "", 274, 1172.2297,-1337.3552,4001.1001,127.2870, 1);//doctor who talks too much
 
     new vladimir;
     vladimir = CreateActor(181, 2566.1426, -2007.0017, 21.9609, 0.0);
@@ -29849,7 +29799,7 @@ public OnPlayerKeyStateChange(playerid, newkeys, oldkeys)
         {
             if(GetPVarInt(playerid, "KostiName") < 999)
             {
-                if(!IsPlayerInRangeOfPoint(playerid,240.0,5.2185,1013.3213,1301.1404)) return SendClientMessage(playerid, COLOR_WHITE, "You must be in the casino!");
+                if(!IsPlayerInRangeOfPoint(playerid,240.0,2000.0000,2000.0000,1485.0000)) return SendClientMessage(playerid, COLOR_WHITE, "You must be in the casino!");
                 new dice = random(12)+1;
                 new dice1 = random(12)+1;
                 new string[144];
@@ -29981,7 +29931,7 @@ public OnPlayerKeyStateChange(playerid, newkeys, oldkeys)
         {
             for(new h = 0; h < MAX_HOUSES; h++)
             {
-                if(IsPlayerInRangeOfPoint(playerid,  3.0, -1026.7469,-2611.7305,18.6245) && GetPlayerVirtualWorld(playerid) == h+50)
+                if(NH_AtGarageExit(playerid, h))
                 {
                     SetPlayerInteriorEx(playerid,0);
                     SetPlayerVirtualWorldEx(playerid,0);
@@ -30089,7 +30039,7 @@ public OnPlayerKeyStateChange(playerid, newkeys, oldkeys)
         {
             for(new h = 0; h < MAX_HOUSES; h++)
             {
-                if(IsPlayerInRangeOfPoint(playerid,  3.0, -1026.7469,-2611.7305,18.6245) && GetPlayerVirtualWorld(playerid) == h+50)
+                if(NH_AtGarageExit(playerid, h))
                 {
                     SetPlayerInteriorEx(playerid,0);
                     SetPlayerVirtualWorldEx(playerid,0);
@@ -32588,11 +32538,12 @@ public OnPlayerLeaveDynamicArea(playerid, areaid)
             if(PI[playerid][AFK_Time] < 2)
             {
                 SetPlayerInteriorEx(playerid, 0);
-                SetPPos(playerid,5512.0732,1249.1172,23.1886);
-                SetPlayerFacingAngle(playerid, 268.7242);
+                SetPlayerVirtualWorldEx(playerid, 0);
+                SetPPos(playerid,-1505.1966,-2733.2633,1601.0000); // NOVA: back into the prison
+                SetPlayerFacingAngle(playerid, 0.0);
                 TogglePlayerControllable(playerid, false);
                 SetTimerEx("UnFreez", 2900, 0, "d", playerid);
-                SendClientMessage(playerid,COLOR_GREY,""SERVER"~ {FFFFFF}For another attempt to escape from demorgan you may get a ban.");
+                SendClientMessage(playerid,COLOR_GREY,""SERVER"~ {FFFFFF}For another attempt to escape from prison you may get a ban.");
                 return 1;
             }
         }
@@ -33242,8 +33193,8 @@ cmd:arrest(playerid, params[])
         ResetWeapons(suspect);
         SetPlayerInteriorEx(suspect, 0);
         switch(random(2)) {
-        case 0: SetPPos(suspect,2555.5000,-2435.6000,1501.0000), SetPlayerFacingAngle(suspect, 0.0);
-        case 1: SetPPos(suspect,2560.5000,-2435.6000,1501.0000), SetPlayerFacingAngle(suspect, 0.0);
+        case 0: SetPPos(suspect,2572.2006,-2435.2910,1501.0000), SetPlayerFacingAngle(suspect, 0.0);
+        case 1: SetPPos(suspect,2572.2006,-2435.2910,1501.0000), SetPlayerFacingAngle(suspect, 0.0);
         }
         PI[suspect][pMestoJail] = 1;
 
@@ -35138,6 +35089,7 @@ cmd:news(playerid, params[])
             if(GetVehicleData(newcar, V_ACTION_TYPE) == VEHICLE_ACTION_TYPE_NEWS || IsPlayerInRangeOfPoint(playerid, 60.0, -2662.6042,-1820.9193,4.1045)) { } else { SendClientMessage(playerid, COLOR_GRAD1, "You are not in a reporter car / helicopter / office!"); return 1;}
             format(stringer1, sizeof(stringer1), "<  > %s[%d]: %s",PI[playerid][pNames], playerid, params[0]);
             SendClientMessageToAll(0x0073b7AA, stringer1);
+            format(stringer1, sizeof(stringer1), "%s: %s", PI[playerid][pNames], params[0]); NT_Push(1, stringer1); // NOVA tablet: News app
         }
     }
     return 1;
@@ -35600,8 +35552,8 @@ cmd:jail(playerid, params[])
     ResetWeapons(params[0]);
     SetPlayerInteriorEx(params[0], 0);
     switch(random(2)) {
-    case 0: SetPPos(params[0],2555.5000,-2435.6000,1501.0000), SetPlayerFacingAngle(params[0], 0.0);
-    case 1: SetPPos(params[0],2560.5000,-2435.6000,1501.0000), SetPlayerFacingAngle(params[0], 0.0);
+    case 0: SetPPos(params[0],2572.2006,-2435.2910,1501.0000), SetPlayerFacingAngle(params[0], 0.0);
+    case 1: SetPPos(params[0],2572.2006,-2435.2910,1501.0000), SetPlayerFacingAngle(params[0], 0.0);
     }
     TogglePlayerControllable(params[0], false);
     SetTimerEx("UnFreez", 2900, 0, "d", params[0]);
@@ -37002,6 +36954,7 @@ cmd:healaddict(playerid, params[])
 cmd:lpanel(playerid)
 {
     if(!PI[playerid][pLeader]) return SendClientMessage(playerid, COLOR_GREY, "Only a faction leader can open the leader panel.");
+    if(NWO_Gov(playerid)) return SPD(playerid, NWO_DLG_T, DIALOG_STYLE_LIST, "{C2A2DA}City Hall leader menu", "Organization management\nOrder materials to the army port", "Select", "Close");
     EUI_ShowOrg(playerid);
     EUI_OrgSendManage(playerid);   // opens straight on Manage: ranks, permissions, rank names
     return 1;
@@ -38528,7 +38481,7 @@ cmd:exit(playerid)
     {
         for(new h = 0; h < MAX_HOUSES; h++)
         {
-            if(IsPlayerInRangeOfPoint(playerid,  3.0, -1026.7469,-2611.7305,18.6245) && GetPlayerVirtualWorld(playerid) == h+50)
+            if(NH_AtGarageExit(playerid, h))
             {
                 SetPlayerInteriorEx(playerid,0);
                 SetPlayerVirtualWorldEx(playerid,0);
@@ -40989,13 +40942,14 @@ cmd:fare(playerid, params[])
 */
 cmd:carmat(playerid, params[])
 {
+    if(playerid >= 0) return SendClientMessage(playerid, COLOR_GREY, "Helicopter delivery is closed. Supplies: City Hall /order, Army /carm in a KamAZ.");
     switch(PI[playerid][pMember])
     {
     case 3:
         {
             if(GetVehicleModel(GetPlayerVehicleID(playerid)) != 548) return  SendClientMessage(playerid,COLOR_GREY,"You are not in a loading helicopter!");
-            SetPlayerCheckpoint(playerid,-1420.4194,1485.6796,11.8084,14.0);
-            SendClientMessage(playerid,COLOR_WHITE,"Go to the ship to load Weapons");
+            NWH_CP(playerid, 1, 14.0);
+            SendClientMessage(playerid,COLOR_WHITE,"Fly to the supply depot (marked on the map) to load materials");
             VertMats[playerid]=1;
         }
     }
@@ -41596,9 +41550,9 @@ cmd:enter(playerid, params[])
 }
 cmd:carm(playerid, params[])
 {
-    if(!IsAMatsCar(GetPlayerVehicleID(playerid))) return SendClientMessage(playerid, COLOR_GRAD1, "You must be in a materials truck.");
-    if(PI[playerid][pMember] == 19 || proverkaforma[playerid] == 1) return SPD(playerid, 9653, DIALOG_STYLE_LIST, "Weapon Delivery", "- Load up\n- Unload\n- Unload to Army warehouse SF\n- Unloading at MIA Arzamas\n- Unloading at FSB\n- Unloading at SFPD\n- Unloading for Gangs\n- Unloading at LVPD", "Select", "Cancel");
-    else return SendClientMessage(playerid, COLOR_GRAD1, "You are not a soldier or a bandit.");
+    if(!NWO_Army(playerid)) return SendClientMessage(playerid, COLOR_GRAD1, "Only the Army delivers supplies.");
+    if(!IsAMatsCar(GetPlayerVehicleID(playerid))) return SendClientMessage(playerid, COLOR_GRAD1, "You must be in an army KamAZ.");
+    return NWO_ArmyMenu(playerid);
 }
 cmd:givephone(playerid, params[])
 {
@@ -42893,6 +42847,9 @@ stock Getbusiness()
     for(new i = 1; i <= TOTALbusiness; i++)
     {
         if(!strcmp(businessInfo[i][bOwner],"None",true)) continue;
+        // NOVA: protection fee - 10% of this hour's takings go to the OCG that protects the business
+        new m = businessInfo[i][bMafia], fee = businessPay[i] / 10;
+        if(m > 0 && fee > 0 && businessInfo[i][bMoney] >= fee + 600 && BW_PayFee(m, fee)) businessInfo[i][bMoney] -= fee;
         if(businessInfo[i][bMoney] < 100 || businessInfo[i][bLock] == 1 && businessInfo[i][bLockTime] >= 12) Clearbusiness(i);
         else
         {
@@ -44805,6 +44762,7 @@ stock IsACar(vehicleid)
 
 public OnVehicleDeath(vehicleid, killerid)
 {
+    JC_OnVehicleDeath(vehicleid); // NOVA job center
     VW_OnVehDeath(vehicleid); // NOVA Van War
     NFC_OnVehDeath(vehicleid); // NOVA faction cars
     NB_OnVehDeath(vehicleid); // NOVA bus/taxi
@@ -54471,6 +54429,11 @@ cmd:bizwar(playerid)
     return SendClientMessage(playerid, COLOR_WHITE, !"{afafaf}You must be near the business");
 }
 
+stock BW_InZone(playerid)   // NOVA: inside the Biz War square
+{
+    new Float:x, Float:y, Float:z; GetPlayerPos(playerid, x, y, z);
+    return (x >= mafia_zone[0] && x <= mafia_zone[2] && y >= mafia_zone[1] && y <= mafia_zone[3] && GetPlayerInterior(playerid) == 0);
+}
 stock get_gz_pos ( Float:x, Float:y, Float:radius, &Float:minx, &Float:miny, &Float:maxx, &Float:maxy )
 {
     minx = x - radius;
@@ -54552,9 +54515,9 @@ BizWarTimer()
             }
             else if (MZInfo[bCountDead][MZInfo[bFrakVlad]] == MZInfo[bCountDead][MZInfo[bNapad]])
             {
-                format(string, sizeof(string), "The business meeting %s ended in a draw. Business lost", businessInfo[MZInfo[bBiz]][bName]);
+                format(string, sizeof(string), "The business meeting %s ended in a draw. Your OCG keeps the business", businessInfo[MZInfo[bBiz]][bName]);
                 SendFamilyMessage(MZInfo[bFrakVlad], 0xFF0000FF, string);
-                format(string, sizeof(string), "The business meeting %s ended in a draw. Business kept", businessInfo[MZInfo[bBiz]][bName]);
+                format(string, sizeof(string), "The business meeting %s ended in a draw. The business stays with its owners", businessInfo[MZInfo[bBiz]][bName]);
                 SendFamilyMessage(MZInfo[bNapad], 0xFF0000FF, string);
                 Updatebusiness(MZInfo[bBiz]);
             }
@@ -56400,6 +56363,7 @@ IPacket:254(playerid, BitStream:bs)
         if(uiid >= EUI_FIRST_ID && uiid <= EUI_LAST_ID) EUI_IsOpen[playerid][uiid - EUI_FIRST_ID] = false;
         return 0;
     }
+    if(uiid == NA_UI) { new t9 = GetTickCount(); if(actionid == 11 && t9 - EUI_LastPacket[playerid] < 250 && t9 >= EUI_LastPacket[playerid]) return 0; EUI_LastPacket[playerid] = t9; NA_Packet(playerid, actionid, data); return 0; } // NOVA apps
     if(uiid < EUI_FIRST_ID || uiid > EUI_LAST_ID) return 0;
     // the long press request comes before the menu exists
     if(uiid == EUI_INTERACT && actionid == 1)
@@ -56692,6 +56656,7 @@ public EUI_OnTreasuryLoad()
     return 1;
 }
 
+stock BW_PayFee(frac, fee) { if(frac <= 0 || frac >= EUI_MAX_FRACTIONS) return 0; EUI_OrgTreasury[frac] += fee; EUI_SaveTreasury(frac); return 1; }
 stock EUI_SaveTreasury(frac)
 {
     new query[128];
@@ -57516,7 +57481,12 @@ stock EUI_OrgAction(playerid, actionid, const data[])
         }
         case 13: { EUI_Hide(playerid, EUI_ORG); return pc_cmd_fcar(playerid); } // NOVA: on-demand faction cars
         case 14: return EUI_OrgTakeVehicle(playerid, strval(data));
-        case 15: return EUI_OrgSendManage(playerid);
+        case 15:
+        {
+            if(NWO_Gov(playerid) && !GetPVarInt(playerid, "NWO_Mng")) { EUI_Hide(playerid, EUI_ORG); return SPD(playerid, NWO_DLG_T, DIALOG_STYLE_LIST, "{C2A2DA}City Hall leader menu", "Ranks, permissions, rank names\nOrder materials to the army port", "Select", "Close"); }
+            DeletePVar(playerid, "NWO_Mng");
+            return EUI_OrgSendManage(playerid);
+        }
         case 16: // permissions "rank|bits"
         {
             if(PI[playerid][pLeader] != f) return EUI_Result(playerid, EUI_ORG, 2, 0, "Only the leader can change permissions");
@@ -57869,6 +57839,7 @@ stock EUI_FamilyAction(playerid, actionid, const data[])
             EUI_FamRequestMembers(playerid);
             return EUI_Result(playerid, EUI_FAMILY, 2, 1, "Money taken from the treasury");
         }
+        case 30: { EUI_Hide(playerid, EUI_FAMILY); return FW_Open(playerid); } // NOVA Family War
         case 14: // upgrade
         {
             if(!EUI_FamIsOwner(playerid)) return EUI_Result(playerid, EUI_FAMILY, 2, 0, "Only the family owner can upgrade");
@@ -58388,9 +58359,18 @@ stock EUI_PhoneAction(playerid, actionid, const data[])
             if(!strcmp(data, "bank"))     return EUI_ShowBank(playerid, EUI_BANK_REMOTE);
             if(!strcmp(data, "org"))      return EUI_ShowOrg(playerid);
             if(!strcmp(data, "family"))   return EUI_ShowFamily(playerid);
+            if(!strcmp(data, "drom")) { EUI_Hide(playerid, EUI_PHONE); return DR_Open(playerid); }
+            if(!strcmp(data, "daily")) { EUI_Hide(playerid, EUI_PHONE); return ND_Open(playerid); }
+            if(!strcmp(data, "auction")) { EUI_Hide(playerid, EUI_PHONE); return AU_Open(playerid); }
+            if(!strcmp(data, "blackmarket")) { if(!NR_IsGang(NR_Fac(playerid))) return EUI_Result(playerid, EUI_PHONE, 2, 0, "Only for OCG members"); EUI_Hide(playerid, EUI_PHONE); return BM_Open(playerid); }
             if(!strcmp(data, "report"))   return EUI_Show(playerid, EUI_REPORT);
             if(!strcmp(data, "inv"))      return EUI_ShowInv(playerid);
             if(!strcmp(data, "donate"))   return EUI_ShowStore(playerid);
+            if(!strcmp(data, "police") && !IsACop(playerid)) return EUI_Result(playerid, EUI_PHONE, 2, 0, "Only for police / FSB / army");
+            if(!strcmp(data, "rich"))   { EUI_Hide(playerid, EUI_PHONE); return NT_ShowRich(playerid); }
+            if(!strcmp(data, "police")) { EUI_Hide(playerid, EUI_PHONE); return NT_ShowPolice(playerid); }
+            if(!strcmp(data, "news"))   { EUI_Hide(playerid, EUI_PHONE); return NAD_Open(playerid, 1); }
+            if(!strcmp(data, "ads"))    { EUI_Hide(playerid, EUI_PHONE); return NAD_Open(playerid, 0); }
             // FLASH phone v2 apps: checks first (the phone stays open with a message)
             if(!strcmp(data, "home") && PI[playerid][pPhousekey] == 255) return EUI_Result(playerid, EUI_PHONE, 2, 0, "You don't own a house");
             if(!strcmp(data, "business") && !GetPlayerbusiness(playerid)) return EUI_Result(playerid, EUI_PHONE, 2, 0, "You don't own a business");
@@ -58400,15 +58380,10 @@ stock EUI_PhoneAction(playerid, actionid, const data[])
             EUI_Hide(playerid, EUI_PHONE);
             if(!strcmp(data, "vehicles")) return pc_cmd_car(playerid, "");
             if(!strcmp(data, "home"))     return pc_cmd_home(playerid, "");
-            if(!strcmp(data, "vacancies"))return pc_cmd_directory(playerid, "");
+            if(!strcmp(data, "vacancies"))return JC_Open(playerid);
             if(!strcmp(data, "business")) return pc_cmd_business(playerid);
             if(!strcmp(data, "garage"))   return pc_cmd_getmycar(playerid, "");
             if(!strcmp(data, "music"))    return pc_cmd_play(playerid, "");
-            if(!strcmp(data, "auction"))
-            {
-                SendClientMessage(playerid, 0xFFCD00FF, "Container auction: choose \"Containers\" in the GPS to go there.");
-                return pc_cmd_gps(playerid);
-            }
             if(!strcmp(data, "gps"))      return pc_cmd_gps(playerid);
             if(!strcmp(data, "licenses")) return pc_cmd_licenses(playerid, "");
             if(!strcmp(data, "stats"))    return ShowStats(playerid, playerid);
@@ -58912,7 +58887,7 @@ cmd:oskin(playerid, params[])
     new target, skin;
     if(sscanf(params, "dd", target, skin)) return SendClientMessage(playerid, COLOR_WHITE, "Enter: /oskin [player id] [skin id 1-311 or 13200-13246]");
     if(!IsPlayerConnected(target) || !gPlayerLogged[target]) return SendClientMessage(playerid, COLOR_GREY, "Player not found.");
-    if(!IsValidSkinEx(skin)) return SendClientMessage(playerid, COLOR_GREY, "Skin ID must be 1-311, 13200-13246 or 13320-13504.");
+    if(!IsValidSkinEx(skin)) return SendClientMessage(playerid, COLOR_GREY, "Skin ID must be 1-311, 13200-13246, 13560-13699 or 13771-13814.");
     if(IsPlayerInAnyVehicle(target)) RemovePlayerFromVehicle(target);
 
     EUI_InvAddSkin(target, skin);              // stays in the wardrobe (Inventory -> Clothes)
@@ -58938,9 +58913,9 @@ cmd:setskin(playerid, params[])
 {
     if(PI[playerid][pAdmin] < 4) return 1;
     new target, skin;
-    if(sscanf(params, "dd", target, skin)) return SendClientMessage(playerid, COLOR_WHITE, "Enter: /setskin [player id] [skin id 1-311, 13200-13246 or 13320-13504]");
+    if(sscanf(params, "dd", target, skin)) return SendClientMessage(playerid, COLOR_WHITE, "Enter: /setskin [player id] [skin id 1-311, 13200-13246, 13560-13699 or 13771-13814]");
     if(!IsPlayerConnected(target) || !gPlayerLogged[target]) return SendClientMessage(playerid, COLOR_GREY, "Player not found.");
-    if(!IsValidSkinEx(skin)) return SendClientMessage(playerid, COLOR_GREY, "Skin ID must be 1-311, 13200-13246 or 13320-13504.");
+    if(!IsValidSkinEx(skin)) return SendClientMessage(playerid, COLOR_GREY, "Skin ID must be 1-311, 13200-13246, 13560-13699 or 13771-13814.");
     if(IsCustomSkin(skin) && PI[playerid][pAdmin] < 5) return SendClientMessage(playerid, COLOR_GREY, "New skins (13200+) can be given by admin level 5+. You can give 1-311.");
     if(IsPlayerInAnyVehicle(target)) RemovePlayerFromVehicle(target);
     SetPlayerSkin(target, skin);   // not saved: back to the normal skin after death / reconnect
@@ -59330,13 +59305,22 @@ stock NovaGetRankSkin(playerid)
 #define NOVA_DLG_SLOT       27109
 #define NOVA_DLG_ADJ        27110
 #define NOVA_DLG_NOTARY     27150
+#define NOVA_DLG_RWING      27111
 #define NOVA_DLG_NOTARYIN   27151
 
 #define NOVA_WINGS 100
-#define NOVA_AURAS 60
+// NOVA: realistic wings (Sketchfab, see launcher About for credits). Two halves each (left in slot 8, right in slot 1),
+// they flap client-side (SAMP/nova_flap.txt). Owned / equipped as wing index 100 + k.
+#define NOVA_RWINGS 13
+#define NOVA_RWING_SLOT2 1
+new NovaRWingL[NOVA_RWINGS] = {4013, 4015, 4017, 4019, 4021, 4044, 4046, 4048, 4050, 4052, 4054, 4056, 4058};
+new NovaRWingR[NOVA_RWINGS] = {4014, 4016, 4018, 4020, 4022, 4045, 4047, 4049, 4051, 4053, 4055, 4057, 4059};
+new NovaRWingName[NOVA_RWINGS][24] = {"Feather Angel", "Sky Angel", "Lilac Fae", "Grand Angel", "Bat", "Demon Red", "Black & White", "Golden Angel", "Pure Angel", "Cyber", "Dark Demon", "Halloween Bat", "Butterfly"};
+new NovaRWingPrice[NOVA_RWINGS] = {12000000, 9000000, 10000000, 14000000, 8000000, 11000000, 10000000, 13000000, 12000000, 15000000, 9000000, 9000000, 8000000};
+#define NOVA_AURAS 63
 #define NOVA_ACC 156
 #define NOVA_WDES 25
-#define NOVA_ADES 20
+#define NOVA_ADES 21
 new NovaWingModel[NOVA_WINGS] =
 {
     13400, 13401, 13402, 13403, 13404, 13405, 13406, 13407,
@@ -59371,7 +59355,7 @@ new NovaWingCol[NOVA_WINGS][10] =
 };
 new NovaWDesName[NOVA_WDES][16] = {"Angel", "Seraph", "Dove", "Phoenix", "Inferno", "Bat", "Demon", "Dragon", "Wyvern", "Butterfly", "Moth", "Fairy", "Mech", "Jet", "Cyber", "Blade", "Sword Saint", "Nature", "Frost", "Crystal", "Storm", "Raven", "Eagle", "Void", "Royal"};
 new NovaWDesPrice[NOVA_WDES] = {3000000, 9000000, 1500000, 8000000, 5000000, 2500000, 7000000, 10000000, 6000000, 2000000, 2000000, 3500000, 4000000, 4500000, 7500000, 5000000, 9500000, 2500000, 6000000, 8500000, 7000000, 3500000, 6500000, 12000000, 15000000};
-new NovaAuraModel[NOVA_AURAS] = {13500, 13501, 13502, 13503, 13504, 13505, 13506, 13507, 13508, 13509, 13510, 13511, 13512, 13513, 13514, 13515, 13516, 13517, 13518, 13519, 13520, 13521, 13522, 13523, 13524, 13525, 13526, 13527, 13528, 13529, 13530, 13531, 13532, 13533, 13534, 13535, 13536, 13537, 13538, 13539, 13540, 13541, 13542, 13543, 13544, 13545, 13546, 13547, 13548, 13549, 13550, 13551, 13552, 13553, 13554, 13555, 13556, 13557, 13558, 13559};
+new NovaAuraModel[NOVA_AURAS] = {13500, 13501, 13502, 13503, 13504, 13505, 13506, 13507, 13508, 13509, 13510, 13511, 13512, 13513, 13514, 13515, 13516, 13517, 13518, 13519, 13520, 13521, 13522, 13523, 13524, 13525, 13526, 13527, 13528, 13529, 13530, 13531, 13532, 13533, 13534, 13535, 13536, 13537, 13538, 13539, 13540, 13541, 13542, 13543, 13544, 13545, 13546, 13547, 13548, 13549, 13550, 13551, 13552, 13553, 13554, 13555, 13556, 13557, 13558, 13559, 4060, 4061, 4062};
 new NovaAuraCol[NOVA_AURAS][10] =
 {
     "Blue", "Purple", "Gold", "Gold", "Cyan", "Red", "Purple", "Green",
@@ -59381,10 +59365,11 @@ new NovaAuraCol[NOVA_AURAS][10] =
     "Gold", "Gold", "White", "Pink", "Green", "Red", "Cyan", "Cyan",
     "Purple", "Gold", "White", "Blue", "Pink", "Purple", "Green", "Red",
     "White", "Cyan", "Purple", "Red", "Green", "Gold", "Gold", "Blue",
-    "Purple", "Purple", "Blue", "Pink"
+    "Purple", "Purple", "Blue", "Pink",
+    "Mandala", "Halo", "Fire"
 };
-new NovaADesName[NOVA_ADES][16] = {"Halo", "Pillars", "Spiral", "Sparkle", "Pentagram", "Ripple", "Flames", "Light Cage", "Lotus", "Orbit", "Lightning", "Crown", "Fence", "Hexagon", "Starfield", "Glow", "Tornado", "Dragon", "Sky Beam", "Galaxy"};
-new NovaADesPrice[NOVA_ADES] = {5000000, 8000000, 7000000, 6000000, 9000000, 5000000, 9000000, 10000000, 8000000, 9000000, 11000000, 12000000, 7000000, 9000000, 8000000, 6000000, 11000000, 13000000, 15000000, 20000000};
+new NovaADesName[NOVA_ADES][16] = {"Halo", "Pillars", "Spiral", "Sparkle", "Pentagram", "Ripple", "Flames", "Light Cage", "Lotus", "Orbit", "Lightning", "Crown", "Fence", "Hexagon", "Starfield", "Glow", "Tornado", "Dragon", "Sky Beam", "Galaxy", "Magic"};
+new NovaADesPrice[NOVA_ADES] = {5000000, 8000000, 7000000, 6000000, 9000000, 5000000, 9000000, 10000000, 8000000, 9000000, 11000000, 12000000, 7000000, 9000000, 8000000, 6000000, 11000000, 13000000, 15000000, 20000000, 14000000};
 new NovaAccModel[NOVA_ACC] =
 {
     18926, 18927, 18928, 18929, 18930, 18931, 18932, 18933,
@@ -59579,7 +59564,7 @@ stock NovaCos_Load(playerid)
         }
     }
     fclose(f);
-    if(NovaEqW[playerid] >= NOVA_WINGS) NovaEqW[playerid] = -1;
+    if(NovaEqW[playerid] >= NOVA_WINGS + NOVA_RWINGS) NovaEqW[playerid] = -1;
     if(NovaEqA[playerid] >= NOVA_AURAS) NovaEqA[playerid] = -1;
     for(new s = 0; s < 3; s++) if(NovaEqC[playerid][s] >= NOVA_ACC) NovaEqC[playerid][s] = -1;
     return 1;
@@ -59593,13 +59578,20 @@ stock NovaCos_ClearObj(playerid)
     if(NovaWObj[playerid] != -1) { DestroyDynamicObject(NovaWObj[playerid]); NovaWObj[playerid] = -1; }
     if(NovaAObj[playerid] != -1) { DestroyDynamicObject(NovaAObj[playerid]); NovaAObj[playerid] = -1; }
     RemovePlayerAttachedObject(playerid, NOVA_WING_SLOT);
+    RemovePlayerAttachedObject(playerid, NOVA_RWING_SLOT2);
     RemovePlayerAttachedObject(playerid, NOVA_AURA_SLOT);
 }
 stock NovaCos_Apply(playerid)
 {
     if(!NovaCosLoaded[playerid]) return 0;
     NovaCos_ClearObj(playerid);
-    if(NovaEqW[playerid] != -1)
+    if(NovaEqW[playerid] >= NOVA_WINGS)
+    {
+        new k = NovaEqW[playerid] - NOVA_WINGS;
+        SetPlayerAttachedObject(playerid, NOVA_WING_SLOT, NovaRWingL[k], 1, NovaWT[0], NovaWT[1], NovaWT[2], NovaWT[3], NovaWT[4], NovaWT[5], 1.0, 1.0, 1.0);
+        SetPlayerAttachedObject(playerid, NOVA_RWING_SLOT2, NovaRWingR[k], 1, NovaWT[0], NovaWT[1], NovaWT[2], NovaWT[3], NovaWT[4], NovaWT[5], 1.0, 1.0, 1.0);
+    }
+    else if(NovaEqW[playerid] != -1)
     {
         SetPlayerAttachedObject(playerid, NOVA_WING_SLOT, NovaWingModel[NovaEqW[playerid]], 1, NovaWT[0], NovaWT[1], NovaWT[2], NovaWT[3], NovaWT[4], NovaWT[5], 1.0, 1.0, 1.0);
     }
@@ -59636,7 +59628,7 @@ stock NovaStyle_Main(playerid)
 {
     if(!NovaCosLoaded[playerid]) NovaCos_Load(playerid);
     return ShowPlayerDialog(playerid, NOVA_DLG_STYLE, DIALOG_STYLE_LIST, "{B06EFF}NOVA STYLE",
-        "{FFD27A}Wings\t{FFFFFF}100 designs\n{6EC8FF}Aura\t{FFFFFF}60 designs\n{9BE38B}Accessories\t{FFFFFF}caps, hats, glasses, masks...\n{FF6E6E}Take everything off", "Select", "Close");
+        "{FFD27A}Wings\t{FFFFFF}100 designs\n{FFB0E0}Real Wings\t{FFFFFF}realistic, flapping\n{6EC8FF}Aura\t{FFFFFF}60 designs\n{9BE38B}Accessories\t{FFFFFF}caps, hats, glasses, masks...\n{FF6E6E}Take everything off", "Select", "Close");
 }
 stock NovaStyle_WingDes(playerid)
 {
@@ -59654,6 +59646,17 @@ stock NovaStyle_WingCol(playerid, d)
         strcat(s, t);
     }
     return ShowPlayerDialog(playerid, NOVA_DLG_WCOL, DIALOG_STYLE_TABLIST, "{FFD27A}Wings - colour", s, "Select", "Back");
+}
+stock NovaStyle_RWing(playerid)
+{
+    new s[1400], p[16], t[120]; s[0] = 0;
+    for(new k = 0; k < NOVA_RWINGS; k++)
+    {
+        new i = NOVA_WINGS + k; NovaMoney(NovaRWingPrice[k], p, sizeof p);
+        format(t, sizeof t, "%s\t%s\n", NovaRWingName[k], (NovaEqW[playerid] == i) ? ("{FFD27A}[WEARING]") : (NovaBit(NovaOwnW[playerid], i) ? ("{33AA33}[OWNED]") : p));
+        strcat(s, t);
+    }
+    return ShowPlayerDialog(playerid, NOVA_DLG_RWING, DIALOG_STYLE_TABLIST, "{FFB0E0}Real Wings", s, "Select", "Back");
 }
 stock NovaStyle_AuraDes(playerid)
 {
@@ -59718,9 +59721,10 @@ stock NovaStyle_Dialog(playerid, dialogid, response, listitem)
             switch(listitem)
             {
                 case 0: return NovaStyle_WingDes(playerid);
-                case 1: return NovaStyle_AuraDes(playerid);
-                case 2: return NovaStyle_AccCat(playerid);
-                case 3:
+                case 1: return NovaStyle_RWing(playerid);
+                case 2: return NovaStyle_AuraDes(playerid);
+                case 3: return NovaStyle_AccCat(playerid);
+                case 4:
                 {
                     NovaEqW[playerid] = -1; NovaEqA[playerid] = -1; for(new s = 0; s < 3; s++) NovaEqC[playerid][s] = -1;
                     NovaCos_Apply(playerid); NovaCos_Save(playerid); SendClientMessage(playerid, 0xB06EFFFF, "[NOVA STYLE]{FFFFFF} You took everything off.");
@@ -59737,6 +59741,15 @@ stock NovaStyle_Dialog(playerid, dialogid, response, listitem)
             if(!NovaBit(NovaOwnW[playerid], i)) { new nm[32]; format(nm, sizeof nm, "%s wings (%s)", NovaWDesName[d], NovaWingCol[i]); return NovaStyle_AskBuy(playerid, 1, i, NovaWDesPrice[d], nm); }
             NovaEqW[playerid] = (NovaEqW[playerid] == i) ? -1 : i; NovaCos_Apply(playerid); NovaCos_Save(playerid);
             return NovaStyle_WingCol(playerid, d);
+        }
+        case NOVA_DLG_RWING:
+        {
+            if(!response) return NovaStyle_Main(playerid);
+            if(listitem < 0 || listitem >= NOVA_RWINGS) return 1;
+            new i = NOVA_WINGS + listitem;
+            if(!NovaBit(NovaOwnW[playerid], i)) { new nm[40]; format(nm, sizeof nm, "%s wings", NovaRWingName[listitem]); return NovaStyle_AskBuy(playerid, 1, i, NovaRWingPrice[listitem], nm); }
+            NovaEqW[playerid] = (NovaEqW[playerid] == i) ? -1 : i; NovaCos_Apply(playerid); NovaCos_Save(playerid);
+            return NovaStyle_RWing(playerid);
         }
         case NOVA_DLG_ADES: { if(!response) return NovaStyle_Main(playerid); if(listitem < 0 || listitem >= NOVA_ADES) return 1; return NovaStyle_AuraCol(playerid, listitem); }
         case NOVA_DLG_ACOL:
@@ -59762,7 +59775,7 @@ stock NovaStyle_Dialog(playerid, dialogid, response, listitem)
             new kind = NovaSelKind[playerid], i = NovaSel[playerid], price = GetPVarInt(playerid, "NovaBuyPrice");
             if(!response)
             {
-                if(kind == 1) return NovaStyle_WingCol(playerid, i / 4);
+                if(kind == 1) return (i >= NOVA_WINGS) ? NovaStyle_RWing(playerid) : NovaStyle_WingCol(playerid, i / 4);
                 if(kind == 2) return NovaStyle_AuraCol(playerid, i / 3);
                 return NovaStyle_AccItems(playerid, GetPVarInt(playerid, "NovaAccCatBack"));
             }
@@ -60159,7 +60172,7 @@ stock NovaPD_CreateObjects()
     // outside: every world (0 and 1), seen from far away
     CreateDynamicObject(13268, 2560.0000, -2416.0000, 21.0000, 0.0, 0.0, 0.0, -1, -1, -1, 450.0, 450.0);
     // inside: high above the station, every world (Yuzhny door = world 1, Arzamas door = world 0)
-    CreateDynamicObject(13269, 2575.0000, -2416.0000, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 200.0, 200.0);
+    CreateDynamicObject(3974, 2588.1979, -2421.1455, 1501.8374, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(3975, 2588.1979, -2421.1455, 1501.8374, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(3976, 2588.1979, -2421.1455, 1501.8374, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(3977, 2588.1979, -2421.1455, 1501.8374, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVAFAC police: PRIVATE interior (old 13269)
     // NOVA: Arzamas MIA - Prime Gate MVD building
     CreateDynamicObject(13284, 154.0942, 1241.8580, 14.5764, 0.0, 0.0, 0.0, 0, 0, -1, 500.0, 500.0);
     CreateDynamicObject(13285, 147.8057, 1249.4359, 11.9711, 0.0, 0.0, 0.0, 0, 0, -1, 500.0, 500.0);
@@ -60173,53 +60186,53 @@ stock NovaPD_CreateObjects()
     // NOVA bank room (all three bank doors lead here, worlds 0/1/2) - replaces map model 'sber'
     CreateDynamicObject(13271, -96.0000, 714.0000, 1599.1900, 0.0, 0.0, 0.0, -1, -1, -1, 200.0, 200.0);
     // NOVA OCG base rooms (sky above each base)
-    CreateDynamicObject(13276, 1165.7000, -1344.8000, 4000.1000, 0.0, 0.0, 0.0, -1, -1, -1, 200.0, 200.0); // hospital room
-    CreateDynamicObject(13277, -77.8000, 845.0000, 11.0500, 0.0, 0.0, 0.0, 0, 0, -1, 400.0, 400.0);  // Government
-    CreateDynamicObject(13278, -78.0000, 840.0000, 1700.0000, 0.0, 0.0, 0.0, -1, -1, -1, 200.0, 200.0);
+    CreateDynamicObject(3978, 1182.1343, -1338.9816, 4005.4012, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(3979, 1182.1343, -1338.9816, 4005.4012, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(3980, 1182.1343, -1338.9816, 4005.4012, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVAFAC hosp: PRIVATE interior (old 13276)
+    NGOV_Old = CreateDynamicObject(13277, -77.8000, 845.0000, 11.0500, 0.0, 0.0, 0.0, 0, 0, -1, 400.0, 400.0);  // Government (replaced by the PRIVATE city hall once /setgov hall is used)
+    CreateDynamicObject(4006, -77.1229, 800.5451, 1702.0609, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(4007, -77.1229, 800.5451, 1702.0609, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(4008, -77.1229, 800.5451, 1702.0609, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(4009, -77.1229, 800.5451, 1702.0609, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(4010, -77.1229, 800.5451, 1702.0609, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVAFAC gov: PRIVATE interior (old 13278)
     CreateDynamicObject(13279, 545.0000, 281.0000, 11.3500, 0.0, 0.0, 0.0, 0, 0, -1, 400.0, 400.0);   // FBI
     CreateDynamicObject(13280, 545.0000, 280.0000, 1700.0000, 0.0, 0.0, 0.0, -1, -1, -1, 200.0, 200.0);
     CreateDynamicObject(13281, 2190.0000, -1967.0000, 17.8500, 0.0, 0.0, 0.0, 0, 0, -1, 400.0, 400.0); // Nova News
-    CreateDynamicObject(13282, 2190.0000, -1967.0000, 1700.0000, 0.0, 0.0, 0.0, -1, -1, -1, 200.0, 200.0);
-    NovaGovLocker = CreatePickup(1275, 23, -102.0000, 858.9000, 1701.0000, -1);
+    CreateDynamicObject(3984, 2171.4448, -1968.0384, 1704.3856, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVAFAC news: PRIVATE interior (old 13282)
+    NovaGovLocker = CreatePickup(1275, 23, -82.0162, 836.5769, 1701.3701, -1);
     // NOVA NPCs: police plates officer (both doors: world 0 and 1), Lucia passport desk, family registrar
-    CreateActorEx("Officer", "License plates", 280, 2589.1000, -2415.7000, 1501.0000, 0.0, 0);
-    CreateActorEx("Officer", "License plates", 280, 2589.1000, -2415.7000, 1501.0000, 0.0, 1);
-    CreateActorEx("Lucia", "Passport office", 141, -70.5000, 856.8000, 1701.0000, 180.0, 1);
-    CreateActorEx("Registrar", "Family creation", 147, -53.0000, 835.4000, 1701.0000, 0.0, 1);
-    NovaPassPick = CreatePickup(1239, 23, -70.5000, 854.2000, 1701.0000, -1);
-    NovaFamPick = CreatePickup(1239, 23, -53.0000, 837.6000, 1701.0000, -1);
-    NovaNewsLocker = CreatePickup(1275, 23, 2178.0000, -1958.0000, 1701.0000, -1);
-    NovaArmyLocker = CreatePickup(1275, 23, 1828.0000, 1800.0000, 1701.0000, -1);
-    CreateDynamic3DTextLabel("{FFD27A}GOVERNMENT\n{FFFFFF}Enter", 0xFFD27AFF, -73.7000, 855.6000, 12.6500, 15.0);
-    CreateDynamic3DTextLabel("{FFD27A}GOVERNMENT\n{FFFFFF}Exit", 0xFFD27AFF, -78.0000, 831.1000, 1701.6000, 10.0);
-    CreateDynamic3DTextLabel("{FFFFFF}Locker room", 0xFFFFFFFF, -102.0000, 858.0000, 1701.6000, 8.0);
+    CreateActorEx("Officer", "License plates", 280, 2590.1996, -2420.2025, 1501.0000, 0.0, 0);
+    CreateActorEx("Officer", "License plates", 280, 2590.1996, -2420.2025, 1501.0000, 0.0, 1);
+    CreateActorEx("Lucia", "Passport office", 141, -71.9757, 836.5769, 1701.3701, 180.0, 1);
+    CreateActorEx("Registrar", "Family creation", 147, -69.9676, 829.6154, 1701.7425, 0.0, 1);
+    NovaPassPick = CreatePickup(1239, 23, -71.9757, 836.5769, 1701.3701, -1);
+    NovaFamPick = CreatePickup(1239, 23, -69.9676, 829.6154, 1701.7425, -1);
+    NovaNewsLocker = CreatePickup(1275, 23, 2177.6000, -1962.8463, 1701.1693, -1);
+    NovaArmyLocker = CreatePickup(1275, 23, 1825.5416, 1800.4066, 1701.0000, -1);
+    NGOV_Lbl = CreateDynamic3DTextLabel("{FFD27A}GOVERNMENT\n{FFFFFF}Enter", 0xFFD27AFF, -73.7000, 855.6000, 12.6500, 15.0);
+    CreateDynamic3DTextLabel("{FFD27A}GOVERNMENT\n{FFFFFF}Exit", 0xFFD27AFF, -78.0000, 832.4000, 1701.6000, 10.0);
+    CreateDynamic3DTextLabel("{FFFFFF}Locker room", 0xFFFFFFFF, -82.0162, 836.5769, 1701.9701, 8.0);
     CreateDynamic3DTextLabel("{5AA0FF}FBI\n{FFFFFF}Enter", 0x5AA0FFFF, 521.8000, 300.6000, 12.9500, 15.0);
     CreateDynamic3DTextLabel("{5AA0FF}FBI\n{FFFFFF}Exit", 0x5AA0FFFF, 532.2000, 280.0000, 1701.6000, 10.0);
     CreateDynamic3DTextLabel("{FFFFFF}Locker room", 0xFFFFFFFF, 548.0000, 293.6000, 1701.6000, 8.0);
     CreateDynamic3DTextLabel("{B06EFF}NOVA NEWS\n{FFFFFF}Enter", 0xB06EFFFF, 2168.5000, -1966.0000, 19.4500, 15.0);
-    CreateDynamic3DTextLabel("{B06EFF}NOVA NEWS\n{FFFFFF}Exit", 0xB06EFFFF, 2176.2000, -1967.0000, 1701.6000, 10.0);
-    CreateDynamic3DTextLabel("{FFFFFF}Locker room", 0xFFFFFFFF, 2178.0000, -1958.0000, 1701.6000, 8.0);
-    CreateDynamic3DTextLabel("{FFFFFF}Locker room", 0xFFFFFFFF, 1828.0000, 1800.0000, 1701.6000, 8.0);
+    CreateDynamic3DTextLabel("{B06EFF}NOVA NEWS\n{FFFFFF}Exit", 0xB06EFFFF, 2175.8414, -1967.0000, 1701.6000, 10.0);
+    CreateDynamic3DTextLabel("{FFFFFF}Locker room", 0xFFFFFFFF, 2177.6000, -1962.8463, 1701.7693, 8.0);
+    CreateDynamic3DTextLabel("{FFFFFF}Locker room", 0xFFFFFFFF, 1825.5416, 1800.4066, 1701.6000, 8.0);
     CreateDynamic3DTextLabel("{9BC35A}ARMY BASE\n{FFFFFF}Enter", 0x9BC35AFF, 1816.7490, 1783.7092, 16.2000, 15.0);
-    CreateDynamic3DTextLabel("{9BC35A}ARMY BASE\n{FFFFFF}Exit", 0x9BC35AFF, 1816.0000, 1789.2000, 1701.6000, 10.0);
-    CreateDynamicObject(13283, 1816.0000, 1800.0000, 1700.0000, 0.0, 0.0, 0.0, -1, -1, -1, 200.0, 200.0); // army base
+    CreateDynamic3DTextLabel("{9BC35A}ARMY BASE\n{FFFFFF}Exit", 0x9BC35AFF, 1816.0000, 1789.5104, 1701.6000, 10.0);
+    CreateDynamicObject(3981, 1798.1094, 1798.7767, 1703.4270, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(3982, 1798.1094, 1798.7767, 1703.4270, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVAFAC army: PRIVATE interior (old 13283)
     CreateDynamic3DTextLabel("{3CC896}HOSPITAL\n{FFFFFF}Enter", 0x3CC896FF, 679.0000, 1700.2000, 26.1000, 15.0);
     CreateDynamic3DTextLabel("{3CC896}HOSPITAL\n{FFFFFF}Staff entrance", 0x3CC896FF, 658.2000, 1705.6000, 26.1000, 12.0);
-    CreateDynamicMapIcon(-73.7000, 855.6000, 12.0500, 19, 0, 0, 0, -1, 300.0);
+    NGOV_Icon = CreateDynamicMapIcon(-73.7000, 855.6000, 12.0500, 19, 0, 0, 0, -1, 300.0);
     CreateDynamicMapIcon(521.8000, 300.6000, 12.3500, 30, 0, 0, 0, -1, 300.0);
     CreateDynamicMapIcon(2168.5000, -1966.0000, 18.8500, 34, 0, 0, 0, -1, 300.0);
     CreateDynamicObject(13272, 480.0000, 760.0000, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 200.0, 200.0);     // Orekhov (world 5)
-    CreateDynamicObject(13273, 2420.0000, -1900.0000, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 200.0, 200.0);  // Tambov (world 8)
-    CreateDynamicObject(13274, 1815.0000, 1698.0000, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 200.0, 200.0);  // Batyrevo
-    CreateDynamicObject(13275, 225.0000, 121.0000, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 200.0, 200.0);    // Lytkarino
+    CreateDynamicObject(3993, 2418.0055, -1908.6358, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(3994, 2418.0055, -1908.6358, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(3995, 2418.0055, -1908.6358, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(3996, 2418.0055, -1908.6358, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVAFAC tambov: PRIVATE interior (old 13273)
+    CreateDynamicObject(3985, 1814.5148, 1687.8016, 1499.9917, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(3986, 1814.5148, 1687.8016, 1499.9917, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(3987, 1814.5148, 1687.8016, 1499.9917, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(3988, 1814.5148, 1687.8016, 1499.9917, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVAFAC batyrevo: PRIVATE interior (old 13274)
+    CreateDynamicObject(3989, 228.3009, 107.9042, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(3990, 228.3009, 107.9042, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(3991, 228.3009, 107.9042, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); CreateDynamicObject(3992, 228.3009, 107.9042, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0); // NOVAFAC lytkarino: PRIVATE interior (old 13275)
     NovaBatyrevoIn = CreatePickup(1273, 23, 1815.6300, 1703.2000, 15.5200, 0);
-    NovaBatyrevoOut = CreatePickup(1272, 23, 1815.0000, 1690.7000, 1501.0000, 1);
+    NovaBatyrevoOut = CreatePickup(1272, 23, 1815.0000, 1690.9826, 1501.0000, 1);
     NovaLytkarinoIn = CreatePickup(1273, 23, 225.1600, 126.0000, 12.9500, 0);
-    NovaLytkarinoOut = CreatePickup(1272, 23, 225.0000, 113.7000, 1501.0000, 1);
+    NovaLytkarinoOut = CreatePickup(1272, 23, 225.0000, 113.5214, 1501.0000, 1);
     CreateDynamic3DTextLabel("{4A7BFF}BATYREVO OCG\n{FFFFFF}Enter base", 0x4A7BFFFF, 1815.6300, 1703.2000, 16.3200, 10.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 0, 0, 0);
-    CreateDynamic3DTextLabel("{4A7BFF}BATYREVO OCG\n{FFFFFF}Exit base", 0x4A7BFFFF, 1815.0000, 1690.7000, 1501.8000, 8.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 0, 1, -1);
+    CreateDynamic3DTextLabel("{4A7BFF}BATYREVO OCG\n{FFFFFF}Exit base", 0x4A7BFFFF, 1815.0000, 1690.9826, 1501.8000, 8.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 0, 1, -1);
     CreateDynamic3DTextLabel("{E0B050}LYTKARINO OCG\n{FFFFFF}Enter base", 0xE0B050FF, 225.1600, 126.0000, 13.7500, 10.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 0, 0, 0);
-    CreateDynamic3DTextLabel("{E0B050}LYTKARINO OCG\n{FFFFFF}Exit base", 0xE0B050FF, 225.0000, 113.7000, 1501.8000, 8.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 0, 1, -1);
+    CreateDynamic3DTextLabel("{E0B050}LYTKARINO OCG\n{FFFFFF}Exit base", 0xE0B050FF, 225.0000, 113.5214, 1501.8000, 8.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 0, 1, -1);
     CreateDynamicMapIcon(1815.6300, 1703.2000, 15.5200, 55, 0x4A7BFFFF, 0, 0, -1, 250.0);
     CreateDynamicMapIcon(225.1600, 126.0000, 12.9500, 55, 0xE0B050FF, 0, 0, -1, 250.0);
     // NOVA admin zone (command centre), every world
@@ -60309,8 +60322,14 @@ stock Nova_ProgInit()
     NovaVil_Build(); // NOVA: cottages for the empty house plots
     NovaF2_Init(); // NOVA plates, oil job, vehicle menu, injuries
     VW_Init(); // NOVA Van War
+    FW_Init(); // NOVA Family War
+    DR_Init(); // NOVA Drom
+    ND_Init(); // NOVA Daily: event points
+    AU_Init(); // NOVA Auction
+    JC_Init(); // NOVA Job Center
     NAR_Load(); // NOVA arenas
     NCITY_Load(); // NOVA city
+    NHL_Build(); // NOVA HILLS casino + colony
     Ad_Load(); // NOVA ad screen
 }
 
@@ -60348,6 +60367,8 @@ public Nova_OnProgLoad(playerid, acc)
     DeletePVar(playerid, "NovaNewAcc");
     NovaPLoaded[playerid] = 1;
     NB_LoadXp(playerid);
+    ND_Load(playerid);
+    AU_Login(playerid);
     NY_Load(playerid);
     NF_Load(playerid);
     SetTimerEx("Nova_LoginPopups", 6000, false, "i", playerid);
@@ -60368,7 +60389,7 @@ public Nova_LoginPopups(playerid)
 {
     if(!IsPlayerConnected(playerid) || !NovaPLoaded[playerid]) return 1;
     if(NovaTut[playerid] == 0 && PI[playerid][pLevel] <= 2) return Nova_ShowTut(playerid);
-    if(NovaDLast[playerid] != Nova_Today()) return Nova_ShowDaily(playerid);
+    if(NovaDLast[playerid] != Nova_Today()) return ND_Open(playerid);
     return 1;
 }
 
@@ -60415,6 +60436,7 @@ stock Nova_ClaimDaily(playerid)
     Nova_RewardText(d, r, sizeof r);
     format(msg, sizeof msg, "{33AA33}[Daily]{FFFFFF} Day %d reward: {FFCD00}%s{FFFFFF}. Come back tomorrow!", d + 1, r);
     SendClientMessage(playerid, -1, msg);
+    ND_AddEP(playerid, 5);
     return 1;
 }
 
@@ -60478,7 +60500,7 @@ public Nova_ProgTick()
 CMD:daily(playerid)
 {
     if(!gPlayerLogged[playerid]) return 1;
-    return Nova_ShowDaily(playerid);
+    return ND_Open(playerid);
 }
 
 CMD:tutorial(playerid)
@@ -62370,6 +62392,7 @@ stock NP_Task(playerid, type, n = 1)
             new m[128]; format(m, sizeof m, "{9B6BFF}[NOVA PASS]{FFFFFF} Daily task done: {FFCD00}%s{FFFFFF} (+300 XP)", NP_TaskName[type]);
             SendClientMessage(playerid, -1, m);
             NP_AddXp(playerid, 300);
+            ND_AddEP(playerid, (NP_TDone[playerid] == 7) ? 30 : 10);
         }
     }
     NF_Save(playerid);
@@ -62617,6 +62640,7 @@ stock NF_HouseNear(playerid, &Float:x, &Float:y, &Float:z)
     new h = PI[playerid][pPhousekey];
     if(h == 255 || h < 0) return 0;
     x = HouseInfo[h][hEntrancex]; y = HouseInfo[h][hEntrancey]; z = HouseInfo[h][hEntrancez];
+    if(NH_InOwnGarage(playerid)) return 1; // NOVA HOUSES: inside the garage
     return IsPlayerInRangeOfPoint(playerid, 40.0, x, y, z);
 }
 
@@ -62668,6 +62692,16 @@ stock NF_GarageTake(playerid, ocid)
     new v = GetPlayerOwnableCar(playerid);
     if(v == INVALID_VEHICLE_ID) return SendClientMessage(playerid, -1, "{FF6347}[GARAGE] Could not take this car out. Try again.");
     new Float:a; GetPlayerFacingAngle(playerid, a);
+    if(NH_InOwnGarage(playerid))   // NOVA HOUSES: drive out of the garage - car waits at the house, you sit in it
+    {
+        new h = PI[playerid][pPhousekey]; NH_ClearCars(playerid);
+        new Float:cx = HouseInfo[h][hCarx], Float:cy = HouseInfo[h][hCary], Float:cz = HouseInfo[h][hCarz], Float:ca = HouseInfo[h][hCarc];
+        if(cx == 0.0 && cy == 0.0) { cx = x + 4.0; cy = y; cz = z + 0.5; ca = 0.0; }
+        SetPlayerInteriorEx(playerid, 0); SetPlayerVirtualWorldEx(playerid, 0);
+        SetVehiclePos(v, cx, cy, cz + 0.3); SetVehicleZAngle(v, ca); SetVehicleVirtualWorld(v, 0); LinkVehicleToInterior(v, 0);
+        SetPPos(playerid, cx, cy, cz + 1.0); PutPlayerInVehicle(playerid, v, 0); SetPVarInt(playerid, "ExitHouse", 1);
+        return SendClientMessage(playerid, -1, "{7CFC00}[GARAGE]{FFFFFF} You drove out of your garage.");
+    }
     SetVehiclePos(v, x + 4.0 * floatsin(-a, degrees), y + 4.0 * floatcos(-a, degrees), z + 0.5);
     SetVehicleZAngle(v, a);
     SetVehicleVirtualWorld(v, GetPlayerVirtualWorld(playerid)); LinkVehicleToInterior(v, GetPlayerInterior(playerid));
@@ -63442,10 +63476,64 @@ stock NovaInj_Tick(playerid)
     }
     return 1;
 }
+// =====================================================================================
+//  NOVA DAMAGE SYSTEM: where you are hit matters (real-life style), on top of the bleeding above.
+//   Head  -> concussion: blurred/shaky screen 25 s, more damage for weak hats... (screen effect only)
+//   Torso -> bleeding starts at once (the NI bleeding above), even with high HP
+//   Arm   -> shaky aim 60 s (weapon skill low)
+//   Leg   -> limp 60 s: running makes you stumble
+//  Healed by: HP back to 60+ (medic, hospital, food) or the time running out. Not in wars/arenas.
+// =====================================================================================
+new DM_Head[MAX_PLAYERS], DM_Arm[MAX_PLAYERS], DM_Leg[MAX_PLAYERS], DM_Msg[MAX_PLAYERS];
+stock DM_Skip(playerid) return (NF_Match[playerid] != -1 || VW_IsIn(playerid));
+stock DM_ArmSkill(playerid, lvl) { for(new s = 0; s <= 10; s++) SetPlayerSkillLevel(playerid, s, lvl); return 1; }
+stock DM_Clear(playerid)
+{
+    if(DM_Head[playerid]) SetPlayerDrunkLevel(playerid, 0);
+    if(DM_Arm[playerid] && IsPlayerConnected(playerid)) DM_ArmSkill(playerid, 999);
+    DM_Head[playerid] = DM_Arm[playerid] = DM_Leg[playerid] = 0;
+    return 1;
+}
+public OnPlayerTakeDamage(playerid, issuerid, Float:amount, weaponid, bodypart)
+{
+    if(!gPlayerLogged[playerid] || DM_Skip(playerid) || amount < 3.0) return 1;
+    if(issuerid == INVALID_PLAYER_ID && weaponid != 49 && weaponid != 54) return 1;   // only people, cars and falls
+    new now = gettime(), msg[96];
+    msg[0] = EOS;
+    switch(bodypart)
+    {
+        case 9:  { if(!DM_Head[playerid]) format(msg, sizeof msg, "HEAD: concussion, your vision is blurred"); DM_Head[playerid] = now + 25; SetPlayerDrunkLevel(playerid, 6000); }
+        case 3, 4: { if(!NI_Hurt[playerid]) { NI_Hurt[playerid] = 1; NI_Tick[playerid] = 0; format(msg, sizeof msg, "BODY: you are bleeding"); } }
+        case 5, 6: { if(!DM_Arm[playerid]) { DM_ArmSkill(playerid, 150); format(msg, sizeof msg, "ARM: your aim is shaking"); } DM_Arm[playerid] = now + 60; }
+        case 7, 8: { if(!DM_Leg[playerid]) format(msg, sizeof msg, "LEG: you are limping, don't run"); DM_Leg[playerid] = now + 60; }
+    }
+    if(weaponid == 54 && amount >= 15.0) { if(!DM_Leg[playerid]) format(msg, sizeof msg, "FALL: you hurt your leg"); DM_Leg[playerid] = now + 45; }
+    if(msg[0] && now - DM_Msg[playerid] > 3) { DM_Msg[playerid] = now; new m[144]; format(m, sizeof m, "{FF6347}[INJURY]{FFFFFF} %s. A medic or 60+ HP heals it.", msg); SendClientMessage(playerid, -1, m); }
+    return 1;
+}
+stock DM_Tick(playerid)   // every second, from NovaInj_Timer
+{
+    if(!DM_Head[playerid] && !DM_Arm[playerid] && !DM_Leg[playerid]) return 1;
+    new now = gettime(), Float:h; GetPlayerHealth(playerid, h);
+    if(h >= 60.0 || DM_Skip(playerid)) { DM_Clear(playerid); return SendClientMessage(playerid, -1, "{7CFC00}[INJURY]{FFFFFF} Your injuries are treated."); }
+    if(DM_Head[playerid] && now >= DM_Head[playerid]) { DM_Head[playerid] = 0; SetPlayerDrunkLevel(playerid, 0); }
+    if(DM_Arm[playerid] && now >= DM_Arm[playerid]) { DM_Arm[playerid] = 0; DM_ArmSkill(playerid, 999); }
+    if(DM_Leg[playerid])
+    {
+        if(now >= DM_Leg[playerid]) DM_Leg[playerid] = 0;
+        else if(GetPlayerState(playerid) == PLAYER_STATE_ONFOOT && GetPlayerSpecialAction(playerid) == SPECIAL_ACTION_NONE)
+        {
+            new Float:vx, Float:vy, Float:vz; GetPlayerVelocity(playerid, vx, vy, vz);
+            if(vx * vx + vy * vy > 0.018 && random(3) == 0) ApplyAnimation(playerid, "PED", "KO_shot_stom", 4.1, 0, 1, 1, 0, 600, 1);   // stumble when running
+        }
+    }
+    return 1;
+}
+
 forward NovaInj_Timer();
 public NovaInj_Timer()
 {
-    foreach(Player, i) if(gPlayerLogged[i]) NovaInj_Tick(i);
+    foreach(Player, i) if(gPlayerLogged[i]) { NovaInj_Tick(i); DM_Tick(i); }
     return 1;
 }
 
@@ -63460,11 +63548,13 @@ stock NovaF2_Disconnect(playerid)
 {
     NovaOil_Stop(playerid, 0);
     NI_Hurt[playerid] = 0;
+    DM_Head[playerid] = DM_Arm[playerid] = DM_Leg[playerid] = 0;
 }
 stock NovaF2_Death(playerid)
 {
     NovaOil_Stop(playerid, 1);
     NI_Hurt[playerid] = 0;
+    DM_Clear(playerid);
 }
 stock NovaF2_Dialog(playerid, dialogid, response, listitem, inputtext[])
 {
@@ -63659,6 +63749,7 @@ stock VW_OnDeath(playerid, killerid)
     if(VW_State == 2 || VW_State == 3) VW_Kick(playerid, "you died");
     return 1;
 }
+stock VW_IsIn(playerid) return VW_In[playerid] ? 1 : 0;
 stock VW_OnDisc(playerid) { VW_In[playerid] = false; VW_Out[playerid] = false; VW_TeamOf[playerid] = 0; return 1; }
 stock VW_OnVehDeath(vehicleid)
 {
@@ -63777,6 +63868,8 @@ cmd:delarena(playerid, params[])
     else return SendClientMessage(playerid, -1, "Use: /delarena vanwar | famwar");
     NAR_Save(); return SendClientMessage(playerid, 0x33AA33FF, "[NOVA] Arena removed.");
 }
+
+#include "nova_hills.inc"
 
 // =====================================================================================
 //  NOVA CITY (new models 3825-3834 from nova.img): /buildcasino, /buildcolony, /buildroad, /delcity
@@ -64079,4 +64172,2116 @@ stock Ad_Dialog(playerid, dialogid, response, listitem, const inputtext[])
         }
     }
     return 0;
+}
+
+// =====================================================================================
+//  NOVA HOUSES: 5 class interiors (many rooms), 3 furniture levels, real garages
+//  models 3850-3873 (nova.img): shells 3850+class, furniture 3855+class*3+level, garages 3870+class-1
+// =====================================================================================
+#define NH_DLG_FURN     32800
+#define NH_DLG_FURN_PAY 32801
+new const Float:NH_EXIT[5][3] = {
+    {-2399.8000, -2795.9000, 1599.7200},
+    {-2250.4000, -2798.3000, 1599.7100},
+    {855.6690, 2582.9120, 1551.3200},
+    {-2102.3000, -2797.9000, 1598.2500},
+    {964.3292, -2686.5748, 1594.6115}
+};
+new const Float:NH_ORIG[5][3] = {
+    {-2400.0000, -2800.0000, 1600.0000},
+    {-2250.0000, -2800.0000, 1600.0000},
+    {859.8690, 2581.8120, 1552.0000},
+    {-2100.0000, -2800.0000, 1600.0000},
+    {960.0292, -2687.1748, 1603.2915}
+};
+new const Float:NH_GEXIT[4][3] = {
+    {-1954.3979, -2790.5845, 1597.6920},
+    {-1954.3979, -2790.5845, 1597.6920},
+    {-1803.1837, -2801.1190, 1601.0000},
+    {-1803.1837, -2801.1190, 1601.0000}
+};
+new const Float:NH_GORIG[4][3] = {
+    {-1950.0000, -2800.0000, 1600.0000},
+    {-1950.0000, -2800.0000, 1600.0000},
+    {-1800.0000, -2800.0000, 1600.0000},
+    {-1800.0000, -2800.0000, 1600.0000}
+};
+new const Float:NH_SPOT[4][16][4] = {
+    {{-1945.6021, -2809.3103, 1597.4920, 0.0000}, {-1954.3979, -2808.4186, 1597.4920, 0.0000}, {-1944.9255, -2790.5845, 1597.4920, 0.0000}, {-1957.7809, -2793.2596, 1597.5544, 0.0000}, {-1942.2191, -2806.6352, 1597.4920, 0.0000}, {-1958.4575, -2806.6352, 1597.4920, 0.0000}, {-1943.5723, -2795.0430, 1597.4920, 0.0000}, {-1957.7809, -2811.0937, 1597.5544, 0.0000}, {-1958.4575, -2799.5015, 1597.4920, 0.0000}, {-1949.6617, -2790.5845, 1597.5544, 0.0000}, {-1958.4575, -2788.8011, 1597.4920, 0.0000}, {-1950.3383, -2810.2020, 1597.5544, 0.0000}, {-1941.5425, -2811.0937, 1597.4920, 0.0000}, {-1941.5425, -2801.2850, 1597.4920, 0.0000}, {-1955.7511, -2803.0684, 1597.4920, 0.0000}, {0.0000, 0.0000, 0.0000, 0.0000}},
+    {{-1945.6021, -2809.3103, 1597.4920, 0.0000}, {-1954.3979, -2808.4186, 1597.4920, 0.0000}, {-1944.9255, -2790.5845, 1597.4920, 0.0000}, {-1957.7809, -2793.2596, 1597.5544, 0.0000}, {-1942.2191, -2806.6352, 1597.4920, 0.0000}, {-1958.4575, -2806.6352, 1597.4920, 0.0000}, {-1943.5723, -2795.0430, 1597.4920, 0.0000}, {-1957.7809, -2811.0937, 1597.5544, 0.0000}, {-1958.4575, -2799.5015, 1597.4920, 0.0000}, {-1949.6617, -2790.5845, 1597.5544, 0.0000}, {-1958.4575, -2788.8011, 1597.4920, 0.0000}, {-1950.3383, -2810.2020, 1597.5544, 0.0000}, {-1941.5425, -2811.0937, 1597.4920, 0.0000}, {-1941.5425, -2801.2850, 1597.4920, 0.0000}, {-1955.7511, -2803.0684, 1597.4920, 0.0000}, {0.0000, 0.0000, 0.0000, 0.0000}},
+    {{-1795.1353, -2801.8285, 1600.8087, 0.0000}, {-1785.7454, -2801.1190, 1600.8000, 0.0000}, {-1787.0868, -2807.5045, 1600.8000, 0.0000}, {-1792.4525, -2807.5045, 1600.8000, 0.0000}, {-1791.1111, -2800.4095, 1600.8000, 0.0000}, {-1801.8423, -2796.8620, 1600.8000, 0.0000}, {-1805.8665, -2807.5045, 1600.8087, 0.0000}, {-1796.4767, -2796.8620, 1600.8000, 0.0000}, {-1796.4767, -2806.0855, 1600.8000, 0.0000}, {-1800.5009, -2810.3425, 1600.8087, 0.0000}, {-1787.0868, -2796.8620, 1600.8000, 0.0000}, {-1791.1111, -2811.7615, 1600.8000, 0.0000}, {-1791.1111, -2795.4430, 1600.8000, 0.0000}, {-1783.0626, -2809.6330, 1600.8000, 0.0000}, {-1807.2079, -2802.5380, 1600.8000, 0.0000}, {-1807.2079, -2796.8620, 1600.8000, 0.0000}},
+    {{-1795.1353, -2801.8285, 1600.8087, 0.0000}, {-1785.7454, -2801.1190, 1600.8000, 0.0000}, {-1787.0868, -2807.5045, 1600.8000, 0.0000}, {-1792.4525, -2807.5045, 1600.8000, 0.0000}, {-1791.1111, -2800.4095, 1600.8000, 0.0000}, {-1801.8423, -2796.8620, 1600.8000, 0.0000}, {-1805.8665, -2807.5045, 1600.8087, 0.0000}, {-1796.4767, -2796.8620, 1600.8000, 0.0000}, {-1796.4767, -2806.0855, 1600.8000, 0.0000}, {-1800.5009, -2810.3425, 1600.8087, 0.0000}, {-1787.0868, -2796.8620, 1600.8000, 0.0000}, {-1791.1111, -2811.7615, 1600.8000, 0.0000}, {-1791.1111, -2795.4430, 1600.8000, 0.0000}, {-1783.0626, -2809.6330, 1600.8000, 0.0000}, {-1807.2079, -2802.5380, 1600.8000, 0.0000}, {-1807.2079, -2796.8620, 1600.8000, 0.0000}}
+};
+new const NH_GSLOTS[4] = {2, 4, 8, 16};
+new const NH_PV[5] = {1, 1, 1, 1, 1};   // 1 = PRIVATE interior with its own furniture
+new const NH_GMOD[4][3] = {{3883, 0, 0}, {0, 0, 0}, {3884, 3885, 3886}, {0, 0, 0}};
+new const NH_GMODN[4] = {1, 0, 3, 0};
+new const NH_CLASS_NAME[5][] = {"Poor house", "Economy flat", "Middle house", "Premium house", "Luxury villa"};
+new const NH_PRICE[5][2] = {{60000, 150000}, {120000, 300000}, {300000, 750000}, {600000, 1500000}, {1200000, 3000000}};   // $ for Lv2, Lv3
+new const NH_PRICE_NC[5][2] = {{100, 250}, {200, 500}, {400, 900}, {700, 1500}, {1000, 2500}};                              // or NC
+new NH_Furn[MAX_HOUSES + 6], NH_FurnObj[MAX_HOUSES + 6] = {-1, ...};
+new NH_GCar[MAX_PLAYERS][16], NH_GCars[MAX_PLAYERS], NH_InGarage[MAX_PLAYERS] = {-1, ...};
+
+stock NH_Class(h)
+{
+    new c = HouseInfo[h][hKlass];
+    if(c < 0) c = 0;
+    if(c > 4) c = 4;
+    return c;
+}
+stock NH_Apply(h)   // called while the houses load: every house uses the new interior of its class
+{
+    new c = NH_Class(h);
+    HouseInfo[h][hInt] = 1;
+    HouseInfo[h][hExitx] = NH_EXIT[c][0]; HouseInfo[h][hExity] = NH_EXIT[c][1]; HouseInfo[h][hExitz] = NH_EXIT[c][2];
+    return 1;
+}
+stock NH_Init()
+{
+    for(new c = 0; c < 5; c++) if(!NH_PV[c]) CreateDynamicObject(3850 + c, NH_ORIG[c][0], NH_ORIG[c][1], NH_ORIG[c][2], 0.0, 0.0, 0.0, -1, -1, -1, 250.0, 250.0);
+    // PRIVATE interiors, cheap to rich: village house, old flat, new flat, big house, villa (dom)
+    CreateDynamicObject(3880, NH_ORIG[0][0], NH_ORIG[0][1], NH_ORIG[0][2], 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0);
+    CreateDynamicObject(3881, NH_ORIG[1][0], NH_ORIG[1][1], NH_ORIG[1][2], 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0);
+    CreateDynamicObject(3879, NH_ORIG[2][0], NH_ORIG[2][1], NH_ORIG[2][2], 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0);
+    CreateDynamicObject(3882, NH_ORIG[3][0], NH_ORIG[3][1], NH_ORIG[3][2], 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0);
+    CreateDynamicObject(3877, NH_ORIG[4][0], NH_ORIG[4][1], NH_ORIG[4][2], 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0);
+    CreateDynamicObject(3878, NH_ORIG[4][0], NH_ORIG[4][1], NH_ORIG[4][2], 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0);
+    for(new g = 0; g < 4; g++)
+    {
+        if(g == 0 || g == 2) for(new k = 0; k < NH_GMODN[g]; k++) CreateDynamicObject(NH_GMOD[g][k], NH_GORIG[g][0], NH_GORIG[g][1], NH_GORIG[g][2], 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0);
+        CreateDynamic3DTextLabel("{FFCD00}GARAGE\n{FFFFFF}'ALT' - exit\n/garage - my cars", -1, NH_GEXIT[g][0], NH_GEXIT[g][1], NH_GEXIT[g][2] + 0.6, 9.0);
+    }
+    for(new c = 0; c < 5; c++) CreateDynamic3DTextLabel("{B26BFF}/furniture{FFFFFF} - upgrade furniture", -1, NH_EXIT[c][0], NH_EXIT[c][1] + 1.0, NH_EXIT[c][2] + 0.3, 6.0);
+    mysql_tquery(connects, "ALTER TABLE `house` ADD `hFurn` INT NOT NULL DEFAULT 0", "", "");
+    mysql_tquery(connects, "SELECT `hID`, `hFurn` FROM `house` ORDER BY `hID` ASC", "NH_OnFurn", "");
+    return 1;
+}
+forward NH_OnFurn();
+public NH_OnFurn()
+{
+    new rows = cache_get_row_count();
+    for(new h = 0; h < TOTALHOUSE; h++) NH_Furn[h] = 0;
+    for(new i = 0; i < rows; i++)
+    {
+        new id = cache_get_row_int(i, 0), lv = cache_get_row_int(i, 1);
+        for(new h = 0; h < TOTALHOUSE; h++) if(HouseInfo[h][hID] == id) { NH_Furn[h] = (lv < 0) ? 0 : ((lv > 2) ? 2 : lv); break; }
+    }
+    for(new h = 0; h < TOTALHOUSE; h++) NH_PlaceFurn(h);
+
+    printf("[NOVA HOUSES] interiors + furniture ready for %d houses", TOTALHOUSE);
+    return 1;
+}
+stock NH_PlaceFurn(h)
+{
+    if(NH_FurnObj[h] != -1 && IsValidDynamicObject(NH_FurnObj[h])) DestroyDynamicObject(NH_FurnObj[h]);
+    new c = NH_Class(h);
+    if(NH_PV[c]) { NH_FurnObj[h] = -1; return 1; }
+    NH_FurnObj[h] = CreateDynamicObject(3855 + c * 3 + NH_Furn[h], NH_ORIG[c][0], NH_ORIG[c][1], NH_ORIG[c][2], 0.0, 0.0, 0.0, h + 50, -1, -1, 250.0, 250.0);
+    return 1;
+}
+
+// ---------------- furniture upgrade
+stock NH_MyHouseHere(playerid)
+{
+    new h = PI[playerid][pPhousekey];
+    if(h == 255 || h < 0 || h >= MAX_HOUSES) return -1;
+    if(GetPlayerVirtualWorld(playerid) != h + 50) return -1;
+    new c = NH_Class(h);
+    if(!IsPlayerInRangeOfPoint(playerid, 40.0, NH_ORIG[c][0], NH_ORIG[c][1], NH_ORIG[c][2])) return -1;
+    return h;
+}
+cmd:furniture(playerid)
+{
+    new h = NH_MyHouseHere(playerid);
+    if(h == -1) return SendClientMessage(playerid, -1, "{AFAFAF}Use this inside your own house.");
+    new c = NH_Class(h), lv = NH_Furn[h], s[600];
+    if(NH_PV[c]) return SendClientMessage(playerid, -1, "{7CFC00}[HOUSE]{FFFFFF} This house comes fully furnished - nothing to upgrade.");
+    format(s, sizeof s, "{FFFFFF}House: {B26BFF}%s\n{FFFFFF}Furniture now: {FFCD00}Level %d / 3\n\n", NH_CLASS_NAME[c], lv + 1);
+    if(lv >= 2) { strcat(s, "{7CFC00}Your furniture is already the best (Level 3)."); return ShowPlayerDialog(playerid, NH_DLG_FURN, DIALOG_STYLE_MSGBOX, "{FFFFFF}Furniture", s, "OK", ""); }
+    new t[200];
+    format(t, sizeof t, "{FFFFFF}Upgrade to {FFCD00}Level %d{FFFFFF}: new sofa, TV, beds, kitchen, lights%s\n\nPay with money: {7CFC00}$%d\n{FFFFFF}or with Nova Coin: {B26BFF}%d NC", lv + 2, (lv + 1 == 2) ? (", plants, art") : (""), NH_PRICE[c][lv], NH_PRICE_NC[c][lv]);
+    strcat(s, t);
+    return ShowPlayerDialog(playerid, NH_DLG_FURN, DIALOG_STYLE_MSGBOX, "{FFFFFF}Furniture upgrade", s, "$ Money", "NC");
+}
+alias:furniture("mebel", "furn");
+stock NH_Dialog(playerid, dialogid, response, listitem)
+{
+    #pragma unused listitem
+    if(dialogid != NH_DLG_FURN) return 1;
+    new h = NH_MyHouseHere(playerid);
+    if(h == -1) return 1;
+    new c = NH_Class(h), lv = NH_Furn[h];
+    if(lv >= 2) return 1;
+    if(response)
+    {
+        if(GetPlayerMoneyEx(playerid) < NH_PRICE[c][lv]) return SendClientMessage(playerid, -1, "{FF6347}Not enough money.");
+        GivePlayerMoneyEx(playerid, -NH_PRICE[c][lv], "Furniture upgrade");
+    }
+    else
+    {
+        if(PI[playerid][pCoins] < NH_PRICE_NC[c][lv]) return SendClientMessage(playerid, -1, "{FF6347}Not enough NC.");
+        PI[playerid][pCoins] -= NH_PRICE_NC[c][lv]; UpdatePlayerData(playerid, "pCoins", PI[playerid][pCoins]);
+    }
+    NH_Furn[h] = lv + 1; NH_PlaceFurn(h);
+    new q[128]; format(q, sizeof q, "UPDATE `house` SET `hFurn` = %d WHERE `hID` = %d", NH_Furn[h], HouseInfo[h][hID]); mysql_tquery(connects, q, "", "");
+    format(q, sizeof q, "{7CFC00}[HOUSE]{FFFFFF} New furniture installed: {FFCD00}Level %d{FFFFFF}.", NH_Furn[h] + 1);
+    return SendClientMessage(playerid, -1, q);
+}
+
+// ---------------- garage: walk in, see every car you own parked in its slot
+stock NH_EnterGarage(playerid, house)
+{
+    new c = NH_Class(house);
+    if(c == 0) return SendClientMessage(playerid, -1, "{AFAFAF}A poor house has no garage. Buy an Economy flat or better.");
+    new g = c - 1;
+    NH_ClearCars(playerid);
+    SetPlayerInteriorEx(playerid, 1);
+    SetPlayerVirtualWorldEx(playerid, house + 50);
+    SetPPos(playerid, NH_GEXIT[g][0], NH_GEXIT[g][1], NH_GEXIT[g][2]);
+    SetPlayerFacingAngle(playerid, 0.0);
+    TogglePlayerControllable(playerid, false);
+    SetTimerEx("UnFreez", 2900, 0, "d", playerid);
+    SetCameraBehindPlayer(playerid);
+    NH_InGarage[playerid] = house;
+    new q[128]; format(q, sizeof q, "SELECT `model_id` FROM `ownable_cars` WHERE `owner_id` = %d ORDER BY `id` LIMIT %d", GetPlayerAccountID(playerid), NH_GSLOTS[g]);
+    mysql_tquery(connects, q, "NH_OnGarageCars", "ddd", playerid, PI[playerid][pID], house);
+    format(q, sizeof q, "{FFCD00}[GARAGE]{FFFFFF} %d parking slots. Type {FFCD00}/garage{FFFFFF} to drive a car out.", NH_GSLOTS[g]);
+    return SendClientMessage(playerid, -1, q);
+}
+forward NH_OnGarageCars(playerid, acc, house);
+public NH_OnGarageCars(playerid, acc, house)
+{
+    if(!IsPlayerConnected(playerid) || PI[playerid][pID] != acc || NH_InGarage[playerid] != house) return 1;
+    new g = NH_Class(house) - 1, rows = cache_get_row_count();
+    if(g < 0) return 1;
+    for(new i = 0; i < rows && i < NH_GSLOTS[g]; i++)
+    {
+        new model = cache_get_row_int(i, 0);
+        if(model < 400) continue;
+        new v = CreateVehicle(model, NH_SPOT[g][i][0], NH_SPOT[g][i][1], NH_SPOT[g][i][2], NH_SPOT[g][i][3], -1, -1, -1);
+        if(v == INVALID_VEHICLE_ID) continue;
+        SetVehicleVirtualWorld(v, house + 50); LinkVehicleToInterior(v, 1);
+        new en, li, al, dr, bo, bt, ob; GetVehicleParamsEx(v, en, li, al, dr, bo, bt, ob); SetVehicleParamsEx(v, 0, 1, 0, 1, bo, bt, ob);
+        NH_GCar[playerid][NH_GCars[playerid]++] = v;
+    }
+    return 1;
+}
+stock NH_ClearCars(playerid)
+{
+    for(new i = 0; i < NH_GCars[playerid]; i++) if(NH_GCar[playerid][i] != INVALID_VEHICLE_ID) DestroyVehicle(NH_GCar[playerid][i]);
+    NH_GCars[playerid] = 0; NH_InGarage[playerid] = -1;
+    return 1;
+}
+stock NH_AtGarageExit(playerid, h)   // old garage point or the new garage door of house h
+{
+    if(GetPlayerVirtualWorld(playerid) != h + 50) return 0;
+    new ok = IsPlayerInRangeOfPoint(playerid, 3.0, -1026.7469, -2611.7305, 18.6245);
+    new c = NH_Class(h);
+    if(!ok && c > 0) ok = IsPlayerInRangeOfPoint(playerid, 3.0, NH_GEXIT[c - 1][0], NH_GEXIT[c - 1][1], NH_GEXIT[c - 1][2]);
+    if(ok) NH_ClearCars(playerid);
+    return ok;
+}
+stock NH_InOwnGarage(playerid)
+{
+    new h = PI[playerid][pPhousekey];
+    if(h == 255 || h < 0 || NH_InGarage[playerid] != h || GetPlayerVirtualWorld(playerid) != h + 50) return 0;
+    return 1;
+}
+stock NH_PrivateCasino()
+{
+    CreateDynamicObject(3874, 2000.0000, 2000.0000, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0);
+    CreateDynamicObject(3875, 2000.0000, 2000.0000, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0);
+    CreateDynamicObject(3876, 2000.0000, 2000.0000, 1500.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0);
+    return 1;
+}
+
+
+// ---------------- NOVA WAREHOUSE DELIVERY: real Nova points (admin can move each: /setwarehouse <key>)
+stock NWH_Idx(const key[]) { for(new i = 0; i < NWH_N; i++) if(!strcmp(key, NWH_Key[i], true)) return i; return -1; }
+stock NWH_CP(playerid, idx, Float:r = 8.0) return SetPlayerCheckpoint(playerid, NWH_Pos[idx][0], NWH_Pos[idx][1], NWH_Pos[idx][2], r);
+stock NWH_Near(playerid, idx, Float:r = 12.0) return IsPlayerInRangeOfPoint(playerid, r, NWH_Pos[idx][0], NWH_Pos[idx][1], NWH_Pos[idx][2]);
+stock NWH_Init()
+{
+    mysql_tquery(connects, "SELECT `name`,`x`,`y`,`z` FROM `nova_points` WHERE `name` LIKE 'wh_%'", "NWH_OnLoad", "");
+    return 1;
+}
+forward NWH_OnLoad();
+public NWH_OnLoad()
+{
+    new rows = cache_num_rows(), nm[32];
+    for(new r = 0; r < rows; r++)
+    {
+        cache_get_field_content(r, "name", nm, connects, sizeof nm);
+        if(!strcmp(nm, "wh_mats_port", true)) { new v[24]; cache_get_field_content(r, "x", v, connects, sizeof v); NWO_Port = floatround(floatstr(v)); continue; }
+        if(!strcmp(nm, "wh_mats_tambov", true)) { new v[24]; cache_get_field_content(r, "x", v, connects, sizeof v); tambovmats = floatround(floatstr(v)); continue; }
+        new i = NWH_Idx(nm[3]); if(i == -1) continue;
+        new v[24];
+        cache_get_field_content(r, "x", v, connects, sizeof v); NWH_Pos[i][0] = floatstr(v);
+        cache_get_field_content(r, "y", v, connects, sizeof v); NWH_Pos[i][1] = floatstr(v);
+        cache_get_field_content(r, "z", v, connects, sizeof v); NWH_Pos[i][2] = floatstr(v);
+    }
+    return 1;
+}
+stock NWH_SaveTambov() { new q[160]; format(q, sizeof q, "REPLACE INTO `nova_points` (`name`,`x`,`y`,`z`) VALUES ('wh_mats_tambov', %d, 0, 0)", tambovmats); mysql_tquery(connects, q, "", ""); }
+stock NWH_Pay(playerid, const where[])
+{
+    GiveMoney(playerid, NWH_PAY);
+    new t[144]; format(t, sizeof t, "[WAREHOUSE]{FFFFFF} Delivered to %s. Pay: {33AA33}%d rub", where, NWH_PAY);
+    return SendClientMessage(playerid, 0x9BC35AFF, t);
+}
+// add up to 5000 from the truck into a warehouse with the given cap; returns amount moved (0 = full or empty truck)
+stock NWH_Drop(tmpcar, &stock_, cap)
+{
+    new id = GetVehicleData(tmpcar, V_ACTION_ID), have = MatHaul[id][mLoad];
+    if(have <= 0) return 0;
+    new room = cap - stock_; if(room <= 0) return 0;
+    new mv = have; if(mv > 5000) mv = 5000; if(mv > room) mv = room;
+    MatHaul[id][mLoad] -= mv; stock_ += mv; return mv;
+}
+
+// ---------------- NOVA SUPPLY ORDERS (GM-style): City Hall leader orders -> Army KamAZ loads at the army port -> delivers to the faction; OCG can rob the truck
+stock NWO_Stock(t)
+{
+    switch(t) { case 0: return lspdmatbi; case 1: return fbimats; case 2: return sfpdmats; case 3: return lvpdmats; case 4: return armmatsf; }
+    return 0;
+}
+stock NWO_Add(t, amt)
+{
+    new mv = 50000 - NWO_Stock(t); if(mv > amt) mv = amt; if(mv < 0) mv = 0;
+    switch(t)
+    {
+        case 0: { lspdmatbi += mv; SetOtherInt("lspdmatbi", lspdmatbi); }
+        case 1: { fbimats += mv; SetOtherInt("fbimats", fbimats); }
+        case 2: { sfpdmats += mv; SetOtherInt("sfpdmats", sfpdmats); }
+        case 3: { lvpdmats += mv; SetOtherInt("lvpdmats", lvpdmats); }
+        case 4: { armmatsf += mv; SetOtherInt("armmatsf", armmatsf); }
+    }
+    return mv;
+}
+stock NWO_Army(playerid) return (PI[playerid][pMember] == 19 || PI[playerid][pMember] == 3 || PI[playerid][pLeader] == 19 || PI[playerid][pLeader] == 3);
+stock NWO_Gov(playerid) return (PI[playerid][pLeader] == 7 || PI[playerid][pLeader] == 26);
+stock NWO_ToArmy(const t[]) { foreach(new i: Player) if(NWO_Army(i)) SendClientMessage(i, 0x9BC35AFF, t); }
+stock NWO_ToGov(const t[]) { foreach(new i: Player) if(NWO_Gov(i)) SendClientMessage(i, 0xC2A2DAFF, t); }
+stock NWO_SavePort() { new q[160]; format(q, sizeof q, "REPLACE INTO `nova_points` (`name`,`x`,`y`,`z`) VALUES ('wh_mats_port', %d, 0, 0)", NWO_Port); mysql_tquery(connects, q, "", ""); }
+stock NWO_Free(playerid)
+{
+    if(MatsArmyCar[playerid] >= 20) { MatsArmyCar[playerid] = 0; DisablePlayerCheckpoint(playerid); }
+    NWO_BoxOff(playerid);
+    return 1;
+}
+stock NWO_OrderMenu(playerid)
+{
+    new t[260]; format(t, sizeof t, "{FFFFFF}How many materials to order to the army port?\n(1000 - 50000)\n\nPrice: {FFD700}%d rub{FFFFFF} per material\nTreasury: {33AA33}%d rub{FFFFFF}\nAt the port now: {9BC35A}%d/%d", NWO_PRICE, kazna, NWO_Port, NWO_PORTMAX);
+    return SPD(playerid, NWO_DLG_A, DIALOG_STYLE_INPUT, "Order materials", t, "Order", "Back");
+}
+cmd:order(playerid, params[])
+{
+    if(!NWO_Gov(playerid)) return SendClientMessage(playerid, COLOR_GREY, "Only the City Hall leader can order materials.");
+    return NWO_OrderMenu(playerid);
+}
+stock NWO_ArmyMenu(playerid)
+{
+    new v = GetPlayerVehicleID(playerid); if(!IsAMatsCar(v)) return SendClientMessage(playerid, COLOR_GREY, "Sit in an army KamAZ.");
+    new s[520], have = MatHaul[GetVehicleData(v, V_ACTION_ID)][mLoad];
+    format(s, sizeof s, "Where to go\tWarehouse\n{9BC35A}Army port (load)\t%d/%d\n", NWO_Port, NWO_PORTMAX);
+    for(new t = 0; t < NWO_T; t++) format(s, sizeof s, "%s%s\t%d/50000\n", s, NWO_TName[t], NWO_Stock(t));
+    new h[48]; format(h, sizeof h, "KamAZ: %d/%d materials", have, NWO_TRUCK);
+    return SPD(playerid, NWO_DLG_L, DIALOG_STYLE_TABLIST_HEADERS, h, s, "Go", "Close");
+}
+cmd:orders(playerid, params[]) return pc_cmd_carm(playerid, params);
+stock NWO_Route(playerid)
+{
+    new st = MatsArmyCar[playerid];
+    if(st == 41) return NWH_CP(playerid, 0, 1.6);
+    if(st == 42) return NWO_CPTruck(playerid);
+    if(st == 20) { NWH_CP(playerid, 0); return SendClientMessage(playerid, COLOR_WHITE, "Drive the KamAZ to the army port (red marker)."); }
+    if(st >= 60 && st < 60 + NWO_T) { NWH_CP(playerid, NWO_TPoint[st - 60]); return SendMes(playerid, COLOR_WHITE, "Drive to %s and park the truck on the marker. Watch out for OCG!", NWO_TName[st - 60]); }
+    return 1;
+}
+stock NWO_Dialog(playerid, dialogid, response, listitem, inputtext[])
+{
+    switch(dialogid)
+    {
+        case NWO_DLG_T:
+        {
+            if(!response) return 1;
+            if(listitem == 0) { SetPVarInt(playerid, "NWO_Mng", 1); EUI_ShowOrg(playerid); EUI_OrgSendManage(playerid); DeletePVar(playerid, "NWO_Mng"); return 1; }
+            return NWO_OrderMenu(playerid);
+        }
+        case NWO_DLG_A:
+        {
+            if(!response) return pc_cmd_lpanel(playerid);
+            if(!NWO_Gov(playerid)) return 1;
+            new amt = strval(inputtext);
+            if(amt < 1000 || amt > 50000) return SendClientMessage(playerid, COLOR_GREY, "Amount must be 1000 - 50000."), NWO_OrderMenu(playerid);
+            if(NWO_Port + amt > NWO_PORTMAX) return SendMes(playerid, COLOR_GREY, "The port can take only %d more.", NWO_PORTMAX - NWO_Port);
+            new cost = amt * NWO_PRICE;
+            if(kazna < cost) return SendMes(playerid, COLOR_GREY, "Not enough money in the treasury (%d rub needed).", cost);
+            kazna -= cost; SaveMeria();
+            NWO_Port += amt; NWO_SavePort();
+            new m[144]; format(m, sizeof m, "[SUPPLY] City Hall ordered %d materials. They are at the army port (%d/%d). Army: take a KamAZ!", amt, NWO_Port, NWO_PORTMAX);
+            NWO_ToArmy(m); NWO_ToGov(m);
+            return 1;
+        }
+        case NWO_DLG_L:
+        {
+            if(!response) return 1;
+            new v = GetPlayerVehicleID(playerid); if(!IsAMatsCar(v)) return 1;
+            NWO_Truck[playerid] = v;
+            new have = MatHaul[GetVehicleData(v, V_ACTION_ID)][mLoad];
+            if(listitem == 0)
+            {
+                if(have >= NWO_TRUCK) return SendClientMessage(playerid, COLOR_GREY, "The truck is full. Choose a faction.");
+                if(NWO_Port <= 0) return SendClientMessage(playerid, COLOR_GREY, "The army port is empty. City Hall must order materials.");
+                MatsArmyCar[playerid] = 20; return NWO_Route(playerid);
+            }
+            new t = listitem - 1; if(t < 0 || t >= NWO_T) return 1;
+            if(have <= 0) return SendClientMessage(playerid, COLOR_GREY, "The truck is empty. Go to the army port first.");
+            MatsArmyCar[playerid] = 60 + t; return NWO_Route(playerid);
+        }
+    }
+    return 1;
+}
+stock NWO_BoxOn(playerid)
+{
+    SetPlayerAttachedObject(playerid, 9, 2969, 5, 0.10, 0.18, 0.15, 96.3, 185.4, 20.3, 0.55, 0.55, 0.55);
+    SetPlayerSpecialAction(playerid, SPECIAL_ACTION_CARRY);
+}
+stock NWO_BoxOff(playerid)
+{
+    if(IsPlayerAttachedObjectSlotUsed(playerid, 9)) RemovePlayerAttachedObject(playerid, 9);
+    if(GetPlayerSpecialAction(playerid) == SPECIAL_ACTION_CARRY) SetPlayerSpecialAction(playerid, SPECIAL_ACTION_NONE);
+    NWO_Carry[playerid] = 0;
+}
+stock NWO_CPTruck(playerid)
+{
+    new v = NWO_Truck[playerid], Float:x, Float:y, Float:z, Float:a;
+    if(!v || !IsAMatsCar(v)) return 0;
+    GetVehiclePos(v, x, y, z); GetVehicleZAngle(v, a);
+    return SetPlayerCheckpoint(playerid, x + floatsin(a, degrees) * 5.0, y - floatcos(a, degrees) * 5.0, z, 1.6);
+}
+// States: 20 drive to port | 41 take box at port | 42 put box in truck | 60+t drive to faction (auto unload)
+stock NWO_OnCP(playerid, tmpcar)
+{
+    new st = MatsArmyCar[playerid], v = NWO_Truck[playerid], id;
+    if(st == 20 || (st >= 60 && st < 60 + NWO_T))
+    {
+        if(!IsAMatsCar(tmpcar)) return SendClientMessage(playerid, COLOR_GREY, "Come here in the army KamAZ.");
+        NWO_Truck[playerid] = tmpcar; id = GetVehicleData(tmpcar, V_ACTION_ID);
+        DisablePlayerCheckpoint(playerid);
+        if(st == 20)
+        {
+            if(NWO_Port <= 0) { MatsArmyCar[playerid] = 0; return SendClientMessage(playerid, COLOR_GREY, "The army port is empty."); }
+            MatsArmyCar[playerid] = 41; NWH_CP(playerid, 0, 1.6);
+            return SendClientMessage(playerid, TEAM_GROVE_COLOR, "Get out, take a box from the marker and carry it to the back of the truck. Sit in the truck when done.");
+        }
+        new t = st - 60, have = MatHaul[id][mLoad];
+        MatsArmyCar[playerid] = 0;
+        if(have <= 0) { SendClientMessage(playerid, 0xFF6347FF, "[SUPPLY] The truck is empty - the cargo was robbed!"); NWO_ToGov("[SUPPLY] An army supply truck was robbed on the way."); return 1; }
+        new got = NWO_Add(t, have);
+        if(got <= 0) return SendMes(playerid, COLOR_GREY, "The %s warehouse is full (50000). Choose another faction.", NWO_TName[t]);
+        MatHaul[id][mLoad] -= got;
+        new m[160]; format(m, sizeof m, "[SUPPLY] %s unloaded %d materials at %s (warehouse %d/50000).", PI[playerid][pNames], got, NWO_TName[t], NWO_Stock(t));
+        NWO_ToGov(m); NWO_ToArmy(m);
+        GiveMoney(playerid, got * NWO_DPAY);
+        return SendMes(playerid, 0x9BC35AFF, "[SUPPLY]{FFFFFF} Pay: {33AA33}%d rub{FFFFFF}. Left in the truck: %d", got * NWO_DPAY, MatHaul[id][mLoad]);
+    }
+    if(IsPlayerInAnyVehicle(playerid)) return 1;
+    if(!v || !IsAMatsCar(v)) { NWO_BoxOff(playerid); MatsArmyCar[playerid] = 0; DisablePlayerCheckpoint(playerid); return SendClientMessage(playerid, COLOR_GREY, "Your truck is gone."); }
+    id = GetVehicleData(v, V_ACTION_ID);
+    if(st == 41)
+    {
+        if(MatHaul[id][mLoad] >= NWO_TRUCK) { DisablePlayerCheckpoint(playerid); return SendClientMessage(playerid, COLOR_GREY, "The truck is full. Sit in it and choose a faction."); }
+        if(NWO_Port <= 0) { DisablePlayerCheckpoint(playerid); MatsArmyCar[playerid] = 0; return SendClientMessage(playerid, COLOR_GREY, "The army port is empty."); }
+        new take = (NWO_Port > NWO_BOX) ? NWO_BOX : NWO_Port; if(take > NWO_TRUCK - MatHaul[id][mLoad]) take = NWO_TRUCK - MatHaul[id][mLoad];
+        NWO_Port -= take; NWO_SavePort();
+        NWO_BoxOn(playerid); NWO_Carry[playerid] = take; MatsArmyCar[playerid] = 42; NWO_CPTruck(playerid);
+        return SendClientMessage(playerid, -1, "Carry the box to the back of the truck.");
+    }
+    if(st == 42)
+    {
+        MatHaul[id][mLoad] += NWO_Carry[playerid]; NWO_BoxOff(playerid);
+        if(MatHaul[id][mLoad] >= NWO_TRUCK || NWO_Port <= 0)
+        {
+            DisablePlayerCheckpoint(playerid); MatsArmyCar[playerid] = 41;
+            return SendMes(playerid, TEAM_GROVE_COLOR, "Truck loaded: %d/%d. Sit in the KamAZ and choose where to deliver!", MatHaul[id][mLoad], NWO_TRUCK);
+        }
+        MatsArmyCar[playerid] = 41; NWH_CP(playerid, 0, 1.6);
+        return SendMes(playerid, -1, "In the truck: %d/%d. Take the next box (or sit in the truck to go).", MatHaul[id][mLoad], NWO_TRUCK);
+    }
+    return 1;
+}
+// OCG robbery: stand next to a stopped supply truck and type /rob
+cmd:robtruck(playerid, params[])
+{
+    new f = PI[playerid][pMember];
+    if(f != 5 && f != 6 && f != 8 && f != 14) return SendClientMessage(playerid, COLOR_GREY, "Only OCG members can rob a supply truck.");
+    if(IsPlayerInAnyVehicle(playerid)) return SendClientMessage(playerid, COLOR_GREY, "Get out of your car first.");
+    if(gettime() < NWO_LootAt[playerid]) return SendMes(playerid, COLOR_GREY, "Wait %d sec before the next robbery.", NWO_LootAt[playerid] - gettime());
+    new Float:x, Float:y, Float:z, best = -1;
+    for(new v = 1; v < MAX_VEHICLES; v++) if(IsAMatsCar(v))
+    {
+        GetVehiclePos(v, x, y, z);
+        if(IsPlayerInRangeOfPoint(playerid, 5.0, x, y, z) && MatHaul[GetVehicleData(v, V_ACTION_ID)][mLoad] > 0) { best = v; break; }
+    }
+    if(best == -1) return SendClientMessage(playerid, COLOR_GREY, "There is no loaded supply truck next to you.");
+    if(SpeedVehicle(best) > 5) return SendClientMessage(playerid, COLOR_GREY, "The truck is moving - stop it first!");
+    new id = GetVehicleData(best, V_ACTION_ID), have = MatHaul[id][mLoad], room;
+    switch(f)
+    {
+        case 5: { room = 50000 - lcnmats; if(have > room) have = room; lcnmats += have; SetOtherInt("lcnmats", lcnmats); }
+        case 6: { room = 50000 - yakuzamats; if(have > room) have = room; yakuzamats += have; SetOtherInt("yakuzamats", yakuzamats); }
+        case 8: { room = 50000 - tambovmats; if(have > room) have = room; tambovmats += have; NWH_SaveTambov(); }
+        case 14: { room = 50000 - rmmats; if(have > room) have = room; rmmats += have; SetOtherInt("rmmats", rmmats); }
+    }
+    if(have <= 0) return SendClientMessage(playerid, COLOR_GREY, "Your OCG warehouse is full (50000).");
+    MatHaul[id][mLoad] -= have; NWO_LootAt[playerid] = gettime() + 600;
+    SendMes(playerid, 0xFF4500FF, "[OCG] You robbed %d materials from the army truck!", have);
+    new m[144]; format(m, sizeof m, "[SUPPLY] ALARM! %s robbed an army supply truck!", GetPlayerFracName[f]); NWO_ToArmy(m);
+    return 1;
+}
+
+cmd:setwarehouse(playerid, params[])
+{
+    if(PI[playerid][pAdmin] < 13) return 1;
+    new key[16]; if(sscanf(params, "s[16]", key)) {
+        new t[200] = "Use /setwarehouse <key>: "; for(new i = 0; i < NWH_N; i++) { strcat(t, NWH_Key[i]); strcat(t, " "); }
+        return SendClientMessage(playerid, -1, t);
+    }
+    new i = NWH_Idx(key); if(i == -1) return SendClientMessage(playerid, 0xFF6347FF, "Unknown key. Type /setwarehouse to see the list.");
+    GetPlayerPos(playerid, NWH_Pos[i][0], NWH_Pos[i][1], NWH_Pos[i][2]);
+    new q[200]; format(q, sizeof q, "REPLACE INTO `nova_points` (`name`,`x`,`y`,`z`) VALUES ('wh_%s', %f, %f, %f)", NWH_Key[i], NWH_Pos[i][0], NWH_Pos[i][1], NWH_Pos[i][2]);
+    mysql_tquery(connects, q, "", "");
+    new t[96]; format(t, sizeof t, "[NOVA] Warehouse point '%s' (%s) set here.", NWH_Key[i], NWH_Title[i]);
+    return SendClientMessage(playerid, 0x33AA33FF, t);
+}
+
+// ---------------- NOVA ARMY OFFICE: PRIVATE voenkom interior, entrance set in game by an admin (/setarmyoffice)
+new Float:NAO_Pos[3], NAO_In = -1, NAO_Out = -1, Text3D:NAO_Lbl = Text3D:-1, NAO_Icon = -1;
+#define NAO_X -1650.5000
+#define NAO_Y -2803.2000
+#define NAO_Z 1599.2500
+stock NAO_Init()
+{
+    CreateDynamicObject(3983, -1650.0000, -2800.0000, 1600.0000, 0.0, 0.0, 0.0, -1, -1, -1, 300.0, 300.0);
+    NAO_Out = CreatePickup(1272, 23, NAO_X, NAO_Y - 1.2, NAO_Z, -1);
+    CreateDynamic3DTextLabel("{9BC35A}ARMY OFFICE\n{FFFFFF}Exit", 0x9BC35AFF, NAO_X, NAO_Y - 1.2, NAO_Z + 0.6, 8.0);
+    mysql_tquery(connects, "CREATE TABLE IF NOT EXISTS `nova_points` (`name` VARCHAR(32) NOT NULL PRIMARY KEY, `x` FLOAT, `y` FLOAT, `z` FLOAT, `a` FLOAT NOT NULL DEFAULT 0)", "", "");
+    mysql_tquery(connects, "SELECT `x`,`y`,`z` FROM `nova_points` WHERE `name` = 'armyoffice'", "NAO_OnLoad", "");
+    return 1;
+}
+forward NAO_OnLoad();
+public NAO_OnLoad()
+{
+    if(cache_get_row_count() < 1) return print("[NOVA] army office entrance not set yet (/setarmyoffice)");
+    NAO_Pos[0] = cache_get_row_float(0, 0); NAO_Pos[1] = cache_get_row_float(0, 1); NAO_Pos[2] = cache_get_row_float(0, 2);
+    return NAO_Make();
+}
+stock NAO_Make()
+{
+    if(NAO_In != -1) DestroyPickup(NAO_In);
+    if(NAO_Lbl != Text3D:-1) DestroyDynamic3DTextLabel(NAO_Lbl);
+    if(NAO_Icon != -1) DestroyDynamicMapIcon(NAO_Icon);
+    NAO_In = CreatePickup(1273, 23, NAO_Pos[0], NAO_Pos[1], NAO_Pos[2], 0);
+    NAO_Lbl = CreateDynamic3DTextLabel("{9BC35A}ARMY OFFICE\n{FFFFFF}Enter - join the army", 0x9BC35AFF, NAO_Pos[0], NAO_Pos[1], NAO_Pos[2] + 0.8, 15.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 0, 0, 0);
+    NAO_Icon = CreateDynamicMapIcon(NAO_Pos[0], NAO_Pos[1], NAO_Pos[2], 30, 0, 0, 0, -1, 300.0);
+    return 1;
+}
+stock NAO_Pickup(playerid, pickupid)
+{
+    if(pickupid == NAO_In && NAO_In != -1)
+    {
+        SetPlayerInteriorEx(playerid, 0); SetPlayerVirtualWorldEx(playerid, 0);
+        Streamer_UpdateEx(playerid, -1650.0, -2800.0, 1600.0, 0, 0, -1, 2000);
+        SetPPos(playerid, NAO_X, NAO_Y, NAO_Z); SetPlayerFacingAngle(playerid, 0.0); SetCameraBehindPlayer(playerid);
+        TogglePlayerControllable(playerid, false); SetTimerEx("UnFreez", 2500, 0, "d", playerid);
+        return 1;
+    }
+    if(pickupid == NAO_Out && NAO_Out != -1)
+    {
+        if(NAO_In == -1) return 1;
+        SetPlayerInteriorEx(playerid, 0); SetPlayerVirtualWorldEx(playerid, 0);
+        SetPPos(playerid, NAO_Pos[0], NAO_Pos[1] - 2.0, NAO_Pos[2]); SetCameraBehindPlayer(playerid);
+        return 1;
+    }
+    return 0;
+}
+cmd:setarmyoffice(playerid)
+{
+    if(PI[playerid][pAdmin] < 13) return 1;
+    GetPlayerPos(playerid, NAO_Pos[0], NAO_Pos[1], NAO_Pos[2]);
+    new q[200]; format(q, sizeof q, "REPLACE INTO `nova_points` (`name`,`x`,`y`,`z`) VALUES ('armyoffice', %f, %f, %f)", NAO_Pos[0], NAO_Pos[1], NAO_Pos[2]);
+    mysql_tquery(connects, q, "", ""); NAO_Make();
+    return SendClientMessage(playerid, 0x33AA33FF, "[NOVA] Army office entrance set here.");
+}
+
+// ---------------- NOVA GOVERNMENT: PRIVATE city hall (us_meria) + government tower (us_prav1), placed in game by an admin
+new const NGOV_MODEL[2] = {4011, 4012};
+new const Float:NGOV_HALF[2] = {21.4, 54.5};   // model centre height above the ground
+new const NGOV_KEY[2][] = {"govhall", "govtower"};
+stock NGOV_Init()
+{
+    mysql_tquery(connects, "ALTER TABLE `nova_points` ADD `a` FLOAT NOT NULL DEFAULT 0", "", "");
+    mysql_tquery(connects, "SELECT `name`,`x`,`y`,`z`,`a` FROM `nova_points` WHERE `name` IN ('govhall','govtower','govdoor')", "NGOV_OnLoad", "");
+    return 1;
+}
+forward NGOV_OnLoad();
+public NGOV_OnLoad()
+{
+    new rows = cache_get_row_count(), nm[16], got[2];
+    for(new i = 0; i < rows; i++)
+    {
+        cache_get_row(i, 0, nm);
+        new Float:x = cache_get_row_float(i, 1), Float:y = cache_get_row_float(i, 2), Float:z = cache_get_row_float(i, 3), Float:a = cache_get_row_float(i, 4);
+        if(!strcmp(nm, "govhall")) NGOV_Place(0, x, y, z, a), got[0] = 1;
+        else if(!strcmp(nm, "govtower")) NGOV_Place(1, x, y, z, a), got[1] = 1;
+        else if(!strcmp(nm, "govdoor")) NGOV_Door(x, y, z);
+    }
+    // default spots (Arzamas city hall plot): hall on the old government building, front (stairs) to the north door; tower on the east plaza
+    if(!got[0]) NGOV_Place(0, -77.8000, 814.6000, 12.0500, 180.0);
+    // tower not placed by default (owner: only the city hall)
+    return 1;
+}
+stock NGOV_Place(k, Float:x, Float:y, Float:z, Float:a)
+{
+    if(NGOV_Obj[k] != -1 && IsValidDynamicObject(NGOV_Obj[k])) DestroyDynamicObject(NGOV_Obj[k]);
+    NGOV_Obj[k] = CreateDynamicObject(NGOV_MODEL[k], x, y, z - 1.0 + NGOV_HALF[k], 0.0, 0.0, a, 0, 0, -1, 600.0, 600.0);
+    if(k == 0 && NGOV_Old != -1 && IsValidDynamicObject(NGOV_Old)) { DestroyDynamicObject(NGOV_Old); NGOV_Old = -1; }
+    return 1;
+}
+stock NGOV_Door(Float:x, Float:y, Float:z)
+{
+    DestroyPickup(marenter[0]); marenter[0] = CreatePickup(19132, 23, x, y, z - 0.6, -1);
+    if(NGOV_Lbl != Text3D:-1) DestroyDynamic3DTextLabel(NGOV_Lbl);
+    NGOV_Lbl = CreateDynamic3DTextLabel("{FFD27A}GOVERNMENT\n{FFFFFF}Enter", 0xFFD27AFF, x, y, z + 0.2, 15.0);
+    if(NGOV_Icon != -1) DestroyDynamicMapIcon(NGOV_Icon);
+    NGOV_Icon = CreateDynamicMapIcon(x, y, z, 19, 0, 0, 0, -1, 300.0);
+    return 1;
+}
+stock NGOV_Save(const key[], Float:x, Float:y, Float:z, Float:a)
+{
+    new q[220]; format(q, sizeof q, "REPLACE INTO `nova_points` (`name`,`x`,`y`,`z`,`a`) VALUES ('%s', %f, %f, %f, %f)", key, x, y, z, a);
+    return mysql_tquery(connects, q, "", "");
+}
+cmd:setgov(playerid, params[])
+{
+    if(PI[playerid][pAdmin] < 13) return 1;
+    new what[12], Float:rot = 0.0;
+    if(sscanf(params, "s[12]F(0.0)", what, rot)) return SendClientMessage(playerid, -1, "/setgov hall [turn] | /setgov tower [turn] | /setgov door  (stand where it should be; turn = extra degrees)");
+    new Float:x, Float:y, Float:z, Float:a; GetPlayerPos(playerid, x, y, z); GetPlayerFacingAngle(playerid, a); a += rot;
+    if(!strcmp(what, "hall", true) || !strcmp(what, "tower", true))
+    {
+        new k = !strcmp(what, "hall", true) ? 0 : 1;
+        NGOV_Place(k, x, y, z, a); NGOV_Save(NGOV_KEY[k], x, y, z, a);
+        SetPPos(playerid, x, y, z + (k == 0 ? 45.0 : 112.0));
+        return SendClientMessage(playerid, 0x33AA33FF, "[NOVA] Building placed with its middle here (you were moved on top). Again with a turn (90/180/270) to rotate. Then /setgov door at the door.");
+    }
+    if(!strcmp(what, "door", true)) { NGOV_Door(x, y, z); NGOV_Save("govdoor", x, y, z, a); return SendClientMessage(playerid, 0x33AA33FF, "[NOVA] Government entrance moved here."); }
+    return SendClientMessage(playerid, -1, "/setgov hall [turn] | /setgov tower [turn] | /setgov door");
+}
+
+// =====================================================================================
+//  NOVA TABLET: extra apps (like the PRIVATE tablet) - Richest list, Police (MIA) app, News, Ads
+// =====================================================================================
+#define NT_D_RICH   32810
+#define NT_D_POL    32811
+#define NT_D_WANT   32812
+#define NT_D_SU     32813
+#define NT_D_FINE   32814
+#define NT_D_FEED   32815
+#define NT_D_POST   32816
+new NT_Feed[2][10][144], NT_FeedTime[2][10], NT_FeedN[2];
+stock NT_Push(type, const text[])
+{
+    for(new i = 9; i > 0; i--) { NT_Feed[type][i] = NT_Feed[type][i - 1]; NT_FeedTime[type][i] = NT_FeedTime[type][i - 1]; }
+    format(NT_Feed[type][0], 144, "%s", text); NT_FeedTime[type][0] = gettime();
+    if(NT_FeedN[type] < 10) NT_FeedN[type]++;
+    return 1;
+}
+stock NT_ShowFeed(playerid, type)
+{
+    new s[1800], line[200], ago;
+    if(!NT_FeedN[type]) format(s, sizeof s, "{AFAFAF}Nothing yet.");
+    for(new i = 0; i < NT_FeedN[type]; i++)
+    {
+        ago = (gettime() - NT_FeedTime[type][i]) / 60;
+        format(line, sizeof line, "{AFAFAF}%d min ago\n{FFFFFF}%s\n\n", ago, NT_Feed[type][i]); strcat(s, line);
+    }
+    SetPVarInt(playerid, "NT_Feed", type);
+    return ShowPlayerDialog(playerid, NT_D_FEED, DIALOG_STYLE_MSGBOX, type ? ("{FF7A6A}NOVA NEWS") : ("{5FE0C8}ADS"), s, type ? ("OK") : ("Post ad"), type ? ("") : ("Close"));
+}
+stock NT_ShowRich(playerid)
+{
+    mysql_tquery(connects, "SELECT `Name`, (`pCash` + `pBank`) AS m FROM `accounts` ORDER BY m DESC LIMIT 20", "NT_OnRich", "dd", playerid, PI[playerid][pID]);
+    return 1;
+}
+forward NT_OnRich(playerid, acc);
+public NT_OnRich(playerid, acc)
+{
+    if(!IsPlayerConnected(playerid) || PI[playerid][pID] != acc) return 1;
+    new s[1600] = "#\tPlayer\tMoney\n", nm[24], line[80];
+    for(new i = 0; i < cache_get_row_count(); i++)
+    {
+        cache_get_row(i, 0, nm); new m = cache_get_row_int(i, 1);
+        format(line, sizeof line, "%s%d\t%s\t{7CFC00}$%d\n", (i < 3) ? ("{FFD24A}") : ("{FFFFFF}"), i + 1, nm, m); strcat(s, line);
+    }
+    return ShowPlayerDialog(playerid, NT_D_RICH, DIALOG_STYLE_TABLIST_HEADERS, "{FFD24A}RICHEST PLAYERS", s, "OK", "");
+}
+stock NT_ShowPolice(playerid)
+{
+    new cnt = 0; foreach(new i : Player) if(PI[i][pWanted] > 0) cnt++;
+    new s[300]; format(s, sizeof s, "Wanted list {FF6347}(%d)\n{FFFFFF}Put a player on the wanted list\nWrite a fine\nOfficers on duty", cnt);
+    return ShowPlayerDialog(playerid, NT_D_POL, DIALOG_STYLE_LIST, "{5B8CFF}POLICE TABLET", s, "Open", "Close");
+}
+stock NT_Dialog(playerid, dialogid, response, listitem, const inputtext[])
+{
+    switch(dialogid)
+    {
+        case NT_D_POL:
+        {
+            if(!response || !IsACop(playerid)) return 1;
+            switch(listitem)
+            {
+                case 0:
+                {
+                    new s[2000] = "ID\tName\tWanted\n", line[120], n = 0;
+                    foreach(new i : Player)
+                    {
+                        if(PI[i][pWanted] < 1) continue;
+                        format(line, sizeof line, "%d\t%s\t{FF6347}%d *\n", i, PI[i][pNames], PI[i][pWanted]); strcat(s, line); n++;
+                    }
+                    if(!n) return ShowPlayerDialog(playerid, NT_D_WANT, DIALOG_STYLE_MSGBOX, "{5B8CFF}WANTED LIST", "{7CFC00}No one is wanted right now.", "Back", "");
+                    return ShowPlayerDialog(playerid, NT_D_WANT, DIALOG_STYLE_TABLIST_HEADERS, "{5B8CFF}WANTED LIST - tap to mark on map", s, "Mark", "Back");
+                }
+                case 1: return ShowPlayerDialog(playerid, NT_D_SU, DIALOG_STYLE_INPUT, "{5B8CFF}PUT ON WANTED LIST", "{FFFFFF}Write: {FFCD00}ID crime\n{AFAFAF}Example: 12 robbery", "Send", "Back");
+                case 2: return ShowPlayerDialog(playerid, NT_D_FINE, DIALOG_STYLE_INPUT, "{5B8CFF}WRITE A FINE", "{FFFFFF}Write: {FFCD00}ID amount reason\n{AFAFAF}Example: 12 500 speeding", "Send", "Back");
+                case 3: return pc_cmd_find(playerid);
+            }
+        }
+        case NT_D_WANT:
+        {
+            if(!response) return NT_ShowPolice(playerid);
+            new k = 0;
+            foreach(new i : Player)
+            {
+                if(PI[i][pWanted] < 1) continue;
+                if(k++ == listitem)
+                {
+                    new Float:x, Float:y, Float:z; GetPlayerPos(i, x, y, z);
+                    SetPlayerCheckpoint(playerid, x, y, z, 4.0);
+                    new m[96]; format(m, sizeof m, "{5B8CFF}[POLICE]{FFFFFF} %s is marked on your map.", PI[i][pNames]);
+                    return SendClientMessage(playerid, -1, m);
+                }
+            }
+            return 1;
+        }
+        case NT_D_SU:   { if(!response) return NT_ShowPolice(playerid); new b[144]; format(b, sizeof b, "%s", inputtext); return pc_cmd_suspect(playerid, b); }
+        case NT_D_FINE: { if(!response) return NT_ShowPolice(playerid); new b[144]; format(b, sizeof b, "%s", inputtext); return pc_cmd_ticket(playerid, b); }
+        case NT_D_FEED:
+        {
+            if(response && GetPVarInt(playerid, "NT_Feed") == 0)
+                return ShowPlayerDialog(playerid, NT_D_POST, DIALOG_STYLE_INPUT, "{5FE0C8}POST AN AD", "{FFFFFF}Write your ad (max 100 letters).\n{AFAFAF}The price is shown before it is sent.", "Next", "Back");
+            return 1;
+        }
+        case NT_D_POST: { if(!response) return NAD_Open(playerid, 0); new b[144]; format(b, sizeof b, "%s", inputtext); return pc_cmd_advertise(playerid, b); }
+    }
+    return 1;
+}
+
+// =====================================================================================
+//  NOVA MINER JOB (idea from PRIVATE: dig ore, trade ore for items) on the Nova map mine (El Quebrados side)
+// =====================================================================================
+#define NMJ_D_OFFICE 32820
+#define NMJ_D_SHOP   32821
+#define NMJ_D_INFO   32822
+#define NMJ_DIGS 12
+new const Float:NMJ_DIG[NMJ_DIGS][3] = {
+    {-1436.30, 2582.10, 39.99},
+    {-1451.80, 2597.60, 39.99},
+    {-1467.30, 2582.10, 39.99},
+    {-1451.80, 2566.60, 39.99},
+    {-1414.20, 2565.10, 39.99},
+    {-1429.70, 2580.60, 39.99},
+    {-1445.20, 2565.10, 39.99},
+    {-1429.70, 2549.60, 39.99},
+    {-1366.63, 2587.23, 39.99},
+    {-1366.63, 2561.77, 39.99},
+    {-1391.93, 2554.33, 39.99},
+    {-1391.93, 2528.87, 39.99}
+};
+new const Float:NMJ_OFFICE[3] = {-1405.0, 2600.0, 40.39};
+new const Float:NMJ_SHOP[3]   = {-1401.0, 2603.5, 40.39};
+new const Float:NMJ_WAGON[3]  = {-1370.0, 2648.0, 40.39};
+new NMJ_PickOffice, NMJ_PickShop, NMJ_PickWagon, NMJ_PickDig[NMJ_DIGS];
+new const NMJ_ITEM[7] = {18911, 18912, 19022, 19069, 18953, 19421, 19042};
+new const NMJ_ITEMN[7][] = {"Red bandana", "Black bandana", "Sunglasses", "Cap", "Warm hat", "Headphones", "Watch"};
+stock NMJ_Init()
+{
+    NMJ_PickOffice = CreatePickup(1275, 23, NMJ_OFFICE[0], NMJ_OFFICE[1], NMJ_OFFICE[2], 0);
+    NMJ_PickShop   = CreatePickup(1239, 23, NMJ_SHOP[0], NMJ_SHOP[1], NMJ_SHOP[2], 0);
+    NMJ_PickWagon  = CreatePickup(1318, 23, NMJ_WAGON[0], NMJ_WAGON[1], NMJ_WAGON[2], 0);
+    CreateDynamic3DTextLabel("{FFB347}MINE OFFICE\n{FFFFFF}Start / end your shift", -1, NMJ_OFFICE[0], NMJ_OFFICE[1], NMJ_OFFICE[2] + 0.8, 15.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 0, 0, 0);
+    CreateDynamic3DTextLabel("{FFB347}ORE EXCHANGE\n{FFFFFF}Items for ore points", -1, NMJ_SHOP[0], NMJ_SHOP[1], NMJ_SHOP[2] + 0.8, 12.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 0, 0, 0);
+    CreateDynamic3DTextLabel("{FFB347}ORE WAGON\n{FFFFFF}Hand over your ore here", -1, NMJ_WAGON[0], NMJ_WAGON[1], NMJ_WAGON[2] + 0.8, 15.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 0, 0, 0);
+    for(new i = 0; i < NMJ_DIGS; i++)
+    {
+        NMJ_PickDig[i] = CreatePickup(19132, 23, NMJ_DIG[i][0], NMJ_DIG[i][1], NMJ_DIG[i][2], 0);
+        CreateDynamic3DTextLabel("{C0C0C0}ORE\n{FFFFFF}Walk in to dig", -1, NMJ_DIG[i][0], NMJ_DIG[i][1], NMJ_DIG[i][2] + 0.7, 12.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, 0, 0, 0);
+    }
+    CreateDynamicMapIcon(NMJ_OFFICE[0], NMJ_OFFICE[1], NMJ_OFFICE[2], 11, 0, 0, 0, -1, 400.0);
+    mysql_tquery(connects, "CREATE TABLE IF NOT EXISTS `nova_miner` (`pid` INT NOT NULL PRIMARY KEY, `total` INT NOT NULL DEFAULT 0, `points` INT NOT NULL DEFAULT 0)", "", "");
+    return 1;
+}
+stock NMJ_Level(playerid) { new l = GetPVarInt(playerid, "NMJ_Total") / 100 + 1; return (l > 5) ? 5 : l; }
+stock NMJ_Pay(playerid) { return 30 + NMJ_Level(playerid) * 10 + (NMJ_Level(playerid) == 5 ? 10 : 0); }   // $40 .. $90 per ore
+stock NMJ_Save(playerid)
+{
+    if(!GetPVarInt(playerid, "NMJ_Loaded")) return 1;
+    new q[180]; format(q, sizeof q, "REPLACE INTO `nova_miner` (`pid`,`total`,`points`) VALUES (%d, %d, %d)", PI[playerid][pID], GetPVarInt(playerid, "NMJ_Total"), GetPVarInt(playerid, "NMJ_Points"));
+    return mysql_tquery(connects, q, "", "");
+}
+stock NMJ_Load(playerid)
+{
+    new q[96]; format(q, sizeof q, "SELECT `total`,`points` FROM `nova_miner` WHERE `pid` = %d", PI[playerid][pID]);
+    return mysql_tquery(connects, q, "NMJ_OnLoad", "dd", playerid, PI[playerid][pID]);
+}
+forward NMJ_OnLoad(playerid, acc);
+public NMJ_OnLoad(playerid, acc)
+{
+    if(!IsPlayerConnected(playerid) || PI[playerid][pID] != acc) return 1;
+    if(cache_get_row_count()) { SetPVarInt(playerid, "NMJ_Total", cache_get_row_int(0, 0)); SetPVarInt(playerid, "NMJ_Points", cache_get_row_int(0, 1)); }
+    SetPVarInt(playerid, "NMJ_Loaded", 1);
+    return 1;
+}
+stock NMJ_Leave(playerid)
+{
+    if(GetPVarInt(playerid, "NMJ_On")) NMJ_EndShift(playerid, 0);
+    return 1;
+}
+stock NMJ_EndShift(playerid, msg)
+{
+    if(!GetPVarInt(playerid, "NMJ_On")) return 1;
+    DeletePVar(playerid, "NMJ_On"); DeletePVar(playerid, "NMJ_Carry");
+    if(IsPlayerConnected(playerid)) { SetPlayerSkin(playerid, GetPVarInt(playerid, "NMJ_Skin")); SetPlayerAmmo(playerid, 6, 0); RemovePlayerAttachedObject(playerid, 9); }
+    NMJ_Save(playerid);
+    if(msg) SendClientMessage(playerid, 0xFFB347FF, "[MINE]{FFFFFF} Shift over. See you tomorrow, miner!");
+    return 1;
+}
+stock NMJ_Pickup(playerid, pickupid)
+{
+    if(pickupid == NMJ_PickOffice)
+    {
+        if(!GetPVarInt(playerid, "NMJ_Loaded")) NMJ_Load(playerid);
+        new s[400];
+        format(s, sizeof s, "{FFFFFF}Miner level: {FFB347}%d / 5{FFFFFF}  (ore dug: %d)\nPay: {7CFC00}$%d{FFFFFF} for each ore\nOre points: {FFB347}%d\n\n%s",
+            NMJ_Level(playerid), GetPVarInt(playerid, "NMJ_Total"), NMJ_Pay(playerid), GetPVarInt(playerid, "NMJ_Points"),
+            GetPVarInt(playerid, "NMJ_On") ? ("{AFAFAF}End your shift?") : ("{AFAFAF}Dig at the ORE markers, carry max 10, hand over at the wagon."));
+        return ShowPlayerDialog(playerid, NMJ_D_OFFICE, DIALOG_STYLE_MSGBOX, "{FFB347}MINE OFFICE", s, GetPVarInt(playerid, "NMJ_On") ? ("End shift") : ("Start shift"), "Close");
+    }
+    if(pickupid == NMJ_PickShop)
+    {
+        new s[600] = "Item\tPrice\n", l[64];
+        for(new i = 0; i < 7; i++) { format(l, sizeof l, "%s\t{FFB347}30 ore points\n", NMJ_ITEMN[i]); strcat(s, l); }
+        return ShowPlayerDialog(playerid, NMJ_D_SHOP, DIALOG_STYLE_TABLIST_HEADERS, "{FFB347}ORE EXCHANGE", s, "Buy", "Close");
+    }
+    if(pickupid == NMJ_PickWagon)
+    {
+        if(!GetPVarInt(playerid, "NMJ_On")) return 1;
+        new c = GetPVarInt(playerid, "NMJ_Carry");
+        if(c < 1) return SendClientMessage(playerid, 0xFFB347FF, "[MINE]{FFFFFF} You have no ore. Dig at the ORE markers.");
+        new money = c * NMJ_Pay(playerid), lv = NMJ_Level(playerid);
+        GivePlayerMoneyEx(playerid, money, "Miner job");
+        SetPVarInt(playerid, "NMJ_Total", GetPVarInt(playerid, "NMJ_Total") + c);
+        SetPVarInt(playerid, "NMJ_Points", GetPVarInt(playerid, "NMJ_Points") + c + GetPVarInt(playerid, "NMJ_Rare"));
+        DeletePVar(playerid, "NMJ_Carry"); DeletePVar(playerid, "NMJ_Rare"); RemovePlayerAttachedObject(playerid, 9);
+        new m[144]; format(m, sizeof m, "[MINE]{FFFFFF} %d ore handed over: {7CFC00}+$%d{FFFFFF}. Ore points: {FFB347}%d", c, money, GetPVarInt(playerid, "NMJ_Points"));
+        SendClientMessage(playerid, 0xFFB347FF, m);
+        if(NMJ_Level(playerid) > lv) { format(m, sizeof m, "[MINE]{FFFFFF} Level up! You are now a level {FFB347}%d{FFFFFF} miner (pay ${7CFC00}%d{FFFFFF}/ore).", NMJ_Level(playerid), NMJ_Pay(playerid)); SendClientMessage(playerid, 0xFFB347FF, m); }
+        NMJ_Save(playerid);
+        return 1;
+    }
+    for(new i = 0; i < NMJ_DIGS; i++)
+    {
+        if(pickupid != NMJ_PickDig[i]) continue;
+        if(!GetPVarInt(playerid, "NMJ_On")) { SendClientMessage(playerid, 0xFFB347FF, "[MINE]{FFFFFF} Start a shift at the mine office first."); return 1; }
+        if(GetPVarInt(playerid, "NMJ_Busy")) return 1;
+        if(GetPVarInt(playerid, "NMJ_Carry") >= 10) { SendClientMessage(playerid, 0xFFB347FF, "[MINE]{FFFFFF} Your bag is full (10). Take the ore to the wagon."); return 1; }
+        SetPVarInt(playerid, "NMJ_Busy", 1);
+        TogglePlayerControllable(playerid, 0);
+        ApplyAnimation(playerid, "BASEBALL", "Bat_4", 4.1, 1, 0, 0, 0, 0, 1);
+        GameTextForPlayer(playerid, "~y~digging...", 6000, 4);
+        SetTimerEx("NMJ_DigDone", 6000, false, "dd", playerid, PI[playerid][pID]);
+        return 1;
+    }
+    return 0;
+}
+forward NMJ_DigDone(playerid, acc);
+public NMJ_DigDone(playerid, acc)
+{
+    if(!IsPlayerConnected(playerid) || PI[playerid][pID] != acc) return 1;
+    DeletePVar(playerid, "NMJ_Busy"); ClearAnimations(playerid); TogglePlayerControllable(playerid, 1);
+    if(!GetPVarInt(playerid, "NMJ_On")) return 1;
+    new got = 1 + random(3), c = GetPVarInt(playerid, "NMJ_Carry") + got, m[128];
+    if(c > 10) { got -= c - 10; c = 10; }
+    SetPVarInt(playerid, "NMJ_Carry", c);
+    SetPlayerAttachedObject(playerid, 9, 2936, 1, 0.1, 0.45, 0.0, 0.0, 90.0, 0.0, 0.35, 0.35, 0.35);   // rock on the back
+    new r = random(100);
+    if(r < 3)       { SetPVarInt(playerid, "NMJ_Rare", GetPVarInt(playerid, "NMJ_Rare") + 10); format(m, sizeof m, "[MINE]{FFFFFF} +%d ore and {FFD700}GOLD{FFFFFF} (+10 points)! Bag: %d/10", got, c); }
+    else if(r < 10) { SetPVarInt(playerid, "NMJ_Rare", GetPVarInt(playerid, "NMJ_Rare") + 4);  format(m, sizeof m, "[MINE]{FFFFFF} +%d ore and {E07B39}COPPER{FFFFFF} (+4 points)! Bag: %d/10", got, c); }
+    else if(r < 22) { SetPVarInt(playerid, "NMJ_Rare", GetPVarInt(playerid, "NMJ_Rare") + 2);  format(m, sizeof m, "[MINE]{FFFFFF} +%d ore and {AFAFAF}IRON{FFFFFF} (+2 points). Bag: %d/10", got, c); }
+    else format(m, sizeof m, "[MINE]{FFFFFF} +%d ore. Bag: %d/10", got, c);
+    return SendClientMessage(playerid, 0xFFB347FF, m);
+}
+stock NMJ_Dialog(playerid, dialogid, response, listitem)
+{
+    if(!response) return 1;
+    if(dialogid == NMJ_D_OFFICE)
+    {
+        if(GetPVarInt(playerid, "NMJ_On")) return NMJ_EndShift(playerid, 1);
+        if(!GetPVarInt(playerid, "NMJ_Loaded")) NMJ_Load(playerid);
+        SetPVarInt(playerid, "NMJ_On", 1); SetPVarInt(playerid, "NMJ_Skin", GetPlayerSkin(playerid));
+        SetPlayerSkin(playerid, 27); GivePlayerWeapon(playerid, 6, 1);   // worker clothes + shovel
+        return SendClientMessage(playerid, 0xFFB347FF, "[MINE]{FFFFFF} Shift started! Dig at the {C0C0C0}ORE{FFFFFF} markers, then take the ore to the {FFB347}wagon{FFFFFF}.");
+    }
+    if(dialogid == NMJ_D_SHOP)
+    {
+        if(listitem < 0 || listitem > 6) return 1;
+        if(!GetPVarInt(playerid, "NMJ_Loaded")) { NMJ_Load(playerid); return SendClientMessage(playerid, -1, "Loading your ore points, try again."); }
+        if(GetPVarInt(playerid, "NMJ_Points") < 30) return SendClientMessage(playerid, 0xFF6347FF, "[MINE]{FFFFFF} You need 30 ore points.");
+        SetPVarInt(playerid, "NMJ_Points", GetPVarInt(playerid, "NMJ_Points") - 30); NMJ_Save(playerid);
+        GiveItem(playerid, NMJ_ITEM[listitem]);
+        new m[96]; format(m, sizeof m, "[MINE]{FFFFFF} You got: {FFB347}%s", NMJ_ITEMN[listitem]);
+        return SendClientMessage(playerid, 0xFFB347FF, m);
+    }
+    return 1;
+}
+
+// =====================================================================================
+//  NOVA APPS: one server-driven tablet screen (client NovaAppPanel, UI 113)
+//  1 = Family War. More apps (Drom, Auction, Job Center, Daily ...) plug in here.
+// =====================================================================================
+
+new NA_App[MAX_PLAYERS], NA_Tab[MAX_PLAYERS], NA_J[8192];
+stock NA_Add(const s[]) return strcat(NA_J, s, sizeof NA_J);
+stock NA_Send(playerid) return EUI_Send(playerid, NA_UI, 1, NA_J);
+stock NA_Toast(playerid, const m[]) { new e[160], j[200]; EUI_JsonEscape(e, m, sizeof e); format(j, sizeof j, "{\"msg\":\"%s\"}", e); return EUI_Send(playerid, NA_UI, 2, j); }
+stock NA_Close(playerid) { NA_App[playerid] = 0; return EUI_Send(playerid, NA_UI, EUI_ACTION_DESTROY, ""); }
+stock NA_Packet(playerid, actionid, const data[])
+{
+    if(actionid == 12 || actionid == EUI_ACTION_ONCLOSED) { NA_App[playerid] = 0; return 1; }
+    if(actionid != 11 || !NA_App[playerid]) return 1;
+    if(!strcmp(data, "tab|", false, 4)) { NA_Tab[playerid] = strval(data[4]); return NA_Refresh(playerid); }
+    switch(NA_App[playerid]) { case 1: return FW_Action(playerid, data); case 2: return DR_Action(playerid, data); case 3: return ND_Action(playerid, data); case 4: return AU_Action(playerid, data); case 5: return JC_Action(playerid, data); case 6: return BM_Action(playerid, data); case 7: return NAD_Action(playerid, data); }
+    return 1;
+}
+stock NA_Refresh(playerid)
+{
+    switch(NA_App[playerid]) { case 1: return FW_Screen(playerid); case 2: return DR_Screen(playerid); case 3: return ND_Screen(playerid); case 4: return AU_Screen(playerid); case 5: return JC_Screen(playerid); case 6: return BM_Screen(playerid); case 7: return NAD_Screen(playerid); }
+    return 1;
+}
+stock NA_Fmt(n, out[], size = sizeof out)   // 1234567 -> "1 234 567"
+{
+    new t[16], len, j = 0; format(t, sizeof t, "%d", n < 0 ? -n : n); len = strlen(t);
+    if(n < 0) out[j++] = '-';
+    for(new i = 0; i < len && j < size - 1; i++) { if(i > 0 && (len - i) % 3 == 0) out[j++] = ' '; out[j++] = t[i]; }
+    out[j] = EOS; return 1;
+}
+
+// =====================================================================================
+//  NOVA DAILY (tablet app 3): daily reward + Nova Pass daily tasks + event shop
+//  EP (event points): +5 for the daily reward, +10 per daily task, +20 when all 3 tasks are done.
+//  Everything is bought with buttons in the tablet: Tablet -> Daily.
+// =====================================================================================
+#define ND_SHOP 6
+new const ND_ShopName[ND_SHOP][32] = {"$25 000", "$100 000", "10 NC", "50 NC", "+1 EXP", "+500 Nova Pass XP"};
+new const ND_ShopIcon[ND_SHOP][8]  = {"$", "$$", "NC", "NC", "EXP", "XP"};
+new const ND_ShopCost[ND_SHOP]     = {40, 120, 100, 400, 60, 50};
+new ND_EP[MAX_PLAYERS], ND_Loaded[MAX_PLAYERS];
+
+stock ND_Init() mysql_tquery(connects, "CREATE TABLE IF NOT EXISTS `nova_ep` (`acc` INT NOT NULL PRIMARY KEY, `ep` INT NOT NULL DEFAULT 0)", "", "");
+stock ND_Load(playerid)
+{
+    ND_Loaded[playerid] = 0; ND_EP[playerid] = 0;
+    new q[96]; format(q, sizeof q, "SELECT `ep` FROM `nova_ep` WHERE `acc` = %d", PI[playerid][pID]);
+    return mysql_tquery(connects, q, "ND_OnLoad", "dd", playerid, PI[playerid][pID]);
+}
+forward ND_OnLoad(playerid, acc);
+public ND_OnLoad(playerid, acc)
+{
+    if(!IsPlayerConnected(playerid) || PI[playerid][pID] != acc) return 1;
+    ND_EP[playerid] = cache_num_rows() ? cache_get_row_int(0, 0) : 0;
+    ND_Loaded[playerid] = 1;
+    return 1;
+}
+stock ND_AddEP(playerid, n)
+{
+    if(!ND_Loaded[playerid] || PI[playerid][pID] <= 0) return 0;
+    ND_EP[playerid] += n; if(ND_EP[playerid] < 0) ND_EP[playerid] = 0;
+    new q[160]; format(q, sizeof q, "INSERT INTO `nova_ep` (`acc`,`ep`) VALUES (%d,%d) ON DUPLICATE KEY UPDATE `ep` = %d", PI[playerid][pID], ND_EP[playerid], ND_EP[playerid]);
+    mysql_tquery(connects, q, "", "");
+    if(n > 0) { new m[96]; format(m, sizeof m, "{4FC3F7}[EVENT]{FFFFFF} +%d EP (you have %d EP)", n, ND_EP[playerid]); SendClientMessage(playerid, -1, m); }
+    if(NA_App[playerid] == 3) ND_Screen(playerid);
+    return 1;
+}
+stock ND_Open(playerid, tab = 0)
+{
+    if(!gPlayerLogged[playerid]) return 1;
+    if(!NovaPLoaded[playerid]) return SendClientMessage(playerid, -1, "{FFCD00}[Daily]{FFFFFF} Loading, try again in a few seconds.");
+    NA_App[playerid] = 3; NA_Tab[playerid] = tab;
+    return ND_Screen(playerid);
+}
+stock ND_Screen(playerid)
+{
+    new item[400], r[32], ep[16], tab = NA_Tab[playerid];
+    NA_Fmt(ND_EP[playerid], ep);
+    format(NA_J, sizeof NA_J, "{\"t\":\"DAILY\",\"s\":\"Reward every day, daily tasks and the event shop\",\"ic\":\"D\",\"c\":\"#FFFFC83D\",\"chip\":\"%s EP\",\"tabs\":[\"Reward\",\"Tasks\",\"Event shop\"],\"tab\":%d,", ep, tab);
+    if(tab == 0)
+    {
+        new today = Nova_Today(), claimed = (NovaDLast[playerid] == today), cur, st[16];
+        cur = claimed ? ((NovaDStreak[playerid] - 1) % 7) : Nova_NextDay(playerid);
+        Nova_RewardText(cur, r, sizeof r);
+        format(st, sizeof st, "%d", claimed ? NovaDStreak[playerid] : (cur == 0 ? 0 : NovaDStreak[playerid]));
+        format(item, sizeof item, "\"hero\":{\"k\":\"DAILY REWARD\",\"big\":\"DAY %d\",\"bs\":\"%s\",\"bsc\":\"#FFFFD84A\",\"c\":\"#55FFC83D\",\"st\":[[\"Streak\",\"%s days\"],[\"Today\",\"%s\"]],\"d\":\"Log in every day. Miss a day and the streak starts again from day 1. Day 7 = big prize.\",\"btn\":[[\"%s\",\"claim\",\"%s\"]]},\"cols\":4,\"items\":[",
+            cur + 1, r, st, claimed ? ("Taken") : ("Ready"), claimed ? ("Come back tomorrow") : ("CLAIM"), claimed ? ("g") : ("y"));
+        NA_Add(item);
+        for(new d = 0; d < 7; d++)
+        {
+            Nova_RewardText(d, r, sizeof r);
+            if(d < cur || (claimed && d == cur)) format(item, sizeof item, "%s{\"img\":\"%d\",\"tag\":\"TAKEN\",\"tagc\":\"#CC2FD17A\",\"t\":\"Day %d\",\"p\":\"%s\",\"dim\":1}", d ? (",") : (""), d + 1, d + 1, r);
+            else if(d == cur) format(item, sizeof item, "%s{\"img\":\"%d\",\"tag\":\"TODAY\",\"tagc\":\"#CCFFB21C\",\"t\":\"Day %d\",\"p\":\"%s\",\"pc\":\"#FFFFD84A\",\"hl\":1}", d ? (",") : (""), d + 1, d + 1, r);
+            else format(item, sizeof item, "%s{\"img\":\"%d\",\"t\":\"Day %d\",\"p\":\"%s\"}", d ? (",") : (""), d + 1, d + 1, r);
+            NA_Add(item);
+        }
+        NA_Add("],\"foot\":\"Every reward also gives +5 EP for the event shop.\"}");
+    }
+    else if(tab == 1)
+    {
+        NP_CheckDay(playerid);
+        new lv = NP_Level(playerid), done = 0, xp[16];
+        for(new k = 0; k < 3; k++) if(NP_TDone[playerid] & (1 << k)) done++;
+        NA_Fmt(NP_Xp[playerid], xp);
+        format(item, sizeof item, "\"hero\":{\"k\":\"DAILY TASKS\",\"big\":\"%d/3\",\"bs\":\"done today\",\"bsc\":\"#FF5DFFA0\",\"c\":\"#559B6BFF\",\"st\":[[\"Nova Pass level\",\"%d\"],[\"Pass XP\",\"%s\"]],\"d\":\"3 new tasks every day at 00:00. Each task: +300 Pass XP and +10 EP. All 3: +20 EP bonus.\"},\"cols\":1,\"items\":[", done, lv, xp);
+        NA_Add(item);
+        for(new k = 0; k < 3; k++)
+        {
+            new id = NP_TaskId(k), pr = NP_TProg[playerid][k], g = NP_TaskGoal[id], isd = (NP_TDone[playerid] & (1 << k)) ? 1 : 0;
+            if(isd) format(item, sizeof item, "%s{\"row\":1,\"img\":\"%d\",\"tag\":\"DONE\",\"tagc\":\"#CC2FD17A\",\"t\":\"%s\",\"bar\":100,\"bt\":\"%d / %d\",\"p\":\"+300 XP  +10 EP\",\"dim\":1}", k ? (",") : (""), k + 1, NP_TaskName[id], g, g);
+            else format(item, sizeof item, "%s{\"row\":1,\"img\":\"%d\",\"t\":\"%s\",\"bar\":%d,\"bt\":\"%d / %d\",\"p\":\"+300 XP  +10 EP\"}", k ? (",") : (""), k + 1, NP_TaskName[id], g > 0 ? pr * 100 / g : 0, pr, g);
+            NA_Add(item);
+        }
+        NA_Add("],\"foot\":\"Tasks count by themselves while you play. Pass rewards: Menu -> Nova Pass.\"}");
+    }
+    else
+    {
+        format(item, sizeof item, "\"hero\":{\"k\":\"EVENT POINTS\",\"big\":\"%s\",\"bs\":\"EP\",\"bsc\":\"#FF4FC3F7\",\"c\":\"#554FC3F7\",\"st\":[[\"Daily reward\",\"+5 EP\"],[\"Each task\",\"+10 EP\"]],\"d\":\"Spend EP on cash, NC, EXP and Pass XP. EP never expire.\"},\"cols\":2,\"items\":[", ep);
+        NA_Add(item);
+        for(new s = 0; s < ND_SHOP; s++)
+        {
+            new can = ND_EP[playerid] >= ND_ShopCost[s];
+            format(item, sizeof item, "%s{\"img\":\"%s\",\"t\":\"%s\",\"p\":\"%d EP\",\"pc\":\"#FF4FC3F7\",\"btn\":[[\"%s\",\"buy|%d\",\"%s\"]]%s}", s ? (",") : (""), ND_ShopIcon[s], ND_ShopName[s], ND_ShopCost[s], can ? ("Buy") : ("Not enough EP"), s, can ? ("y") : ("g"), can ? ("") : (",\"dim\":1"));
+            NA_Add(item);
+        }
+        NA_Add("],\"foot\":\"Earn EP every day: claim the daily reward and finish the daily tasks.\"}");
+    }
+    return NA_Send(playerid);
+}
+stock ND_Action(playerid, const data[])
+{
+    if(!strcmp(data, "claim"))
+    {
+        if(NovaDLast[playerid] == Nova_Today()) return NA_Toast(playerid, "Already taken today. Come back tomorrow!");
+        Nova_ClaimDaily(playerid);
+        NA_Toast(playerid, "Daily reward taken!");
+        return ND_Screen(playerid);
+    }
+    if(!strcmp(data, "buy|", false, 4))
+    {
+        new s = strval(data[4]);
+        if(s < 0 || s >= ND_SHOP) return 1;
+        if(!ND_Loaded[playerid]) return NA_Toast(playerid, "Loading, try again");
+        if(ND_EP[playerid] < ND_ShopCost[s]) return NA_Toast(playerid, "Not enough EP");
+        ND_EP[playerid] -= ND_ShopCost[s];
+        switch(s)
+        {
+            case 0: GivePlayerMoneyEx(playerid, 25000, "Event shop");
+            case 1: GivePlayerMoneyEx(playerid, 100000, "Event shop");
+            case 2: { PI[playerid][pCoins] += 10; UpdatePlayerData(playerid, "pCoins", PI[playerid][pCoins]); }
+            case 3: { PI[playerid][pCoins] += 50; UpdatePlayerData(playerid, "pCoins", PI[playerid][pCoins]); }
+            case 4: { PI[playerid][pExp] += 1; UpdatePlayerData(playerid, "pExp", PI[playerid][pExp]); }
+            case 5: NP_AddXp(playerid, 500);
+        }
+        ND_AddEP(playerid, 0);   // saves + redraws
+        new m[96]; format(m, sizeof m, "Bought: %s", ND_ShopName[s]);
+        return NA_Toast(playerid, m);
+    }
+    return 1;
+}
+
+// =====================================================================================
+//  NOVA AUCTION (tablet app 4): free houses, flats and businesses are auctioned by the state.
+//  Up to 6 lots at a time, 2 hours each. A bid takes the cash at once; an outbid player gets it
+//  back to the bank. A bid in the last 2 minutes adds 2 minutes. The winner gets the property
+//  (when offline: on the next login). Table nova_auction, created automatically.
+// =====================================================================================
+#define AU_LOTS   6
+#define AU_LEN    (2*60*60)
+#define AU_SNIPE  120
+new AU_Id[AU_LOTS], AU_Kind[AU_LOTS], AU_Ref[AU_LOTS], AU_Start[AU_LOTS], AU_Bid[AU_LOTS], AU_Acc[AU_LOTS], AU_Name[AU_LOTS][MAX_PLAYER_NAME], AU_End[AU_LOTS], AU_Ready;
+new const AU_KindName[3][12] = {"House", "Flat", "Business"};
+
+stock AU_Init()
+{
+    mysql_tquery(connects, "CREATE TABLE IF NOT EXISTS `nova_auction` (`id` INT NOT NULL AUTO_INCREMENT PRIMARY KEY, `kind` INT NOT NULL, `ref` INT NOT NULL, `start` INT NOT NULL, `bid` INT NOT NULL DEFAULT 0, `acc` INT NOT NULL DEFAULT 0, `name` VARCHAR(24) NOT NULL DEFAULT '', `ends` INT NOT NULL, `state` INT NOT NULL DEFAULT 0)", "", "");
+    for(new l = 0; l < AU_LOTS; l++) AU_Id[l] = 0;
+    mysql_tquery(connects, "SELECT `id`,`kind`,`ref`,`start`,`bid`,`acc`,`name`,`ends` FROM `nova_auction` WHERE `state` = 0 ORDER BY `id` LIMIT 6", "AU_OnLoad", "");
+    SetTimer("AU_Tick", 30000, true);
+}
+forward AU_OnLoad();
+public AU_OnLoad()
+{
+    new rows = cache_num_rows();
+    for(new r = 0; r < rows && r < AU_LOTS; r++)
+    {
+        AU_Id[r] = cache_get_field_content_int(r, "id"); AU_Kind[r] = cache_get_field_content_int(r, "kind"); AU_Ref[r] = cache_get_field_content_int(r, "ref");
+        AU_Start[r] = cache_get_field_content_int(r, "start"); AU_Bid[r] = cache_get_field_content_int(r, "bid"); AU_Acc[r] = cache_get_field_content_int(r, "acc");
+        AU_End[r] = cache_get_field_content_int(r, "ends"); cache_get_field_content(r, "name", AU_Name[r], connects, MAX_PLAYER_NAME);
+    }
+    AU_Ready = 1;
+    return 1;
+}
+stock AU_PlayerByAcc(acc) { if(acc <= 0) return INVALID_PLAYER_ID; foreach(Player, i) if(gPlayerLogged[i] && PI[i][pID] == acc) return i; return INVALID_PLAYER_ID; }
+stock AU_Free(kind, ref)   // is the property still free?
+{
+    switch(kind)
+    {
+        case 0: return (ref >= 0 && ref < TOTALHOUSE && HouseInfo[ref][hOwned] == 0);
+        case 1: return (ref >= 0 && ref < apartment_count && ap_info[ref][ap_owner] == -1);
+        case 2: return (ref >= 1 && ref <= TOTALbusiness && !strcmp(businessInfo[ref][bOwner], "None", true));
+    }
+    return 0;
+}
+stock AU_Value(kind, ref)
+{
+    switch(kind) { case 0: return HouseInfo[ref][hValue]; case 1: return ap_info[ref][ap_price]; case 2: return businessInfo[ref][bPrice]; }
+    return 0;
+}
+stock AU_OnLot(kind, ref) { for(new l = 0; l < AU_LOTS; l++) if(AU_Id[l] && AU_Kind[l] == kind && AU_Ref[l] == ref) return 1; return 0; }
+stock AU_Title(l, out[], size)
+{
+    switch(AU_Kind[l])
+    {
+        case 0: format(out, size, "House #%d", AU_Ref[l]);
+        case 1: format(out, size, "Flat #%d", ap_info[AU_Ref[l]][ap_id]);
+        default: format(out, size, "%s (#%d)", businessInfo[AU_Ref[l]][bName], AU_Ref[l]);
+    }
+}
+stock AU_Refund(acc, amount, const why[])
+{
+    if(acc <= 0 || amount <= 0) return 1;
+    new p = AU_PlayerByAcc(acc);
+    if(p != INVALID_PLAYER_ID) { GiveBank(p, amount); new m[144]; format(m, sizeof m, "{FFB21C}[AUCTION]{FFFFFF} %s: {33AA33}%d rub{FFFFFF} returned to your bank.", why, amount); SendClientMessage(p, -1, m); if(NA_App[p] == 4) AU_Screen(p); }
+    else { new q[128]; format(q, sizeof q, "UPDATE `accounts` SET `pBank` = `pBank` + %d WHERE `pID` = %d", amount, acc); mysql_tquery(connects, q, "", ""); }
+    return 1;
+}
+stock AU_NewLot(l)   // fill slot l with a random free property
+{
+    for(new tries = 0; tries < 40; tries++)
+    {
+        new kind = random(3), ref, n;
+        switch(kind) { case 0: n = TOTALHOUSE; case 1: n = apartment_count; default: n = TOTALbusiness; }
+        if(n <= 0) continue;
+        ref = (kind == 2) ? 1 + random(n) : random(n);
+        if(!AU_Free(kind, ref) || AU_OnLot(kind, ref)) continue;
+        new v = AU_Value(kind, ref); if(v < 1000) continue;
+        AU_Kind[l] = kind; AU_Ref[l] = ref; AU_Start[l] = v / 2; AU_Bid[l] = 0; AU_Acc[l] = 0; AU_Name[l][0] = EOS; AU_End[l] = gettime() + AU_LEN;
+        new q[256]; format(q, sizeof q, "INSERT INTO `nova_auction` (`kind`,`ref`,`start`,`ends`) VALUES (%d,%d,%d,%d)", kind, ref, AU_Start[l], AU_End[l]);
+        mysql_tquery(connects, q, "AU_OnInsert", "d", l);
+        AU_Id[l] = -1;  // waiting for the id
+        return 1;
+    }
+    return 0;
+}
+forward AU_OnInsert(l);
+public AU_OnInsert(l) { AU_Id[l] = cache_insert_id(); return 1; }
+stock AU_Save(l) { if(AU_Id[l] <= 0) return 1; new q[200]; mysql_format(connects, q, sizeof q, "UPDATE `nova_auction` SET `bid`=%d,`acc`=%d,`name`='%e',`ends`=%d WHERE `id`=%d", AU_Bid[l], AU_Acc[l], AU_Name[l], AU_End[l], AU_Id[l]); return mysql_tquery(connects, q, "", ""); }
+
+stock AU_Give(playerid, kind, ref, price)   // 1 = given
+{
+    if(!AU_Free(kind, ref)) return 0;
+    switch(kind)
+    {
+        case 0:
+        {
+            if(PI[playerid][pPhousekey] != 255 && strcmp(PI[playerid][pNames], HouseInfo[PI[playerid][pPhousekey]][hOwner], true) == 0) return 0;
+            PI[playerid][pPhousekey] = ref; HouseInfo[ref][hOwned] = 1; HouseInfo[ref][hHel] = 0; HouseInfo[ref][hTakings] = 1500;
+            strmid(HouseInfo[ref][hOwner], PI[playerid][pNames], 0, strlen(PI[playerid][pNames]), 255);
+            SaveHouse(ref); BuyHouse(ref); UpdatePlayerData(playerid, "pPhousekey", PI[playerid][pPhousekey]);
+        }
+        case 1:
+        {
+            if(PI[playerid][APARTMENT] != -1 && PI[playerid][APARTMENT] != 0) return 0;
+            ap_info[ref][ap_owner] = PI[playerid][pID]; PI[playerid][APARTMENT] = ap_info[ref][ap_id];
+            format(ap_info[ref][ap_owner_name], MAX_PLAYER_NAME, PI[playerid][pNames]); ap_info[ref][ap_closed] = 0;
+            for(new i = 0; i < 8; i++) ap_info[ref][ap_improve][i] = 0;
+            new q[128]; format(q, sizeof q, "UPDATE `apartment` SET `a_improve` = '0|0|0|0|0|0|0|0' WHERE `a_id` = '%d' LIMIT 1", ap_info[ref][ap_id]); mysql_tquery(connects, q, "", "");
+            UpdatePlayerData(playerid, "apartment", PI[playerid][APARTMENT]); save_apartment(ref);
+        }
+        default:
+        {
+            if(GetPlayerbusiness(playerid) > 0) return 0;
+            businessInfo[ref][bBuyPrice] = price; businessInfo[ref][bTill] = 50;
+            strmid(businessInfo[ref][bOwner], PI[playerid][pNames], 0, strlen(PI[playerid][pNames]), MAX_PLAYER_NAME);
+            Savebusiness(ref); Updatebusiness(ref);
+        }
+    }
+    PlayerPlaySound(playerid, 31204, 0.0, 0.0, 0.0);
+    return 1;
+}
+stock AU_Finish(l)
+{
+    new t[48]; AU_Title(l, t, sizeof t);
+    if(AU_Acc[l] > 0)
+    {
+        new p = AU_PlayerByAcc(AU_Acc[l]);
+        if(p != INVALID_PLAYER_ID)
+        {
+            if(AU_Give(p, AU_Kind[l], AU_Ref[l], AU_Bid[l]))
+            {
+                new m[160]; format(m, sizeof m, "{FFB21C}[AUCTION]{FFFFFF} You won {FFB21C}%s{FFFFFF} for {33AA33}%d rub{FFFFFF}! It is yours now.", t, AU_Bid[l]); SendClientMessage(p, -1, m);
+                GameTextForPlayer(p, "~y~AUCTION~n~~w~YOU WON!", 4000, 1);
+                new q[96]; format(q, sizeof q, "UPDATE `nova_auction` SET `state` = 2 WHERE `id` = %d", AU_Id[l]); mysql_tquery(connects, q, "", "");
+            }
+            else { AU_Refund(AU_Acc[l], AU_Bid[l], "You already own one of this kind or it was sold"); new q[96]; format(q, sizeof q, "UPDATE `nova_auction` SET `state` = 3 WHERE `id` = %d", AU_Id[l]); mysql_tquery(connects, q, "", ""); }
+        }
+        else { new q[96]; format(q, sizeof q, "UPDATE `nova_auction` SET `state` = 1 WHERE `id` = %d", AU_Id[l]); mysql_tquery(connects, q, "", ""); } // given on login
+    }
+    else { new q[96]; format(q, sizeof q, "UPDATE `nova_auction` SET `state` = 3 WHERE `id` = %d", AU_Id[l]); mysql_tquery(connects, q, "", ""); }
+    AU_Id[l] = 0;
+}
+forward AU_Tick();
+public AU_Tick()
+{
+    if(!AU_Ready) return 1;
+    new now = gettime();
+    for(new l = 0; l < AU_LOTS; l++)
+    {
+        if(AU_Id[l] > 0 && now >= AU_End[l]) AU_Finish(l);
+        else if(AU_Id[l] > 0 && AU_Acc[l] == 0 && !AU_Free(AU_Kind[l], AU_Ref[l])) { new q[96]; format(q, sizeof q, "UPDATE `nova_auction` SET `state` = 3 WHERE `id` = %d", AU_Id[l]); mysql_tquery(connects, q, "", ""); AU_Id[l] = 0; }
+        if(AU_Id[l] == 0) AU_NewLot(l);
+    }
+    return 1;
+}
+stock AU_Login(playerid)   // won while offline
+{
+    new q[160]; format(q, sizeof q, "SELECT `id`,`kind`,`ref`,`bid` FROM `nova_auction` WHERE `state` = 1 AND `acc` = %d", PI[playerid][pID]);
+    return mysql_tquery(connects, q, "AU_OnLogin", "dd", playerid, PI[playerid][pID]);
+}
+forward AU_OnLogin(playerid, acc);
+public AU_OnLogin(playerid, acc)
+{
+    if(!IsPlayerConnected(playerid) || PI[playerid][pID] != acc) return 1;
+    for(new r = 0, rows = cache_num_rows(); r < rows; r++)
+    {
+        new id = cache_get_field_content_int(r, "id"), kind = cache_get_field_content_int(r, "kind"), ref = cache_get_field_content_int(r, "ref"), bid = cache_get_field_content_int(r, "bid"), q[96];
+        if(AU_Give(playerid, kind, ref, bid)) { new m[144]; format(m, sizeof m, "{FFB21C}[AUCTION]{FFFFFF} While you were away you won a %s for %d rub. It is yours!", AU_KindName[kind], bid); SendClientMessage(playerid, -1, m); format(q, sizeof q, "UPDATE `nova_auction` SET `state` = 2 WHERE `id` = %d", id); }
+        else { AU_Refund(acc, bid, "Auction lot could not be given"); format(q, sizeof q, "UPDATE `nova_auction` SET `state` = 3 WHERE `id` = %d", id); }
+        mysql_tquery(connects, q, "", "");
+    }
+    return 1;
+}
+stock AU_Step(l) { new s = AU_Start[l] / 20; return s < 1000 ? 1000 : s; }   // +5%
+stock AU_Next(l) return AU_Bid[l] ? AU_Bid[l] + AU_Step(l) : AU_Start[l];
+stock AU_Open(playerid) { if(!gPlayerLogged[playerid]) return 1; NA_App[playerid] = 4; NA_Tab[playerid] = 0; return AU_Screen(playerid); }
+stock AU_Screen(playerid)
+{
+    new item[460], t[48], cash[20], b[20], nx[20], left, n = 0, tab = NA_Tab[playerid], now = gettime();
+    NA_Fmt(PI[playerid][pCash], cash);
+    format(NA_J, sizeof NA_J, "{\"t\":\"AUCTION\",\"s\":\"State auction: houses, flats and businesses. Highest bid wins.\",\"ic\":\"AU\",\"c\":\"#FFFFB21C\",\"chip\":\"%s rub\",\"tabs\":[\"All lots\",\"Houses\",\"Flats\",\"Business\",\"My bids\"],\"tab\":%d,\"cols\":2,\"items\":[", cash, tab);
+    for(new l = 0; l < AU_LOTS; l++)
+    {
+        if(AU_Id[l] <= 0) continue;
+        if(tab >= 1 && tab <= 3 && AU_Kind[l] != tab - 1) continue;
+        if(tab == 4 && AU_Acc[l] != PI[playerid][pID]) continue;
+        AU_Title(l, t, sizeof t); left = AU_End[l] - now; if(left < 0) left = 0;
+        NA_Fmt(AU_Bid[l] ? AU_Bid[l] : AU_Start[l], b); NA_Fmt(AU_Next(l), nx);
+        new mine = (AU_Acc[l] == PI[playerid][pID]), d[80];
+        if(AU_Acc[l]) format(d, sizeof d, "Top bid: %s  -  ends in %dh %02dm", AU_Name[l], left / 3600, (left % 3600) / 60);
+        else format(d, sizeof d, "No bids yet  -  ends in %dh %02dm", left / 3600, (left % 3600) / 60);
+        if(mine) format(item, sizeof item, "%s{\"img\":\"%s\",\"tag\":\"YOU LEAD\",\"tagc\":\"#CC2FD17A\",\"t\":\"%s\",\"b\":\"%s\",\"d\":\"%s\",\"p\":\"%s rub\",\"hl\":1}", n ? (",") : (""), AU_Kind[l] == 2 ? ("BIZ") : (AU_Kind[l] == 1 ? ("FLAT") : ("HOME")), t, AU_KindName[AU_Kind[l]], d, b);
+        else format(item, sizeof item, "%s{\"img\":\"%s\",\"t\":\"%s\",\"b\":\"%s\",\"d\":\"%s\",\"p\":\"%s rub\",\"p2\":\"Next bid: %s\",\"p2c\":\"#FFFFD84A\",\"btn\":[[\"Bid %s\",\"bid|%d\",\"y\"],[\"Show on map\",\"gps|%d\",\"g\"]]}", n ? (",") : (""), AU_Kind[l] == 2 ? ("BIZ") : (AU_Kind[l] == 1 ? ("FLAT") : ("HOME")), t, AU_KindName[AU_Kind[l]], d, b, nx, nx, l, l);
+        NA_Add(item); n++;
+    }
+    NA_Add("],\"empty\":\"");
+    NA_Add(tab == 4 ? ("You have no bids right now.") : ("No lots here right now. New lots come every few minutes."));
+    NA_Add("\",\"foot\":\"A bid takes the cash from your hands. If someone bids more, your money goes back to your bank. A bid in the last 2 minutes adds 2 minutes.\",\"fbtn\":[[\"Container auction (GPS)\",\"cont\",\"g\"]]}");
+    return NA_Send(playerid);
+}
+stock AU_Action(playerid, const data[])
+{
+    if(!strcmp(data, "cont")) { NA_Close(playerid); SendClientMessage(playerid, 0xFFCD00FF, "Container auction: choose \"Containers\" in the GPS to go there."); return pc_cmd_gps(playerid); }
+    new l = strval(data[4]);
+    if(l < 0 || l >= AU_LOTS || AU_Id[l] <= 0) return AU_Screen(playerid);
+    if(!strcmp(data, "gps|", false, 4))
+    {
+        new Float:x, Float:y, Float:z;
+        switch(AU_Kind[l])
+        {
+            case 0: x = HouseInfo[AU_Ref[l]][hEntrancex], y = HouseInfo[AU_Ref[l]][hEntrancey], z = HouseInfo[AU_Ref[l]][hEntrancez];
+            case 1: x = ap_info[AU_Ref[l]][ap_pos][0], y = ap_info[AU_Ref[l]][ap_pos][1], z = ap_info[AU_Ref[l]][ap_pos][2];
+            default: x = businessInfo[AU_Ref[l]][bEntrx], y = businessInfo[AU_Ref[l]][bEntry], z = businessInfo[AU_Ref[l]][bEntrz];
+        }
+        SetPlayerCheckpoint(playerid, x, y, z, 3.0);
+        return NA_Toast(playerid, "Marked on your map");
+    }
+    if(!strcmp(data, "bid|", false, 4))
+    {
+        if(AU_Acc[l] == PI[playerid][pID]) return NA_Toast(playerid, "You already have the top bid");
+        if(gettime() >= AU_End[l]) return NA_Toast(playerid, "This auction has ended");
+        if(!AU_Free(AU_Kind[l], AU_Ref[l])) return NA_Toast(playerid, "This property is no longer free");
+        switch(AU_Kind[l])
+        {
+            case 0: if(PI[playerid][pPhousekey] != 255 && strcmp(PI[playerid][pNames], HouseInfo[PI[playerid][pPhousekey]][hOwner], true) == 0) return NA_Toast(playerid, "You already have a house");
+            case 1: if(PI[playerid][APARTMENT] != -1 && PI[playerid][APARTMENT] != 0) return NA_Toast(playerid, "You already have a flat");
+            default: if(GetPlayerbusiness(playerid) > 0) return NA_Toast(playerid, "You already have a business");
+        }
+        for(new k = 0; k < AU_LOTS; k++) if(k != l && AU_Id[k] > 0 && AU_Acc[k] == PI[playerid][pID] && AU_Kind[k] == AU_Kind[l]) return NA_Toast(playerid, "You already lead another lot of this kind");
+        new price = AU_Next(l);
+        if(PI[playerid][pCash] < price) return NA_Toast(playerid, "Not enough cash on hand");
+        GivePlayerMoneyEx(playerid, -price, "Auction bid");
+        new oldAcc = AU_Acc[l], oldBid = AU_Bid[l];
+        AU_Bid[l] = price; AU_Acc[l] = PI[playerid][pID]; format(AU_Name[l], MAX_PLAYER_NAME, "%s", PI[playerid][pNames]);
+        if(AU_End[l] - gettime() < AU_SNIPE) AU_End[l] = gettime() + AU_SNIPE;
+        AU_Save(l);
+        AU_Refund(oldAcc, oldBid, "You were outbid");
+        NA_Toast(playerid, "Bid placed! You lead this lot.");
+        foreach(Player, i) if(NA_App[i] == 4 && i != playerid) AU_Screen(i);
+        return AU_Screen(playerid);
+    }
+    return 1;
+}
+
+// =====================================================================================
+//  NOVA JOB CENTER (tablet app 5 + marker at the Transport Depot)
+//  New jobs: Postman, Garbage collector, Trucker, Cash collector (vehicle shifts with GPS markers)
+//  and Sorting center (a quick parcel sorting game in the tablet). Old jobs are listed with a map button.
+//  Walk into the Job Center marker and the menu opens by itself.
+// =====================================================================================
+#define JC_N        5
+#define JC_POST     1
+#define JC_TRASH    2
+#define JC_TRUCK    3
+#define JC_CASH     4
+#define JC_SORT     5
+new const Float:JC_Pos[3] = {-26.0, 462.0, 12.3};   // next to the depot NPCs
+new const JC_Name[JC_N + 1][24] = {"", "Postman", "Garbage collector", "Trucker", "Cash collector", "Sorting center"};
+new const JC_Model[JC_N + 1] = {0, 462, 408, 499, 428, 0};
+new const JC_Stops[JC_N + 1] = {0, 6, 8, 1, 5, 0};
+new const JC_Pay[JC_N + 1]   = {0, 350, 400, 0, 650, 60};
+new const JC_Lvl[JC_N + 1]   = {0, 1, 1, 2, 3, 1};
+new const JC_Desc[JC_N + 1][96] = {"", "Scooter. Bring letters to 6 houses.", "Garbage truck. Empty 8 bins near houses.", "Box truck. Bring cargo to a business. Pay by distance.", "Armoured van. Collect cash from 5 businesses.", "Tablet game: put each parcel on the right shelf."};
+new JC_Job[MAX_PLAYERS], JC_Veh[MAX_PLAYERS], JC_Left[MAX_PLAYERS], JC_Earn[MAX_PLAYERS], JC_Away[MAX_PLAYERS], JC_Near[MAX_PLAYERS], JC_TruckPay[MAX_PLAYERS];
+new JC_SortAns[MAX_PLAYERS], JC_SortT[MAX_PLAYERS], JC_SortN[MAX_PLAYERS];
+new const JC_City[3][12] = {"Arzamas", "Yuzhny", "Batyrevo"};
+new const JC_Kind[4][16] = {"Letter", "Small box", "Big box", "Fragile"};
+
+stock JC_Init()
+{
+    CreateDynamic3DTextLabel("{FFB21C}JOB CENTER\n{FFFFFF}Postman  -  Garbage  -  Trucker\nCash collector  -  Sorting center\n{AFAFAF}walk in to open", -1, JC_Pos[0], JC_Pos[1], JC_Pos[2] + 0.9, 25.0);
+    CreateDynamicPickup(1239, 1, JC_Pos[0], JC_Pos[1], JC_Pos[2]);
+    CreateDynamicMapIcon(JC_Pos[0], JC_Pos[1], JC_Pos[2], 56, -1, 0, -1, -1, 400.0);
+    SetTimer("JC_Tick", 1000, true);
+}
+stock JC_Open(playerid) { if(!gPlayerLogged[playerid]) return 1; NA_App[playerid] = 5; NA_Tab[playerid] = 0; return JC_Screen(playerid); }
+stock JC_AtCenter(playerid) return IsPlayerInRangeOfPoint(playerid, 12.0, JC_Pos[0], JC_Pos[1], JC_Pos[2]);
+stock JC_Screen(playerid)
+{
+    new item[420], cash[20], tab = NA_Tab[playerid], at = JC_AtCenter(playerid);
+    if(tab == 2) return JC_SortScreen(playerid);
+    NA_Fmt(PI[playerid][pCash], cash);
+    format(NA_J, sizeof NA_J, "{\"t\":\"JOB CENTER\",\"s\":\"%s\",\"ic\":\"JC\",\"c\":\"#FFFFB21C\",\"chip\":\"%s rub\",\"tabs\":[\"New jobs\",\"Other jobs\",\"Sorting center\"],\"tab\":%d,\"cols\":2,\"items\":[",
+        at ? ("Pick a job and start your shift right here.") : ("Shifts start at the Job Center (Transport Depot). Press Map to go there."), cash, tab);
+    if(tab == 0)
+    {
+        for(new j = 1; j <= 4; j++)
+        {
+            new pay[32], st = (JC_Job[playerid] == j);
+            if(j == JC_TRUCK) format(pay, sizeof pay, "by distance"); else format(pay, sizeof pay, "$%d x %d", JC_Pay[j], JC_Stops[j]);
+            if(st) format(item, sizeof item, "%s{\"img\":\"%d\",\"tag\":\"ON SHIFT\",\"tagc\":\"#CC2FD17A\",\"t\":\"%s\",\"d\":\"%s\",\"p\":\"%s\",\"btn\":[[\"End shift\",\"end\",\"r\"]],\"hl\":1}", j > 1 ? (",") : (""), j, JC_Name[j], JC_Desc[j], pay);
+            else if(PI[playerid][pLevel] < JC_Lvl[j]) format(item, sizeof item, "%s{\"img\":\"%d\",\"tag\":\"LEVEL %d\",\"tagc\":\"#CCFF5D7A\",\"t\":\"%s\",\"d\":\"%s\",\"p\":\"%s\",\"dim\":1}", j > 1 ? (",") : (""), j, JC_Lvl[j], JC_Name[j], JC_Desc[j], pay);
+            else if(at) format(item, sizeof item, "%s{\"img\":\"%d\",\"t\":\"%s\",\"d\":\"%s\",\"p\":\"%s\",\"btn\":[[\"Start shift\",\"go|%d\",\"y\"]]}", j > 1 ? (",") : (""), j, JC_Name[j], JC_Desc[j], pay, j);
+            else format(item, sizeof item, "%s{\"img\":\"%d\",\"t\":\"%s\",\"d\":\"%s\",\"p\":\"%s\",\"btn\":[[\"Map\",\"map\",\"g\"]]}", j > 1 ? (",") : (""), j, JC_Name[j], JC_Desc[j], pay);
+            NA_Add(item);
+        }
+        NA_Add("],\"foot\":\"Leave your work vehicle for 2 minutes and the shift ends. Money is paid at every stop.\"}");
+    }
+    else
+    {
+        NA_Add("{\"img\":\"BUS\",\"t\":\"Bus and taxi\",\"d\":\"Transport Depot\",\"btn\":[[\"Map\",\"old|0\",\"g\"]]},");
+        NA_Add("{\"img\":\"ORE\",\"t\":\"Mine\",\"d\":\"Dig ore, sell it, buy items\",\"btn\":[[\"Map\",\"old|1\",\"g\"]]},");
+        NA_Add("{\"img\":\"OIL\",\"t\":\"Oil field\",\"d\":\"Fix oil pumps\",\"btn\":[[\"Map\",\"old|2\",\"g\"]]},");
+        NA_Add("{\"img\":\"PZ\",\"t\":\"Pizza delivery\",\"d\":\"Deliver pizza to customers\",\"btn\":[[\"Map\",\"old|3\",\"g\"]]}");
+        NA_Add("],\"foot\":\"These jobs have their own place in the city.\"}");
+    }
+    return NA_Send(playerid);
+}
+stock JC_SortNew(playerid) { JC_SortAns[playerid] = random(3); JC_SortT[playerid] = random(4); return 1; }
+stock JC_SortScreen(playerid)
+{
+    new item[420], cash[20];
+    NA_Fmt(PI[playerid][pCash], cash);
+    if(JC_Job[playerid] != JC_SORT)
+    {
+        format(NA_J, sizeof NA_J, "{\"t\":\"JOB CENTER\",\"s\":\"Sorting center\",\"ic\":\"JC\",\"c\":\"#FFFFB21C\",\"chip\":\"%s rub\",\"tabs\":[\"New jobs\",\"Other jobs\",\"Sorting center\"],\"tab\":2,\"hero\":{\"k\":\"SORTING CENTER\",\"big\":\"$%d\",\"bs\":\"per parcel\",\"c\":\"#55FFB21C\",\"st\":[[\"Wrong shelf\",\"-$30\"],[\"Level\",\"1+\"]],\"d\":\"Read the city on the parcel and put it on the right shelf. Works only at the Job Center.\",\"btn\":[[\"%s\",\"%s\",\"y\"]]},\"cols\":1,\"items\":[],\"empty\":\" \"}",
+            cash, JC_Pay[JC_SORT], JC_AtCenter(playerid) ? ("Start sorting") : ("Map to Job Center"), JC_AtCenter(playerid) ? ("go|5") : ("map"));
+        return NA_Send(playerid);
+    }
+    format(NA_J, sizeof NA_J, "{\"t\":\"JOB CENTER\",\"s\":\"Sorting center\",\"ic\":\"JC\",\"c\":\"#FFFFB21C\",\"chip\":\"%s rub\",\"tabs\":[\"New jobs\",\"Other jobs\",\"Sorting center\"],\"tab\":2,", cash);
+    format(item, sizeof item, "\"hero\":{\"k\":\"PARCEL #%d\",\"big\":\"%s\",\"bs\":\"%s\",\"bsc\":\"#FFFFD84A\",\"c\":\"#55FFB21C\",\"st\":[[\"Sorted\",\"%d\"],[\"Earned\",\"$%d\"]],\"d\":\"Put it on the shelf of this city.\",\"btn\":[[\"Stop\",\"end\",\"r\"]]},\"cols\":3,\"items\":[",
+        JC_SortN[playerid] + 1, JC_City[JC_SortAns[playerid]], JC_Kind[JC_SortT[playerid]], JC_SortN[playerid], JC_Earn[playerid]);
+    NA_Add(item);
+    for(new k = 0; k < 3; k++) { format(item, sizeof item, "%s{\"img\":\"%c\",\"t\":\"%s\",\"btn\":[[\"Put here\",\"s|%d\",\"y\"]]}", k ? (",") : (""), JC_City[k][0], JC_City[k], k); NA_Add(item); }
+    NA_Add("]}");
+    return NA_Send(playerid);
+}
+stock JC_PickStop(playerid, &Float:x, &Float:y, &Float:z)   // a house / business entrance not too close, not too far
+{
+    new Float:px, Float:py, Float:pz; GetPlayerPos(playerid, px, py, pz);
+    for(new t = 0; t < 60; t++)
+    {
+        new useBiz = (JC_Job[playerid] == JC_TRUCK || JC_Job[playerid] == JC_CASH) ? 1 : 0;
+        if(useBiz && TOTALbusiness > 0) { new b = 1 + random(TOTALbusiness); x = businessInfo[b][bEntrx]; y = businessInfo[b][bEntry]; z = businessInfo[b][bEntrz]; }
+        else if(TOTALHOUSE > 0) { new h = random(TOTALHOUSE); x = HouseInfo[h][hEntrancex]; y = HouseInfo[h][hEntrancey]; z = HouseInfo[h][hEntrancez]; }
+        else return 0;
+        if(z > 500.0 || (x == 0.0 && y == 0.0)) continue;
+        new Float:d = floatsqroot((x - px) * (x - px) + (y - py) * (y - py));
+        if(JC_Job[playerid] == JC_TRUCK) { if(d < 700.0 && t < 50) continue; }
+        else if((d < 80.0 || d > 1400.0) && t < 50) continue;
+        return 1;
+    }
+    return 0;
+}
+stock JC_Next(playerid)
+{
+    new Float:x, Float:y, Float:z;
+    if(!JC_PickStop(playerid, x, y, z)) return JC_End(playerid, "no place found");
+    if(JC_Job[playerid] == JC_TRUCK)
+    {
+        new Float:px, Float:py, Float:pz; GetPlayerPos(playerid, px, py, pz);
+        JC_TruckPay[playerid] = floatround(floatsqroot((x - px) * (x - px) + (y - py) * (y - py)) * 2.2);
+        if(JC_TruckPay[playerid] < 1500) JC_TruckPay[playerid] = 1500;
+    }
+    SetPlayerCheckpoint(playerid, x, y, z, 5.0);
+    new m[128]; format(m, sizeof m, "{FFB21C}[%s]{FFFFFF} Next stop is marked on your map (%d left).", JC_Name[JC_Job[playerid]], JC_Left[playerid]);
+    return SendClientMessage(playerid, -1, m);
+}
+stock JC_Start(playerid, j)
+{
+    if(JC_Job[playerid]) return NA_Toast(playerid, "You are already on a shift");
+    if(!JC_AtCenter(playerid)) return NA_Toast(playerid, "Come to the Job Center first");
+    if(PI[playerid][pLevel] < JC_Lvl[j]) return NA_Toast(playerid, "Your level is too low");
+    if(NB_Veh[playerid]) return NA_Toast(playerid, "Finish your bus/taxi shift first");
+    JC_Job[playerid] = j; JC_Earn[playerid] = 0; JC_Away[playerid] = 0; JC_Veh[playerid] = 0;
+    if(j == JC_SORT) { JC_SortN[playerid] = 0; JC_SortNew(playerid); return JC_SortScreen(playerid); }
+    new Float:x, Float:y, Float:z, Float:a; GetPlayerPos(playerid, x, y, z); GetPlayerFacingAngle(playerid, a);
+    x += 5.0 * floatcos(a, degrees); y += 5.0 * floatsin(a, degrees);   // to the right of the player
+    new v = CreateVehicle(JC_Model[j], x, y, z + 0.6, a, 1, 1, -1);
+    if(v == INVALID_VEHICLE_ID) { JC_Job[playerid] = 0; return NA_Toast(playerid, "Could not create the vehicle"); }
+    SetVehicleData(v, V_FUEL, 100.0); SetVehicleNumberPlate(v, "NOVA JOB");
+    new e, l, al, d, bn, bo, ob; GetVehicleParamsEx(v, e, l, al, d, bn, bo, ob); SetVehicleParamsEx(v, 1, l, al, 0, bn, bo, ob);
+    JC_Veh[playerid] = v; JC_Left[playerid] = JC_Stops[j];
+    PutPlayerInVehicle(playerid, v, 0);
+    NA_Close(playerid);
+    new m[144]; format(m, sizeof m, "{FFB21C}[JOB CENTER]{FFFFFF} Shift started: {FFB21C}%s{FFFFFF}. Drive to the marker on your map.", JC_Name[j]); SendClientMessage(playerid, -1, m);
+    return JC_Next(playerid);
+}
+stock JC_End(playerid, const why[])
+{
+    if(!JC_Job[playerid]) return 1;
+    if(JC_Veh[playerid] && JC_Job[playerid] != JC_SORT) { DisablePlayerCheckpoint(playerid); DestroyVehicle(JC_Veh[playerid]); }
+    if(IsPlayerConnected(playerid)) { new m[144]; format(m, sizeof m, "{FFB21C}[%s]{FFFFFF} Shift ended (%s). You earned {33AA33}$%d{FFFFFF}.", JC_Name[JC_Job[playerid]], why, JC_Earn[playerid]); SendClientMessage(playerid, -1, m); }
+    JC_Job[playerid] = 0; JC_Veh[playerid] = 0;
+    return 1;
+}
+stock JC_OnCP(playerid)   // 1 = this checkpoint was ours
+{
+    new j = JC_Job[playerid];
+    if(!j || j == JC_SORT || !JC_Veh[playerid]) return 0;
+    if(GetPlayerVehicleID(playerid) != JC_Veh[playerid]) { SendClientMessage(playerid, -1, "{FFB21C}[JOB]{FFFFFF} Come here in your work vehicle."); return 1; }
+    DisablePlayerCheckpoint(playerid);
+    new pay = (j == JC_TRUCK) ? JC_TruckPay[playerid] : JC_Pay[j];
+    GivePlayerMoneyEx(playerid, pay, "Job center");
+    JC_Earn[playerid] += pay; JC_Left[playerid]--;
+    NP_AddXp(playerid, 20);
+    new m[128]; format(m, sizeof m, "~g~+$%d", pay); GameTextForPlayer(playerid, m, 2000, 1);
+    if(JC_Left[playerid] <= 0)
+    {
+        if(j != JC_TRUCK) { new bonus = JC_Pay[j]; GivePlayerMoneyEx(playerid, bonus, "Job center bonus"); JC_Earn[playerid] += bonus; SendClientMessage(playerid, -1, "{33AA33}[JOB]{FFFFFF} Route done! Bonus paid. A new route starts."); }
+        JC_Left[playerid] = JC_Stops[j];
+    }
+    JC_Next(playerid);
+    return 1;
+}
+forward JC_Tick();
+public JC_Tick()
+{
+    NHL_Tick();
+    foreach(Player, i)
+    {
+        if(!gPlayerLogged[i]) continue;
+        new at = IsPlayerInRangeOfPoint(i, 2.0, JC_Pos[0], JC_Pos[1], JC_Pos[2]) && !IsPlayerInAnyVehicle(i);
+        if(at && !JC_Near[i]) { JC_Near[i] = 1; JC_Open(i); }
+        else if(!at && !IsPlayerInRangeOfPoint(i, 4.0, JC_Pos[0], JC_Pos[1], JC_Pos[2])) JC_Near[i] = 0;
+        if(JC_Job[i] && JC_Job[i] != JC_SORT)
+        {
+            if(GetPlayerVehicleID(i) == JC_Veh[i]) JC_Away[i] = 0;
+            else if(++JC_Away[i] == 30) SendClientMessage(i, -1, "{FFB21C}[JOB]{FFFFFF} Get back into your work vehicle or the shift ends in 90 seconds.");
+            else if(JC_Away[i] >= 120) JC_End(i, "you left the vehicle");
+        }
+        if(JC_Job[i] == JC_SORT && !JC_AtCenter(i)) JC_End(i, "you left the Job Center");
+    }
+    return 1;
+}
+stock JC_OnDisconnect(playerid) { JC_End(playerid, "disconnect"); JC_Near[playerid] = 0; return 1; }
+stock JC_OnVehicleDeath(vehicleid) { foreach(Player, i) if(JC_Job[i] && JC_Veh[i] == vehicleid) { JC_Veh[i] = 0; JC_Job[i] = JC_Job[i]; JC_End(i, "the vehicle was destroyed"); } return 1; }
+stock JC_Action(playerid, const data[])
+{
+    if(!strcmp(data, "map")) { SetPlayerCheckpoint(playerid, JC_Pos[0], JC_Pos[1], JC_Pos[2], 3.0); NA_Close(playerid); return SendClientMessage(playerid, 0xFFB21CFF, "[JOB CENTER]{FFFFFF} Marked on your map."); }
+    if(!strcmp(data, "end")) { JC_End(playerid, "you ended it"); return JC_Screen(playerid); }
+    if(!strcmp(data, "go|", false, 3)) { new j = strval(data[3]); if(j < 1 || j > JC_N) return 1; return JC_Start(playerid, j); }
+    if(!strcmp(data, "old|", false, 4))
+    {
+        switch(strval(data[4]))
+        {
+            case 0: SetPlayerCheckpoint(playerid, -44.6, 467.0, 12.0, 6.0);
+            case 1: SetPlayerCheckpoint(playerid, NMJ_OFFICE[0], NMJ_OFFICE[1], NMJ_OFFICE[2], 4.0);
+            case 2: SetPlayerCheckpoint(playerid, NO_Office[0], NO_Office[1], NO_Office[2], 4.0);
+            default: SetPlayerCheckpoint(playerid, -43.111511, 919.642456, 12.001962, 6.0);
+        }
+        NA_Close(playerid); return SendClientMessage(playerid, 0xFFB21CFF, "[JOB CENTER]{FFFFFF} Marked on your map.");
+    }
+    if(!strcmp(data, "s|", false, 2) && JC_Job[playerid] == JC_SORT)
+    {
+        new t = GetTickCount(); if(t - GetPVarInt(playerid, "JC_SortT") < 900) return 1; SetPVarInt(playerid, "JC_SortT", t);
+        if(strval(data[2]) == JC_SortAns[playerid]) { GivePlayerMoneyEx(playerid, JC_Pay[JC_SORT], "Sorting center"); JC_Earn[playerid] += JC_Pay[JC_SORT]; JC_SortN[playerid]++; if(JC_SortN[playerid] % 25 == 0) NP_AddXp(playerid, 50); }
+        else { if(PI[playerid][pCash] >= 30) { GivePlayerMoneyEx(playerid, -30, "Sorting mistake"); JC_Earn[playerid] -= 30; } NA_Toast(playerid, "Wrong shelf! -$30"); }
+        JC_SortNew(playerid);
+        return JC_SortScreen(playerid);
+    }
+    return 1;
+}
+
+// =====================================================================================
+//  NOVA BLACK MARKET (tablet app 6, OCG members only): illegal goods, car theft orders, Van War entry
+// =====================================================================================
+#define BM_N 7
+new const BM_Name[BM_N][24]  = {"Mask", "Body armour", "Desert Eagle", "MP5", "AK-47", "Car theft order", "Stolen goods"};
+new const BM_Desc[BM_N][64]  = {"Hide your name: /mask", "Full armour at once", "+50 bullets", "+150 bullets", "+120 bullets", "Vladimir sends you an expensive car to steal", "Sell items you found (5 000 each)"};
+new const BM_Price[BM_N]     = {8000, 12000, 35000, 60000, 90000, 5000, 0};
+new const BM_Icon[BM_N][6]   = {"MSK", "ARM", "DE", "MP5", "AK", "CAR", "$"};
+new BM_Last[MAX_PLAYERS];
+
+stock BM_Open(playerid)
+{
+    if(!gPlayerLogged[playerid]) return 1;
+    if(!NR_IsGang(NR_Fac(playerid))) return SendClientMessage(playerid, COLOR_GREY, "The Black Market only trusts OCG members.");
+    NA_App[playerid] = 6; NA_Tab[playerid] = 0;
+    return BM_Screen(playerid);
+}
+stock BM_Screen(playerid)
+{
+    new item[400], cash[20], tab = NA_Tab[playerid];
+    NA_Fmt(PI[playerid][pCash], cash);
+    format(NA_J, sizeof NA_J, "{\"t\":\"BLACK MARKET\",\"s\":\"No questions asked. Cash only.\",\"ic\":\"BM\",\"c\":\"#FF8A8A99\",\"chip\":\"%s rub\",\"tabs\":[\"Goods\",\"Van War\",\"Biz War\"],\"tab\":%d,", cash, tab);
+    if(tab == 0)
+    {
+        NA_Add("\"cols\":2,\"items\":[");
+        for(new i = 0; i < BM_N - 1; i++)
+        {
+            new pr[20]; NA_Fmt(BM_Price[i], pr);
+            format(item, sizeof item, "%s{\"img\":\"%s\",\"t\":\"%s\",\"d\":\"%s\",\"p\":\"%s rub\",\"btn\":[[\"Buy\",\"b|%d\",\"y\"]]}", i ? (",") : (""), BM_Icon[i], BM_Name[i], BM_Desc[i], pr, i);
+            NA_Add(item);
+        }
+        NA_Add("],\"foot\":\"Police can see you breaking into cars. Weapons are for your OCG business only.\"}");
+    }
+    else if(tab == 2)
+    {
+        new f = PI[playerid][pMember], mine = 0, n = 0, near = 0;
+        for(new i = 1; i <= TOTALbusiness; i++) { if(businessInfo[i][bMafia] == f) mine++; if(IsPlayerInRangeOfPoint(playerid, 3.0, businessInfo[i][bEntrx], businessInfo[i][bEntry], businessInfo[i][bEntrz])) near = i; }
+        format(item, sizeof item, "\"hero\":{\"k\":\"BIZ WAR\",\"big\":\"%d\",\"bs\":\"businesses under your OCG\",\"c\":\"#55FF4D6D\",\"st\":[[\"Time\",\"09:00-22:00\"],[\"Rank\",\"9+ starts\"]],\"d\":\"%s\"%s},\"cols\":2,\"items\":[",
+            mine, near ? ("You are at a business door. Start the capture: the owners get 5 minutes to come to the meeting zone.") : ("Go to a business door (Map) to start a capture. Win the fight in the zone and the business pays your OCG."),
+            (near && PI[playerid][pRank] >= 9) ? (",\"btn\":[[\"Start capture here\",\"bw\",\"r\"]]") : (""));
+        NA_Add(item);
+        for(new i = 1; i <= TOTALbusiness && n < 24; i++)
+        {
+            new o = businessInfo[i][bMafia], on[40];
+            if(o > 0) format(on, sizeof on, "%s", GetTeamData(o, O_NAME)); else format(on, sizeof on, "Free");
+            format(item, sizeof item, "%s{\"img\":\"BIZ\",\"t\":\"%s\",\"d\":\"Protection: %s\",%s\"btn\":[[\"Map\",\"bm|%d\",\"g\"]]}", n ? (",") : (""), businessInfo[i][bName], on, (o == f) ? ("\"tag\":\"YOURS\",\"tagc\":\"#CC2FD17A\",") : (""), i);
+            NA_Add(item); n++;
+        }
+        NA_Add("],\"foot\":\"One capture per hour on the whole server.\"}");
+    }
+    else
+    {
+        new st[48], f = PI[playerid][pMember], can = (VW_State == 1 && VW_TeamIdx(f) != -1 && !VW_In[playerid]);
+        if(VW_State == 1) format(st, sizeof st, "ENTRY OPEN"); else if(VW_State >= 2) format(st, sizeof st, "IN PROGRESS"); else format(st, sizeof st, "Entry 23:20-23:25");
+        format(item, sizeof item, "\"hero\":{\"k\":\"VAN WAR\",\"big\":\"%s\",\"bs\":\"\",\"c\":\"#55FF4D6D\",\"st\":[[\"You\",\"%s\"],[\"Where\",\"red zone\"]],\"d\":\"Be inside the red Van War zone when entry opens and press Join. Last OCG standing wins the van.\",\"btn\":[[\"%s\",\"%s\",\"%s\"]]},\"cols\":1,\"items\":[],\"empty\":\" \"}",
+            st, VW_In[playerid] ? ("Registered") : ("Not registered"), can ? ("Join Van War") : ("Show zone on map"), can ? ("vw") : ("vwmap"), can ? ("y") : ("g"));
+        NA_Add(item);
+    }
+    return NA_Send(playerid);
+}
+stock BM_Action(playerid, const data[])
+{
+    if(!NR_IsGang(NR_Fac(playerid))) return NA_Close(playerid);
+    if(!strcmp(data, "vw")) { pc_cmd_vanwar(playerid); return BM_Screen(playerid); }
+    if(!strcmp(data, "bw")) { NA_Close(playerid); return pc_cmd_bizwar(playerid); }
+    if(!strcmp(data, "bm|", false, 3)) { new i = strval(data[3]); if(i < 1 || i > TOTALbusiness) return 1; SetPlayerCheckpoint(playerid, businessInfo[i][bEntrx], businessInfo[i][bEntry], businessInfo[i][bEntrz], 3.0); NA_Close(playerid); return SendClientMessage(playerid, 0xFF6347FF, "[BIZ WAR]{FFFFFF} Business marked on your map."); }
+    if(!strcmp(data, "vwmap")) { SetPlayerCheckpoint(playerid, VW_ZX, VW_ZY, VW_ZZ, 6.0); NA_Close(playerid); return SendClientMessage(playerid, 0xFF6347FF, "[VAN WAR]{FFFFFF} The zone is marked on your map."); }
+    if(strcmp(data, "b|", false, 2)) return 1;
+    new i = strval(data[2]); if(i < 0 || i >= BM_N - 1) return 1;
+    if(GetTickCount() - BM_Last[playerid] < 1500) return 1; BM_Last[playerid] = GetTickCount();
+    if(PI[playerid][pCash] < BM_Price[i]) return NA_Toast(playerid, "Not enough cash");
+    switch(i)
+    {
+        case 0: PI[playerid][Texts][2]++;
+        case 1: SetPlayerArmour(playerid, 100.0);
+        case 2: GiveWeapon(playerid, 24, 50);
+        case 3: GiveWeapon(playerid, 29, 150);
+        case 4: GiveWeapon(playerid, 30, 120);
+        case 5:
+        {
+            if(GetPVarInt(playerid, "UgonInvite") == 1 || PI[playerid][pUgonTimer] > 0) return NA_Toast(playerid, "You already have a theft order");
+            sms_timer[playerid] = SetTimerEx("sms_vladimir", 15000 + random(15000), 0, "d", playerid);
+            SetPVarInt(playerid, "UgonInvite", 1);
+            SendClientMessage(playerid, COLOR_YELLOW, "[SMS from Vladimir]: Deal. Wait for my message with the car.");
+        }
+    }
+    GivePlayerMoneyEx(playerid, -BM_Price[i], "Black market");
+    new m[64]; format(m, sizeof m, "Bought: %s", BM_Name[i]); NA_Toast(playerid, m);
+    return BM_Screen(playerid);
+}
+
+// =====================================================================================
+//  NOVA ADS + NEWS screen (tablet app 7): cards instead of a text dialog. Post ad -> text box -> price -> sent.
+// =====================================================================================
+stock NAD_Open(playerid, tab) { if(!gPlayerLogged[playerid]) return 1; NA_App[playerid] = 7; NA_Tab[playerid] = tab; return NAD_Screen(playerid); }
+stock NAD_Screen(playerid)
+{
+    new item[400], t = NA_Tab[playerid] ? 1 : 0, txt[150], n = 0;
+    format(NA_J, sizeof NA_J, "{\"t\":\"%s\",\"s\":\"%s\",\"ic\":\"%s\",\"c\":\"%s\",\"tabs\":[\"Ads\",\"News\"],\"tab\":%d,\"cols\":1,\"items\":[",
+        t ? ("NOVA NEWS") : ("ADS"), t ? ("Latest news from Nova Network") : ("Buy, sell, services - from players"), t ? ("N") : ("AD"), t ? ("#FFFF7A6A") : ("#FF5FE0C8"), t);
+    for(new i = NT_FeedN[t] - 1; i >= 0; i--)
+    {
+        new ago = (gettime() - NT_FeedTime[t][i]) / 60, k;
+        format(txt, sizeof txt, "%s", NT_Feed[t][i]);
+        for(k = 0; txt[k]; k++) { if(txt[k] == '"' || txt[k] == '\\') txt[k] = '\''; if(txt[k] == '{') { new e = k; while(txt[e] && txt[e] != '}') e++; if(txt[e] == '}' && e - k == 7) { strdel(txt, k, e + 1); k--; } } }
+        format(item, sizeof item, "%s{\"row\":1,\"img\":\"%s\",\"t\":\"%s\",\"d\":\"%d min ago\"}", n ? (",") : (""), t ? ("N") : ("AD"), txt, ago);
+        NA_Add(item); n++;
+    }
+    NA_Add("],\"empty\":\"Nothing yet.\"");
+    if(!t) NA_Add(",\"fbtn\":[[\"Post an ad\",\"post\",\"y\"]],\"foot\":\"Price depends on the length. Max 100 letters.\"}");
+    else NA_Add(",\"foot\":\"News comes from Nova Network reporters.\"}");
+    return NA_Send(playerid);
+}
+stock NAD_Action(playerid, const data[])
+{
+    if(!strcmp(data, "post")) { NA_Close(playerid); return ShowPlayerDialog(playerid, NT_D_POST, DIALOG_STYLE_INPUT, "{5FE0C8}POST AN AD", "{FFFFFF}Write your ad (max 100 letters).\n{AFAFAF}The price is shown before it is sent.", "Next", "Back"); }
+    return 1;
+}
+
+// =====================================================================================
+//  NOVA FAMILY WAR - every hour 12:30-20:30 (India time), 15 minutes, red zone (Family War ground)
+//  Walk into the zone during the war = you fight for your family. Die = out for this round.
+//  Kill +10 FP to your family, alive at the end +25 FP, family with most points this round +300 FP.
+//  FP (family points) buy upgrades in the tablet: Family -> FAMILY WAR -> Upgrades.
+// =====================================================================================
+#define FW_KILL   10
+new const Float:NFW_Map[140][7] = {
+    {4040.0, -2835.852, -2366.405, 12.778, 0.00, -0.00, -90.00},
+    {4040.0, -2835.852, -2434.030, 12.778, 0.00, -0.00, -90.00},
+    {4040.0, -2782.778, -2366.405, 12.778, 0.00, -0.00, -90.00},
+    {4040.0, -2782.778, -2434.030, 12.778, 0.00, -0.00, -90.00},
+    {4040.0, -2809.084, -2366.405, 12.778, 0.00, -0.00, -90.00},
+    {4040.0, -2809.084, -2434.030, 12.778, 0.00, -0.00, -90.00},
+    {4035.0, -2851.708, -2392.946, 11.601, 0.00, -0.00, -65.00},
+    {4035.0, -2771.858, -2425.064, 11.601, 0.00, -0.00, -65.00},
+    {4035.0, -2771.858, -2377.348, 11.601, 0.00, -0.00, -140.00},
+    {4035.0, -2850.887, -2407.550, 11.601, 0.00, -0.00, -130.00},
+    {4033.0, -2767.221, -2438.325, 12.530, 0.00, -0.00, -90.00},
+    {4033.0, -2847.636, -2438.325, 12.530, 0.00, -0.00, -90.00},
+    {4033.0, -2844.866, -2360.672, 12.530, 0.00, -0.00, 180.00},
+    {4033.0, -2767.221, -2360.672, 12.530, 0.00, -0.00, 180.00},
+    {4031.0, -2854.114, -2424.359, 14.307, 0.00, -0.00, 0.00},
+    {4031.0, -2854.114, -2376.484, 14.307, -0.00, -0.00, 90.00},
+    {4027.0, -2762.800, -2394.761, 12.623, -0.00, -0.00, 90.00},
+    {4027.0, -2762.800, -2414.938, 12.623, -0.00, -0.00, 90.00},
+    {4027.0, -2762.901, -2405.202, 12.623, 0.00, -0.00, -90.00},
+    {4027.0, -2762.901, -2385.026, 12.623, 0.00, -0.00, -90.00},
+    {4027.0, -2804.433, -2417.223, 12.623, 0.00, -0.00, 0.00},
+    {4027.0, -2824.610, -2417.223, 12.623, 0.00, -0.00, 0.00},
+    {4027.0, -2814.412, -2383.568, 12.623, 0.00, -0.00, -180.00},
+    {4027.0, -2794.235, -2383.568, 12.623, 0.00, -0.00, -180.00},
+    {4029.0, -2745.886, -2400.081, 15.514, -0.00, -0.00, 90.00},
+    {4029.0, -2809.591, -2400.257, 15.567, 0.00, -0.00, 0.00},
+    {4023.0, -2794.235, -2383.568, 12.623, 0.00, -0.00, -180.00},
+    {4023.0, -2814.412, -2383.568, 12.623, 0.00, -0.00, -180.00},
+    {4023.0, -2824.609, -2417.223, 12.623, 0.00, -0.00, 0.00},
+    {4023.0, -2804.433, -2417.223, 12.623, 0.00, -0.00, 0.00},
+    {4023.0, -2762.901, -2385.026, 12.623, 0.00, -0.00, -90.00},
+    {4023.0, -2762.901, -2405.202, 12.623, 0.00, -0.00, -90.00},
+    {4023.0, -2762.800, -2414.938, 12.623, -0.00, -0.00, 90.00},
+    {4023.0, -2762.800, -2394.761, 12.623, -0.00, -0.00, 90.00},
+    {4025.0, -2823.739, -2355.278, 13.410, 0.00, -0.00, 0.00},
+    {4025.0, -2794.856, -2355.278, 13.410, 0.00, -0.00, 0.00},
+    {4025.0, -2823.739, -2444.722, 13.410, 0.00, -0.00, 0.00},
+    {4025.0, -2794.856, -2444.722, 13.410, 0.00, -0.00, 0.00},
+    {4042.0, -2799.372, -2400.496, 12.485, 0.00, -0.00, 0.00},
+    {4038.0, -2809.337, -2399.925, 10.810, 0.00, -0.00, 0.00},
+    {4037.0, -2806.755, -2399.967, 11.852, 0.00, -0.00, 0.00},
+    {4041.0, -2835.852, -2366.405, 12.778, 0.00, -0.00, -90.00},
+    {4041.0, -2835.852, -2434.030, 12.778, 0.00, -0.00, -90.00},
+    {4041.0, -2782.778, -2366.405, 12.778, 0.00, -0.00, -90.00},
+    {4041.0, -2782.778, -2434.030, 12.778, 0.00, -0.00, -90.00},
+    {4041.0, -2809.084, -2366.405, 12.778, 0.00, -0.00, -90.00},
+    {4041.0, -2809.084, -2434.030, 12.778, 0.00, -0.00, -90.00},
+    {4036.0, -2851.708, -2392.946, 11.601, 0.00, -0.00, -65.00},
+    {4036.0, -2771.858, -2425.064, 11.601, 0.00, -0.00, -65.00},
+    {4036.0, -2771.858, -2377.348, 11.601, 0.00, -0.00, -140.00},
+    {4036.0, -2850.887, -2407.550, 11.601, 0.00, -0.00, -130.00},
+    {4034.0, -2767.221, -2438.325, 12.530, 0.00, -0.00, -90.00},
+    {4034.0, -2847.636, -2438.325, 12.530, 0.00, -0.00, -90.00},
+    {4034.0, -2844.866, -2360.672, 12.530, 0.00, -0.00, 180.00},
+    {4034.0, -2767.221, -2360.672, 12.530, 0.00, -0.00, 180.00},
+    {4032.0, -2854.114, -2424.359, 14.307, 0.00, -0.00, 0.00},
+    {4032.0, -2854.114, -2376.484, 14.307, -0.00, -0.00, 90.00},
+    {4028.0, -2762.800, -2394.761, 12.623, -0.00, -0.00, 90.00},
+    {4028.0, -2762.800, -2414.938, 12.623, -0.00, -0.00, 90.00},
+    {4028.0, -2762.901, -2405.202, 12.623, 0.00, -0.00, -90.00},
+    {4028.0, -2762.901, -2385.026, 12.623, 0.00, -0.00, -90.00},
+    {4028.0, -2804.433, -2417.223, 12.623, 0.00, -0.00, 0.00},
+    {4028.0, -2824.610, -2417.223, 12.623, 0.00, -0.00, 0.00},
+    {4028.0, -2814.412, -2383.568, 12.623, 0.00, -0.00, -180.00},
+    {4028.0, -2794.235, -2383.568, 12.623, 0.00, -0.00, -180.00},
+    {4030.0, -2745.886, -2400.081, 15.514, -0.00, -0.00, 90.00},
+    {4030.0, -2809.591, -2400.257, 15.567, 0.00, -0.00, 0.00},
+    {4024.0, -2794.235, -2383.568, 12.623, 0.00, -0.00, -180.00},
+    {4024.0, -2814.412, -2383.568, 12.623, 0.00, -0.00, -180.00},
+    {4024.0, -2824.609, -2417.223, 12.623, 0.00, -0.00, 0.00},
+    {4024.0, -2804.433, -2417.223, 12.623, 0.00, -0.00, 0.00},
+    {4024.0, -2762.901, -2385.026, 12.623, 0.00, -0.00, -90.00},
+    {4024.0, -2762.901, -2405.202, 12.623, 0.00, -0.00, -90.00},
+    {4024.0, -2762.800, -2414.938, 12.623, -0.00, -0.00, 90.00},
+    {4024.0, -2762.800, -2394.761, 12.623, -0.00, -0.00, 90.00},
+    {4026.0, -2823.739, -2355.278, 13.410, 0.00, -0.00, 0.00},
+    {4026.0, -2794.856, -2355.278, 13.410, 0.00, -0.00, 0.00},
+    {4026.0, -2823.739, -2444.722, 13.410, 0.00, -0.00, 0.00},
+    {4026.0, -2794.856, -2444.722, 13.410, 0.00, -0.00, 0.00},
+    {4043.0, -2799.372, -2400.496, 12.485, 0.00, -0.00, 0.00},
+    {4039.0, -2809.337, -2399.925, 10.810, 0.00, -0.00, 0.00},
+    {10417.0, -2749.840, -2430.591, 10.775, 0.45, -0.00, -0.00},
+    {10417.0, -2756.805, -2366.899, 10.707, -1.05, 0.81, -0.00},
+    {10417.0, -2813.375, -2344.361, 10.745, -1.78, 0.00, 0.02},
+    {10411.0, -2855.141, -2351.637, 10.333, -0.96, -3.82, 0.03},
+    {10411.0, -2868.322, -2390.220, 10.860, -0.29, -0.24, -0.01},
+    {10411.0, -2871.040, -2400.635, 10.860, 0.00, -0.01, -0.01},
+    {10411.0, -2867.958, -2410.257, 10.860, 0.28, -0.12, -0.01},
+    {10411.0, -2848.104, -2414.110, 10.841, 0.24, -0.27, -0.01},
+    {10411.0, -2811.939, -2429.326, 10.829, 0.79, -0.00, -0.01},
+    {10411.0, -2770.865, -2419.248, 10.827, 0.03, 0.32, -0.01},
+    {10411.0, -2770.344, -2384.319, 10.840, -0.11, 0.48, -0.01},
+    {10411.0, -2779.183, -2371.357, 10.860, -0.05, -0.12, -0.01},
+    {10411.0, -2804.993, -2371.480, 10.841, -0.74, -0.03, -0.01},
+    {10411.0, -2833.194, -2381.237, 10.860, -0.00, 0.00, -0.01},
+    {10411.0, -2844.710, -2367.937, 10.825, 0.02, -0.38, -0.01},
+    {10411.0, -2863.352, -2366.097, 10.494, -1.16, -1.59, 0.00},
+    {10411.0, -2860.104, -2435.682, 10.780, 0.56, -0.60, -0.00},
+    {10411.0, -2862.662, -2357.458, 10.281, -0.97, -4.83, 0.02},
+    {10411.0, -2742.422, -2429.995, 10.779, 0.43, -0.01, -0.00},
+    {10411.0, -2776.106, -2345.590, 10.735, -1.06, 0.06, -0.00},
+    {10411.0, -2779.082, -2356.810, 10.843, 0.03, -0.48, 0.00},
+    {10411.0, -2764.927, -2378.896, 10.809, -0.01, 0.27, 0.00},
+    {10411.0, -2764.758, -2419.690, 10.807, -0.01, 0.27, 0.00},
+    {10411.0, -2780.228, -2429.421, 10.860, 0.11, -0.06, -0.00},
+    {10411.0, -2829.734, -2415.103, 10.860, 0.00, -0.00, -0.00},
+    {10411.0, -2845.456, -2416.658, 10.843, 0.18, -0.29, -0.00},
+    {10417.0, -2730.271, -2418.868, 10.771, 0.28, 0.64, -0.06},
+    {10417.0, -2755.222, -2441.373, 10.688, 0.58, 0.03, -0.06},
+    {10417.0, -2757.438, -2354.490, 10.665, -1.00, 0.66, -0.07},
+    {10417.0, -2856.822, -2362.309, 10.685, -1.96, -5.66, 0.10},
+    {10417.0, -2804.537, -2457.677, 10.708, 1.47, -0.18, -0.00},
+    {10417.0, -2827.608, -2429.336, 10.830, 0.96, -0.05, 0.01},
+    {10417.0, -2801.231, -2429.596, 10.826, 1.30, -0.08, 0.01},
+    {10417.0, -2787.692, -2456.529, 10.879, -0.24, -0.41, 0.01},
+    {10417.0, -2773.510, -2435.710, 10.853, -0.09, 0.12, 0.00},
+    {10417.0, -2763.043, -2375.681, 10.811, 0.02, 0.16, 0.00},
+    {10417.0, -2775.665, -2389.046, 10.860, 0.00, -0.01, 0.00},
+    {10417.0, -2826.444, -2344.340, 10.745, -1.73, -0.01, 0.00},
+    {10417.0, -2830.384, -2371.477, 10.840, -0.68, 0.04, 0.00},
+    {10417.0, -2859.924, -2388.342, 10.860, -0.04, 0.47, -0.00},
+    {10417.0, -2840.086, -2405.895, 11.698, -0.09, 3.15, -0.00},
+    {10417.0, -2867.953, -2402.093, 10.860, 0.00, -0.02, 0.00},
+    {10411.0, -2733.867, -2431.896, 10.766, 0.42, -0.03, -0.03},
+    {10411.0, -2858.253, -2446.280, 10.728, 1.67, -0.22, -0.03},
+    {10411.0, -2827.919, -2457.928, 10.567, 3.24, -0.06, -0.02},
+    {10411.0, -2791.859, -2422.244, 10.860, 0.00, 0.00, -0.02},
+    {10411.0, -2779.993, -2447.892, 10.821, 1.40, 0.94, -0.01},
+    {10411.0, -2764.132, -2424.042, 10.814, -0.04, 0.20, -0.02},
+    {10411.0, -2770.418, -2367.569, 10.835, -0.01, 0.24, -0.02},
+    {10411.0, -2793.583, -2344.352, 10.745, -1.78, -0.00, -0.02},
+    {10411.0, -2848.453, -2385.214, 10.835, -0.32, -0.10, -0.01},
+    {10411.0, -2844.344, -2399.989, 11.936, -2.70, -3.70, 0.08},
+    {10417.0, -2768.360, -2451.872, 10.504, 1.79, 0.15, -0.03},
+    {10417.0, -2801.927, -2371.257, 10.842, -0.81, -0.04, -0.03},
+    {10417.0, -2832.412, -2418.296, 10.860, 0.00, -0.00, -0.03},
+    {10417.0, -2848.812, -2348.469, 10.253, -3.42, -2.97, 0.06},
+    {10417.0, -2866.320, -2424.371, 10.698, 1.46, -0.42, 0.01},
+    {10417.0, -2868.841, -2385.599, 10.830, -0.64, -0.75, 0.01},
+    {10417.0, -2846.189, -2451.976, 10.618, 2.44, -0.56, 0.01}
+};
+
+#define FW_ALIVE  25
+#define FW_WIN    300
+#define FW_LEN    (15*60)
+#define FW_R      110.0
+new FW_FP[MAX_FAMILY], FW_Rnd[MAX_FAMILY], FW_Today[MAX_FAMILY], FW_Day = -1;
+new FW_State, FW_Hour = -1, FW_EndAt, FW_Zone;
+new bool:FW_In[MAX_PLAYERS], bool:FW_Dead[MAX_PLAYERS];
+// NOVA: the Family War ground is the PRIVATE army base, rebuilt as an island in the south-west sea
+stock Float:FW_X() return -2800.0;
+stock Float:FW_Y() return -2400.0;
+stock Float:FW_Z() return 12.5;
+stock FW_InZone(playerid, Float:extra = 0.0) return IsPlayerInRangeOfPoint(playerid, FW_R + extra, FW_X(), FW_Y(), FW_Z());
+stock FW_FamOk(f) return (f >= 0 && f < MAX_FAMILY && family_info[f][f_name][0] != EOS);
+stock FW_Init()
+{
+    mysql_tquery(connects, "CREATE TABLE IF NOT EXISTS `nova_famwar` (`fid` INT NOT NULL PRIMARY KEY, `fp` INT NOT NULL DEFAULT 0)", "", "");
+    mysql_tquery(connects, "SELECT `fid`,`fp` FROM `nova_famwar`", "FW_OnLoad", "");
+    for(new i = 0; i < sizeof NFW_Map; i++) CreateDynamicObject(floatround(NFW_Map[i][0]), NFW_Map[i][1], NFW_Map[i][2], NFW_Map[i][3], NFW_Map[i][4], NFW_Map[i][5], NFW_Map[i][6], -1, -1, -1, 600.0, 600.0);
+    SetTimer("FW_Tick", 1000, true);
+    return 1;
+}
+forward FW_OnLoad();
+public FW_OnLoad()
+{
+    new rows = cache_num_rows();
+    for(new r = 0; r < rows; r++) { new f = cache_get_field_content_int(r, "fid"); if(f >= 0 && f < MAX_FAMILY) FW_FP[f] = cache_get_field_content_int(r, "fp"); }
+    return 1;
+}
+stock FW_Save(f) { new q[128]; format(q, sizeof q, "REPLACE INTO `nova_famwar` (`fid`,`fp`) VALUES (%d, %d)", f, FW_FP[f]); mysql_tquery(connects, q, "", ""); }
+stock FW_Give(f, fp)
+{
+    if(!FW_FamOk(f)) return 0;
+    new day = (gettime() + 19800) / 86400;
+    if(day != FW_Day) { FW_Day = day; for(new i = 0; i < MAX_FAMILY; i++) FW_Today[i] = 0; }
+    FW_FP[f] += fp; FW_Today[f] += fp; FW_Rnd[f] += fp;
+    return 1;
+}
+stock FW_All(const m[]) { foreach(new i : Player) if(player_family[i]) SendClientMessage(i, 0xFF5A6EFF, m); return 1; }
+stock FW_ShowZone(color, bool:flash)
+{
+    if(FW_Zone) GangZoneDestroy(FW_Zone - 1);
+    FW_Zone = GangZoneCreate(FW_X() - FW_R, FW_Y() - FW_R, FW_X() + FW_R, FW_Y() + FW_R) + 1;
+    foreach(new i : Player) if(player_family[i]) { GangZoneShowForPlayer(i, FW_Zone - 1, color); if(flash) GangZoneFlashForPlayer(i, FW_Zone - 1, 0xFFFFFF55); }
+}
+stock FW_HideZone() { if(FW_Zone) { GangZoneDestroy(FW_Zone - 1); FW_Zone = 0; } }
+forward FW_Tick();
+public FW_Tick()
+{
+    new now = VW_NowSec(), h = now / 3600, m = (now % 3600) / 60;
+    if(FW_State == 0 && h >= 12 && h <= 20 && m >= 25 && m < 30 && FW_Hour != h)
+    {
+        FW_Hour = h; FW_State = 1; FW_ShowZone(0xFF000044, true);
+        foreach(new i : Player) if(player_family[i]) GameTextForPlayer(i, "~r~FAMILY WAR~n~~w~in 5 minutes", 5000, 1);
+        FW_All("[FAMILY WAR] Starts in 5 minutes! Tablet -> Family -> FAMILY WAR -> Join war.");
+        return 1;
+    }
+    if(FW_State == 1 && m >= 30)
+    {
+        FW_State = 2; FW_EndAt = gettime() + FW_LEN;
+        for(new f = 0; f < MAX_FAMILY; f++) FW_Rnd[f] = 0;
+        for(new i = 0; i < MAX_PLAYERS; i++) { FW_In[i] = false; FW_Dead[i] = false; }
+        FW_ShowZone(0xFF000077, false);
+        foreach(new i : Player) if(player_family[i]) GameTextForPlayer(i, "~r~FAMILY WAR~n~~w~FIGHT!", 4000, 1);
+        FW_All("[FAMILY WAR] FIGHT! 15 minutes. Kill +10 FP, alive at the end +25 FP, best family +300 FP.");
+        return 1;
+    }
+    if(FW_State != 2) return 1;
+    new left = FW_EndAt - gettime();
+    foreach(new i : Player)
+    {
+        if(!player_family[i]) continue;
+        if(!FW_In[i] && !FW_Dead[i] && FW_InZone(i)) { FW_In[i] = true; SendClientMessage(i, 0xFF5A6EFF, "[FAMILY WAR] You are in the war! Stay in the red zone."); }
+        else if(FW_In[i] && !FW_InZone(i, 15.0)) { FW_In[i] = false; FW_Dead[i] = true; SendClientMessage(i, 0xFF5A6EFF, "[FAMILY WAR] You left the zone - you are out of this round."); }
+        if(FW_In[i] && left % 3 == 0)
+        {
+            new f = player_family[i] - 1, s[96];
+            format(s, sizeof s, "~r~FAMILY WAR ~w~%02d:%02d~n~~y~+%d FP", left / 60, left % 60, FW_Rnd[f]);
+            GameTextForPlayer(i, s, 3100, 4);
+        }
+    }
+    if(left <= 0) FW_Finish();
+    return 1;
+}
+stock FW_Finish()
+{
+    FW_State = 0; FW_HideZone();
+    foreach(new i : Player) if(FW_In[i] && player_family[i]) { FW_Give(player_family[i] - 1, FW_ALIVE); FW_In[i] = false; }
+    new best = -1, bp = 0, s[144];
+    for(new f = 0; f < MAX_FAMILY; f++) if(FW_Rnd[f] > bp) { bp = FW_Rnd[f]; best = f; }
+    if(best != -1)
+    {
+        FW_Give(best, FW_WIN);
+        format(s, sizeof s, "[FAMILY WAR] Round over! Winner: %s (+%d FP this round).", family_info[best][f_name], FW_Rnd[best]);
+        FW_All(s);
+    }
+    else FW_All("[FAMILY WAR] Round over - nobody fought.");
+    for(new f = 0; f < MAX_FAMILY; f++) if(FW_Rnd[f]) FW_Save(f);
+    return 1;
+}
+stock FW_OnDeath(playerid, killerid)
+{
+    if(FW_State != 2 || !FW_In[playerid]) return 1;
+    FW_In[playerid] = false; FW_Dead[playerid] = true;
+    SendClientMessage(playerid, 0xFF5A6EFF, "[FAMILY WAR] You died - you are out of this round.");
+    if(killerid != INVALID_PLAYER_ID && IsPlayerConnected(killerid) && FW_In[killerid] && player_family[killerid] && player_family[killerid] != player_family[playerid])
+    {
+        FW_Give(player_family[killerid] - 1, FW_KILL);
+        GameTextForPlayer(killerid, "~y~+10 FP", 1500, 4);
+    }
+    return 1;
+}
+stock FW_OnDisc(playerid) { FW_In[playerid] = false; FW_Dead[playerid] = false; NA_App[playerid] = 0; NA_Tab[playerid] = 0; }
+stock FW_Open(playerid)
+{
+    if(!player_family[playerid]) return SendClientMessage(playerid, COLOR_GREY, "You are not in a family.");
+    NA_App[playerid] = 1; NA_Tab[playerid] = 0;
+    return FW_Screen(playerid);
+}
+stock FW_Screen(playerid)
+{
+    if(!player_family[playerid]) return NA_Close(playerid);
+    new f = player_family[playerid] - 1, now = VW_NowSec(), h = now / 3600, m = (now % 3600) / 60, item[300], nm[48], a[24], b[24];
+    new big[8], bs[40], k[24];
+    if(FW_State == 2) { new l = FW_EndAt - gettime(); k = "WAR IS ON"; format(big, sizeof big, "%02d:30", h); format(bs, sizeof bs, "ends in %02d:%02d", l / 60, l % 60); }
+    else
+    {
+        new nh = (m < 30) ? h : h + 1;
+        if(nh < 12) nh = 12; if(nh > 20) nh = 12;
+        new target = nh * 3600 + 30 * 60, wait = target - now; if(wait < 0) wait += 86400;
+        k = "NEXT WAR"; format(big, sizeof big, "%02d:30", nh); if(wait >= 3600) format(bs, sizeof bs, "starts in %dh %02dm", wait / 3600, (wait % 3600) / 60); else format(bs, sizeof bs, "starts in %02d:%02d", wait / 60, wait % 60);
+    }
+    EUI_JsonEscape(nm, family_info[f][f_name], sizeof nm);
+    NA_Fmt(FW_FP[f], a);
+    format(NA_J, sizeof NA_J, "{\"t\":\"FAMILY WAR\",\"s\":\"Every hour 12:30-20:30 - 15 minutes - red zone on the map\",\"ic\":\"FW\",\"c\":\"#FFFF4D6D\",\"chip\":\"%s\",\"tabs\":[\"Top today\",\"Upgrades\"],\"tab\":%d,", nm, NA_Tab[playerid]);
+    format(item, sizeof item, "\"hero\":{\"k\":\"%s\",\"big\":\"%s\",\"bs\":\"%s\",\"st\":[[\"Kill an enemy\",\"+%d FP\"],[\"Alive at the end\",\"+%d FP\"],[\"Best family of the round\",\"+%d FP\"],[\"Our family points\",\"%s FP\",\"#FF5DFFA0\"]],", k, big, bs, FW_KILL, FW_ALIVE, FW_WIN, a);
+    NA_Add(item);
+    NA_Add("\"d\":\"From xx:25 press Join war to go to the war ground. Fight inside the red zone. If you die or leave the zone you are out until the next round.\",\"btn\":[[\"Join war\",\"join\",\"r\"],[\"Show zone\",\"zone\",\"y\"],[\"Refresh\",\"ref\",\"p\"]]},\"items\":[");
+    if(NA_Tab[playerid] == 0)
+    {
+        NA_Add("");
+        new used[10], n = 0;
+        for(new r = 0; r < 8; r++)
+        {
+            new best = -1, bv = 0;
+            for(new x = 0; x < MAX_FAMILY; x++)
+            {
+                if(!FW_FamOk(x) || FW_Today[x] <= bv) continue;
+                new dup = 0; for(new u = 0; u < n; u++) if(used[u] == x) dup = 1;
+                if(!dup) { bv = FW_Today[x]; best = x; }
+            }
+            if(best == -1) break;
+            used[n++] = best; EUI_JsonEscape(nm, family_info[best][f_name], sizeof nm); NA_Fmt(FW_Today[best], b);
+            format(item, sizeof item, "%s{\"rk\":\"%d\",\"t\":\"%s\",\"p\":\"%s FP\",\"hl\":%d,\"row\":1}", n > 1 ? (",") : (""), n, nm, b, n == 1);
+            NA_Add(item);
+        }
+        NA_Add("],\"lt\":\"Top families today\",\"empty\":\"No family points yet today. Win a round to be first!\"}");
+    }
+    else
+    {
+        new own = EUI_FamIsOwner(playerid), lv = EUI_FamLevel[f], cost = 1500 * (lv > 0 ? lv : 1), tr[24];
+        NA_Fmt(cost, b);
+        if(lv >= EUI_FAM_MAX_LVL) format(item, sizeof item, "{\"t\":\"Family level +1\",\"d\":\"Level %d is the maximum\",\"p\":\"MAX\",\"row\":1,\"dim\":1}", lv);
+        else format(item, sizeof item, "{\"t\":\"Family level +1\",\"d\":\"Level %d -> %d - more member slots\",\"p\":\"%s FP\",\"row\":1,\"btn\":[[\"%s\",\"up|lvl\",\"%s\"]]}", lv, lv + 1, b, own ? ("Buy") : ("Owner only"), own ? ("y") : ("g"));
+        NA_Add(item);
+        NA_Fmt(1000000, tr);
+        format(item, sizeof item, ",{\"t\":\"Treasury +%s rub\",\"d\":\"Money straight into the family treasury\",\"p\":\"800 FP\",\"row\":1,\"btn\":[[\"%s\",\"up|cash\",\"%s\"]]}", tr, own ? ("Buy") : ("Owner only"), own ? ("y") : ("g"));
+        NA_Add(item);
+        NA_Add("],\"lt\":\"Spend family points\"}");
+    }
+    return NA_Send(playerid);
+}
+stock FW_Action(playerid, const data[])
+{
+    if(!player_family[playerid]) return NA_Close(playerid);
+    new f = player_family[playerid] - 1, s[128];
+    if(!strcmp(data, "ref")) return FW_Screen(playerid);
+    if(!strcmp(data, "join"))
+    {
+        if(FW_State == 0) return NA_Toast(playerid, "The war has not started - come back at xx:25");
+        if(FW_Dead[playerid]) return NA_Toast(playerid, "You are out of this round");
+        if(IsPlayerInAnyVehicle(playerid)) return NA_Toast(playerid, "Get out of the vehicle first");
+        new Float:a = float(random(360)), Float:px = FW_X() + floatcos(a, degrees) * 38.0, Float:py = FW_Y() + floatsin(a, degrees) * 28.0;
+        SetPlayerInterior(playerid, 0); SetPlayerVirtualWorld(playerid, 0);
+        SetPlayerPos(playerid, px, py, FW_Z() + 2.0); SetPlayerFacingAngle(playerid, a + 180.0);
+        NA_Close(playerid);
+        return SendClientMessage(playerid, 0xFF5A6EFF, "[FAMILY WAR] You are on the war ground. Stay inside the red zone!");
+    }
+    if(!strcmp(data, "zone"))
+    {
+        SetPlayerCheckpoint(playerid, FW_X(), FW_Y(), FW_Z(), 8.0);
+        NA_Close(playerid);
+        return SendClientMessage(playerid, 0xFF5A6EFF, "[FAMILY WAR] The war zone is marked on your map.");
+    }
+    if(!strcmp(data, "up|", false, 3))
+    {
+        if(!EUI_FamIsOwner(playerid)) return NA_Toast(playerid, "Only the family owner can buy upgrades");
+        if(!strcmp(data[3], "lvl"))
+        {
+            if(EUI_FamLevel[f] >= EUI_FAM_MAX_LVL) return NA_Toast(playerid, "The family has the maximum level");
+            new cost = 1500 * (EUI_FamLevel[f] > 0 ? EUI_FamLevel[f] : 1);
+            if(FW_FP[f] < cost) return NA_Toast(playerid, "Not enough family points");
+            FW_FP[f] -= cost; EUI_FamLevel[f]++; EUI_FamSaveExtra(f); FW_Save(f);
+            format(s, sizeof s, "[F] Family level %d bought with family points!", EUI_FamLevel[f]); EUI_FamMessage(f + 1, s);
+        }
+        else if(!strcmp(data[3], "cash"))
+        {
+            if(FW_FP[f] < 800) return NA_Toast(playerid, "Not enough family points");
+            FW_FP[f] -= 800; EUI_FamTreasury[f] += 1000000; EUI_FamSaveExtra(f); FW_Save(f);
+            EUI_FamMessage(f + 1, "[F] +1 000 000 rub in the family treasury for 800 family points!");
+        }
+        NA_Toast(playerid, "Done!");
+        return FW_Screen(playerid);
+    }
+    return 1;
+}
+
+// =====================================================================================
+//  NOVA DROM - car market between players (tablet app "Drom", screen NA app 2)
+//  Sell: tablet -> Drom -> Sell my car -> pick a car -> price. Buy: Buy button, money goes to the seller's bank (3% fee).
+//  A car that the seller is driving right now can't be bought until he parks it (gets a message).
+// =====================================================================================
+#define DR_FEE 3
+#define DR_DLG_PRICE 27170
+#define DR_MAX 40
+new DR_Id[MAX_PLAYERS][DR_MAX], DR_Car[MAX_PLAYERS][DR_MAX], DR_Price[MAX_PLAYERS][DR_MAX], DR_Seller[MAX_PLAYERS][DR_MAX], DR_N[MAX_PLAYERS], DR_SellCar[MAX_PLAYERS];
+stock DR_Init()
+{
+    mysql_tquery(connects, "CREATE TABLE IF NOT EXISTS `nova_drom` (`id` INT NOT NULL AUTO_INCREMENT PRIMARY KEY, `car_id` INT NOT NULL UNIQUE, `seller` INT NOT NULL, `seller_name` VARCHAR(24) NOT NULL, `model` INT NOT NULL, `price` INT NOT NULL, `created` INT NOT NULL)", "", "");
+    return 1;
+}
+stock DR_Open(playerid) { NA_App[playerid] = 2; NA_Tab[playerid] = 0; return DR_Screen(playerid); }
+stock DR_Screen(playerid)
+{
+    new q[256];
+    switch(NA_Tab[playerid])
+    {
+        case 0: format(q, sizeof q, "SELECT `id`,`car_id`,`seller`,`seller_name`,`model`,`price` FROM `nova_drom` ORDER BY `id` DESC LIMIT %d", DR_MAX);
+        case 1: format(q, sizeof q, "SELECT `id`,`car_id`,`seller`,`seller_name`,`model`,`price` FROM `nova_drom` WHERE `seller` = %d ORDER BY `id` DESC LIMIT %d", PI[playerid][pID], DR_MAX);
+        default: format(q, sizeof q, "SELECT c.`id`,c.`model_id`,c.`number`, d.`id` AS did FROM `ownable_cars` c LEFT JOIN `nova_drom` d ON d.`car_id` = c.`id` WHERE c.`owner_id` = %d ORDER BY c.`id` LIMIT %d", PI[playerid][pID], DR_MAX);
+    }
+    return mysql_tquery(connects, q, "DR_OnList", "ddd", playerid, PI[playerid][pID], NA_Tab[playerid]);
+}
+forward DR_OnList(playerid, acc, tab);
+public DR_OnList(playerid, acc, tab)
+{
+    if(!IsPlayerConnected(playerid) || PI[playerid][pID] != acc || NA_App[playerid] != 2 || NA_Tab[playerid] != tab) return 1;
+    new rows = cache_num_rows(), item[360], nm[40], sn[24], pr[20], cash[20];
+    NA_Fmt(PI[playerid][pCash], cash);
+    format(NA_J, sizeof NA_J, "{\"t\":\"DROM\",\"s\":\"Car market between players - safe deal, %d%% fee\",\"ic\":\"DR\",\"c\":\"#FF2FD17A\",\"chip\":\"%s rub\",\"tabs\":[\"Market\",\"My listings\",\"Sell my car\"],\"tab\":%d,\"cols\":2,\"items\":[", DR_FEE, cash, tab);
+    DR_N[playerid] = 0;
+    for(new r = 0; r < rows && r < DR_MAX; r++)
+    {
+        nm[0] = EOS;
+        if(tab < 2)
+        {
+            new id = cache_get_field_content_int(r, "id"), car = cache_get_field_content_int(r, "car_id"), sel = cache_get_field_content_int(r, "seller"), model = cache_get_field_content_int(r, "model"), price = cache_get_field_content_int(r, "price");
+            cache_get_field_content(r, "seller_name", sn, connects, sizeof sn);
+            if(!GetVehicleModelNameByID(model, nm, sizeof nm)) format(nm, sizeof nm, "Car %d", model);
+            NA_Fmt(price, pr);
+            DR_Id[playerid][r] = id; DR_Car[playerid][r] = car; DR_Price[playerid][r] = price; DR_Seller[playerid][r] = sel; DR_N[playerid]++;
+            if(tab == 0 && sel != acc) format(item, sizeof item, "%s{\"img\":\"CAR\",\"t\":\"%s\",\"d\":\"Seller: %s\",\"p\":\"%s rub\",\"btn\":[[\"Buy\",\"buy|%d\",\"y\"]]}", r ? (",") : (""), nm, sn, pr, r);
+            else format(item, sizeof item, "%s{\"img\":\"CAR\",\"tag\":\"YOURS\",\"tagc\":\"#CC2FD17A\",\"t\":\"%s\",\"d\":\"Seller: %s\",\"p\":\"%s rub\",\"btn\":[[\"Remove\",\"del|%d\",\"g\"]]}", r ? (",") : (""), nm, sn, pr, r);
+        }
+        else
+        {
+            new car = cache_get_field_content_int(r, "id"), model = cache_get_field_content_int(r, "model_id"), did = cache_get_field_content_int(r, "did"), num[16];
+            cache_get_field_content(r, "number", num, connects, sizeof num);
+            if(!GetVehicleModelNameByID(model, nm, sizeof nm)) format(nm, sizeof nm, "Car %d", model);
+            DR_Car[playerid][r] = car; DR_N[playerid]++;
+            if(did) format(item, sizeof item, "%s{\"img\":\"CAR\",\"tag\":\"ON SALE\",\"tagc\":\"#CCFFB21C\",\"t\":\"%s\",\"d\":\"Plate %s\",\"dim\":1}", r ? (",") : (""), nm, num);
+            else format(item, sizeof item, "%s{\"img\":\"CAR\",\"t\":\"%s\",\"d\":\"Plate %s\",\"btn\":[[\"Sell\",\"sell|%d\",\"y\"]]}", r ? (",") : (""), nm, num, r);
+        }
+        NA_Add(item);
+    }
+    NA_Add("],\"empty\":\"");
+    NA_Add(tab == 0 ? ("No cars for sale right now.") : (tab == 1 ? ("You have no cars on sale.") : ("You have no cars.")));
+    NA_Add("\",\"foot\":\"Money and keys change hands at the same moment. The bought car appears in your garage list.\"}");
+    return NA_Send(playerid);
+}
+stock DR_Action(playerid, const data[])
+{
+    new i = strval(data[4]);
+    if(i < 0 || i >= DR_N[playerid]) return 1;
+    if(!strcmp(data, "sell|", false, 5))
+    {
+        DR_SellCar[playerid] = DR_Car[playerid][i];
+        return SPD(playerid, DR_DLG_PRICE, DIALOG_STYLE_INPUT, "Drom - sell car", "{FFFFFF}Enter the price (10 000 - 500 000 000 rub).\nBuyers pay this price, you get it minus 3%.", "Put on sale", "Cancel");
+    }
+    if(!strcmp(data, "del|", false, 4))
+    {
+        new q[160]; format(q, sizeof q, "DELETE FROM `nova_drom` WHERE `id` = %d AND `seller` = %d", DR_Id[playerid][i], PI[playerid][pID]);
+        mysql_tquery(connects, q, "", ""); NA_Toast(playerid, "Removed from Drom");
+        return DR_Screen(playerid);
+    }
+    if(!strcmp(data, "buy|", false, 4))
+    {
+        new price = DR_Price[playerid][i], car = DR_Car[playerid][i], sel = DR_Seller[playerid][i];
+        if(sel == PI[playerid][pID]) return NA_Toast(playerid, "This is your own car");
+        if(PI[playerid][pCash] < price) return NA_Toast(playerid, "Not enough cash");
+        foreach(new s : Player) if(PI[s][pID] == sel)
+        {
+            new cur = GetPlayerOwnableCar(s);
+            if(cur != INVALID_VEHICLE_ID && GetOwnableCarData(GetVehicleData(cur, V_ACTION_ID), OC_SQL_ID) == car)
+            {
+                SendClientMessage(s, 0x2FD17AFF, "[DROM] A buyer wants your car on Drom - park it (put it away) so the deal can go through.");
+                return NA_Toast(playerid, "The seller is driving this car now - try again in a minute");
+            }
+        }
+        new q[200]; format(q, sizeof q, "SELECT `id` FROM `nova_drom` WHERE `id` = %d AND `car_id` = %d AND `price` = %d", DR_Id[playerid][i], car, price);
+        return mysql_tquery(connects, q, "DR_OnBuyCheck", "dddddd", playerid, PI[playerid][pID], DR_Id[playerid][i], car, price, sel);
+    }
+    return 1;
+}
+forward DR_OnBuyCheck(playerid, acc, lid, car, price, sel);
+public DR_OnBuyCheck(playerid, acc, lid, car, price, sel)
+{
+    if(!IsPlayerConnected(playerid) || PI[playerid][pID] != acc) return 1;
+    if(!cache_num_rows()) { NA_Toast(playerid, "Already sold or the price changed"); return DR_Screen(playerid); }
+    if(PI[playerid][pCash] < price) return NA_Toast(playerid, "Not enough cash");
+    new q[200];
+    format(q, sizeof q, "DELETE FROM `nova_drom` WHERE `id` = %d", lid); mysql_tquery(connects, q, "", "");
+    format(q, sizeof q, "UPDATE `ownable_cars` SET `owner_id` = %d WHERE `id` = %d AND `owner_id` = %d", acc, car, sel);
+    return mysql_tquery(connects, q, "DR_OnBuyDone", "ddddd", playerid, acc, car, price, sel);
+}
+forward DR_OnBuyDone(playerid, acc, car, price, sel);
+public DR_OnBuyDone(playerid, acc, car, price, sel)
+{
+    if(cache_affected_rows() < 1) { if(IsPlayerConnected(playerid)) NA_Toast(playerid, "The deal failed - the seller no longer owns this car"); return 1; }
+    new got = price - price / 100 * DR_FEE, s[144], paid = 0;
+    if(IsPlayerConnected(playerid) && PI[playerid][pID] == acc) { GiveMoney(playerid, -price); SendClientMessage(playerid, 0x2FD17AFF, "[DROM] You bought the car! It is in your garage list now (tablet -> Garage / your house garage)."); NA_Toast(playerid, "Car bought!"); DR_Screen(playerid); }
+    foreach(new p : Player) if(PI[p][pID] == sel) { GiveBank(p, got); format(s, sizeof s, "[DROM] Your car was sold! %d rub went to your bank account.", got); SendClientMessage(p, 0x2FD17AFF, s); paid = 1; break; }
+    if(!paid) { format(s, sizeof s, "UPDATE `accounts` SET `pBank` = `pBank` + %d WHERE `pID` = %d", got, sel); mysql_tquery(connects, s, "", ""); }
+    return 1;
+}
+stock DR_PriceDialog(playerid, response, const inputtext[])
+{
+    if(!response) return 1;
+    new price = strval(inputtext), car = DR_SellCar[playerid];
+    if(price < 10000 || price > 500000000) return NA_Toast(playerid, "Price must be 10 000 - 500 000 000 rub");
+    new q[300], name[MAX_PLAYER_NAME]; GetPlayerName(playerid, name, sizeof name);
+    format(q, sizeof q, "INSERT IGNORE INTO `nova_drom` (`car_id`,`seller`,`seller_name`,`model`,`price`,`created`) SELECT `id`, %d, '%s', `model_id`, %d, %d FROM `ownable_cars` WHERE `id` = %d AND `owner_id` = %d", PI[playerid][pID], name, price, gettime(), car, PI[playerid][pID]);
+    mysql_tquery(connects, q, "", "");
+    NA_Toast(playerid, "Your car is on Drom now!");
+    NA_Tab[playerid] = 1;
+    return DR_Screen(playerid);
 }
