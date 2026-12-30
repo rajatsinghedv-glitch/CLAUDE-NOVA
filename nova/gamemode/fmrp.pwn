@@ -9086,6 +9086,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 	if(dialogid == 32880) return NFC_Dialog(playerid, response, listitem); // NOVA faction cars
 	if(dialogid >= 32890 && dialogid <= 32896) return Ad_Dialog(playerid, dialogid, response, listitem, inputtext); // NOVA ad screen
 	if(dialogid >= 32790 && dialogid <= 32794) return NovaF2_Dialog(playerid, dialogid, response, listitem, inputtext), 1;
+	if(dialogid >= 32900 && dialogid <= 32906) return ME_Dialog(playerid, dialogid, response, listitem, inputtext), 1; // NOVA map editor
 	if(dialogid == 32800) return NH_Dialog(playerid, dialogid, response, listitem), 1; // NOVA HOUSES
 	if(dialogid >= 32810 && dialogid <= 32816) return NT_Dialog(playerid, dialogid, response, listitem, inputtext), 1; // NOVA tablet apps
 	if(dialogid >= 32820 && dialogid <= 32822) return NMJ_Dialog(playerid, dialogid, response, listitem), 1; // NOVA miner job
@@ -22165,6 +22166,7 @@ new strstre[50];
 public OnPlayerSelectObject(playerid, type, objectid, modelid, Float:fX, Float:fY, Float:fZ) return 1;
 public OnPlayerSelectDynamicObject(playerid, objectid, modelid, Float:x, Float:y, Float:z)
 {
+    if(ME_OnSelect(playerid, objectid)) return 1;
     if(PI[playerid][pAdmin] != 12) return 1;
     format(stringer1, sizeof(stringer1), "ID of object: %d\nObject coordinates: %f,%f,%f", modelid,x,y,z);
     SPD(playerid, 6567, DIALOG_STYLE_MSGBOX, "Editor", stringer1 ,"Change", "Delete");
@@ -23702,6 +23704,7 @@ CMD:addseatdown(playerid)
 public OnPlayerPickUpPickup(playerid, pickupid) //
 {
     if(NovaNotary_Pickup(playerid, pickupid)) return 1; // NOVA notary
+    if(NRV_Pickup(playerid, pickupid)) return 1; // NOVA revc places + Hills casino
     if(NAO_Pickup(playerid, pickupid)) return 1; // NOVA army office
     if(NMJ_Pickup(playerid, pickupid)) return 1; // NOVA miner job
     if(NY_OnPickup(playerid, pickupid)) return 1; // NOVA Winter Fest
@@ -24044,6 +24047,7 @@ public OnPlayerPickUpPickup(playerid, pickupid) //
     }
     else if(pickupid == exitpickup[0])
     {
+        if(NRV_CasinoExit(playerid)) return 1;
         SetPPos(playerid, -111.6671,983.6417,12.6053);
         SetPlayerFacingAngle(playerid, 180.4903);
         SetPlayerInteriorEx(playerid, 0);
@@ -44619,6 +44623,7 @@ stock CheckTheftCar(playerid)
 }
 public OnPlayerEditDynamicObject(playerid, objectid, response, Float:x, Float:y, Float:z, Float:rx, Float:ry, Float:rz)
 {
+    if(ME_OnEdit(playerid, objectid, response, x, y, z, rx, ry, rz)) return 1;
     if(PI[playerid][pAdmin] == 12)
     {
         if(!IsValidDynamicObject(objectid)) return 1;
@@ -60330,6 +60335,8 @@ stock Nova_ProgInit()
     NAR_Load(); // NOVA arenas
     NCITY_Load(); // NOVA city
     NHL_Build(); // NOVA HILLS casino + colony
+    NRV_Build(); // NOVA revc places
+    ME_Init(); // NOVA map editor
     Ad_Load(); // NOVA ad screen
 }
 
@@ -63870,6 +63877,7 @@ cmd:delarena(playerid, params[])
 }
 
 #include "nova_hills.inc"
+#include "nova_mapedit.inc"
 
 // =====================================================================================
 //  NOVA CITY (new models 3825-3834 from nova.img): /buildcasino, /buildcolony, /buildroad, /delcity
